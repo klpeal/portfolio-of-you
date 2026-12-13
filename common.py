@@ -29,8 +29,15 @@ N_FACTORS = len(FACTORS)  # weights are (N + 1 - rank) / (N * (N + 1) / 2) = (7 
 
 
 @st.cache_data
-def load_data() -> pd.DataFrame:
+def _read_data(file_signature: tuple) -> pd.DataFrame:
+    """Read the data file. The signature (modified time and size) is part of the cache key, so a changed data file is
+    read again instead of an old copy being served from memory."""
     return pd.read_csv(DATA_FILE, dtype={"GEOID": str})
+
+
+def load_data() -> pd.DataFrame:
+    info = DATA_FILE.stat()
+    return _read_data((info.st_mtime_ns, info.st_size))
 
 
 def rank_sum_weights(order: list[str]) -> pd.DataFrame:
