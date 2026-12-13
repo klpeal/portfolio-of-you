@@ -2,7 +2,7 @@
 
 A county-ranking site for the FDA I (FINN 43203) capstone. It answers one question: where in the United States is a home still affordable on a finance salary, and what does it cost to live there? The site treats counties like stocks: each county has a ticker symbol (for example `BENT.AR`), a fit score and a rating.
 
-**Live site:** _add the Streamlit link here after deploying_
+**Live site:** https://portfolio-of-you-fda1.streamlit.app/
 
 ## How to use it
 
