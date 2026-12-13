@@ -13,6 +13,7 @@ ranked = rank_counties(data, weights, population_pref)
 best = ranked.iloc[0]
 
 st.title("Livability Portfolio")
+st.markdown('<div style="height: 3.5rem;"></div>', unsafe_allow_html=True)
 
 st.markdown(
     f"""<div class="pick big">

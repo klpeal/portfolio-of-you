@@ -11,6 +11,7 @@ weights = rank_sum_weights(order)
 ranked = rank_counties(load_data(), weights, pref)
 
 st.title("Portfolio Performance")
+st.markdown('<div style="height: 3.5rem;"></div>', unsafe_allow_html=True)
 
 
 def show(result: dict, name: str) -> None:

@@ -15,6 +15,7 @@ weights = rank_sum_weights(order)
 
 st.markdown("<style>.stApp h1 { display: table; margin: 0 auto; text-align: center; }</style>", unsafe_allow_html=True)
 st.title("How this works")
+st.markdown('<div style="height: 3.5rem;"></div>', unsafe_allow_html=True)
 
 # ---------- using the site (explanations moved here from the Build page) ---------------
 st.header("Using the site")
