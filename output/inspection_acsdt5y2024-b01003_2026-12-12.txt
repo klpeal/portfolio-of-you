@@ -1,0 +1,26 @@
+SHA-256: 38d1a992bb058d184009b10b9b34987279aee575e4323165cfb5706c69b6ca90
+1. Rows and columns: 616690 rows, 3 columns
+3. Key GEO_ID: unique = True | distinct = 616690 | text (read as text) | begin with 0: 113677
+4. Non-numeric cells E/M: 0 0
+   Examples: {'GEO_ID': '0100089US', 'B01003_E001': '1053712', 'B01003_M001': '13108', 'E': 1053712, 'M': 13108}
+5. Period: no date column
+6. Blank cells per column: {'GEO_ID': 0, 'B01003_E001': 0, 'B01003_M001': 0}
+   Negative codes in E: {} share of rows: 0.0
+   Negative codes in M: {-555555555: 21722} share of rows: 3.52
+7. Exact duplicate rows: 0 | duplicate keys: 0
+   Summary levels: 65 | county level 050 rows: 3222
+   County keys: unique = True | length 5 = True | begin with 0: 318
+   County E negative codes: {} | M negative codes: {-555555555: 3090}
+   County keys in table not in ACS: [] 0 | ACS counties not in table: 0
+8. all rows, codes left out: n=616690 min=0 median=1622 mean=27896.64 max=334922499
+8. all rows margin, codes left out: n=594968 min=1 median=342 mean=446.75 max=54712
+8. county E: n=3222 min=33 median=26107 mean=104952.45 max=9808667
+8. county M: n=132 min=25 median=133 mean=145.19 max=341
+   Raw column E (codes included): min 0 mean 27896.64
+   County E total: 338156808
+9. Text columns with <60 distinct values: none (GEO_ID has 616690 distinct)
+10. Shape: long (one row per geography), no period column
+   Benton AR: [{'GEOID': '05007', 'E': 303632, 'M': -555555555}]
+   Largest counties: [{'NAME': 'Los Angeles County', 'USPS': 'CA', 'E': 9808667}, {'NAME': 'Cook County', 'USPS': 'IL', 'E': 5182090}, {'NAME': 'Harris County', 'USPS': 'TX', 'E': 4838303}]
+   Smallest counties: [{'NAME': 'Loving County', 'USPS': 'TX', 'E': 33}, {'NAME': 'Kalawao County', 'USPS': 'HI', 'E': 67}, {'NAME': 'Kenedy County', 'USPS': 'TX', 'E': 145}]
+   County rows with M = -555555555 (population controlled to a published figure): 3090

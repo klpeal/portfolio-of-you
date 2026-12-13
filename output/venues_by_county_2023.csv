@@ -1,0 +1,3223 @@
+﻿GEOID,NAME,USPS,codes_published,venues_floor,venues_ceiling,note
+01001,Autauga County,AL,3,15.0,41.0,
+01003,Baldwin County,AL,7,89.0,107.0,
+01005,Barbour County,AL,0,0.0,32.0,no venue count published
+01007,Bibb County,AL,0,0.0,32.0,no venue count published
+01009,Blount County,AL,1,5.0,35.0,
+01011,Bullock County,AL,0,0.0,32.0,no venue count published
+01013,Butler County,AL,0,0.0,32.0,no venue count published
+01015,Calhoun County,AL,3,22.0,48.0,
+01017,Chambers County,AL,0,0.0,32.0,no venue count published
+01019,Cherokee County,AL,0,0.0,32.0,no venue count published
+01021,Chilton County,AL,1,4.0,34.0,
+01023,Choctaw County,AL,0,0.0,32.0,no venue count published
+01025,Clarke County,AL,0,0.0,32.0,no venue count published
+01027,Clay County,AL,0,0.0,32.0,no venue count published
+01029,Cleburne County,AL,0,0.0,32.0,no venue count published
+01031,Coffee County,AL,1,5.0,35.0,
+01033,Colbert County,AL,3,14.0,40.0,
+01035,Conecuh County,AL,0,0.0,32.0,no venue count published
+01037,Coosa County,AL,0,0.0,32.0,no venue count published
+01039,Covington County,AL,1,3.0,33.0,
+01041,Crenshaw County,AL,0,0.0,32.0,no venue count published
+01043,Cullman County,AL,2,8.0,36.0,
+01045,Dale County,AL,1,6.0,36.0,
+01047,Dallas County,AL,2,8.0,36.0,
+01049,DeKalb County,AL,2,6.0,34.0,
+01051,Elmore County,AL,2,13.0,41.0,
+01053,Escambia County,AL,0,0.0,32.0,no venue count published
+01055,Etowah County,AL,4,21.0,45.0,
+01057,Fayette County,AL,0,0.0,32.0,no venue count published
+01059,Franklin County,AL,0,0.0,32.0,no venue count published
+01061,Geneva County,AL,0,0.0,32.0,no venue count published
+01063,Greene County,AL,0,0.0,32.0,no venue count published
+01065,Hale County,AL,0,0.0,32.0,no venue count published
+01067,Henry County,AL,0,0.0,32.0,no venue count published
+01069,Houston County,AL,5,41.0,63.0,
+01071,Jackson County,AL,1,3.0,33.0,
+01073,Jefferson County,AL,11,279.0,289.0,
+01075,Lamar County,AL,0,0.0,32.0,no venue count published
+01077,Lauderdale County,AL,3,17.0,43.0,
+01079,Lawrence County,AL,0,0.0,32.0,no venue count published
+01081,Lee County,AL,4,60.0,84.0,
+01083,Limestone County,AL,2,9.0,37.0,
+01085,Lowndes County,AL,0,0.0,32.0,no venue count published
+01087,Macon County,AL,0,0.0,32.0,no venue count published
+01089,Madison County,AL,8,149.0,165.0,
+01091,Marengo County,AL,0,0.0,32.0,no venue count published
+01093,Marion County,AL,0,0.0,32.0,no venue count published
+01095,Marshall County,AL,4,15.0,39.0,
+01097,Mobile County,AL,7,119.0,137.0,
+01099,Monroe County,AL,0,0.0,32.0,no venue count published
+01101,Montgomery County,AL,6,85.0,105.0,
+01103,Morgan County,AL,2,15.0,43.0,
+01105,Perry County,AL,0,0.0,32.0,no venue count published
+01107,Pickens County,AL,0,0.0,32.0,no venue count published
+01109,Pike County,AL,0,0.0,32.0,no venue count published
+01111,Randolph County,AL,0,0.0,32.0,no venue count published
+01113,Russell County,AL,0,0.0,32.0,no venue count published
+01115,St. Clair County,AL,2,9.0,37.0,
+01117,Shelby County,AL,7,68.0,86.0,
+01119,Sumter County,AL,0,0.0,32.0,no venue count published
+01121,Talladega County,AL,3,13.0,39.0,
+01123,Tallapoosa County,AL,2,7.0,35.0,
+01125,Tuscaloosa County,AL,5,74.0,96.0,
+01127,Walker County,AL,2,8.0,36.0,
+01129,Washington County,AL,0,0.0,32.0,no venue count published
+01131,Wilcox County,AL,0,0.0,32.0,no venue count published
+01133,Winston County,AL,0,0.0,32.0,no venue count published
+02013,Aleutians East Borough,AK,1,3.0,33.0,
+02016,Aleutians West Census Area,AK,0,0.0,32.0,no venue count published
+02020,Anchorage Municipality,AK,9,142.0,156.0,
+02050,Bethel Census Area,AK,0,0.0,32.0,no venue count published
+02060,Bristol Bay Borough,AK,0,0.0,32.0,no venue count published
+02063,Chugach Census Area,AK,1,3.0,33.0,
+02066,Copper River Census Area,AK,1,4.0,34.0,
+02068,Denali Borough,AK,0,0.0,32.0,no venue count published
+02070,Dillingham Census Area,AK,0,0.0,32.0,no venue count published
+02090,Fairbanks North Star Borough,AK,5,60.0,82.0,
+02100,Haines Borough,AK,1,3.0,33.0,
+02105,Hoonah-Angoon Census Area,AK,0,0.0,32.0,no venue count published
+02110,Juneau City and Borough,AK,3,25.0,51.0,
+02122,Kenai Peninsula Borough,AK,7,60.0,78.0,
+02130,Ketchikan Gateway Borough,AK,2,14.0,42.0,
+02150,Kodiak Island Borough,AK,3,14.0,40.0,
+02158,Kusilvak Census Area,AK,0,0.0,32.0,no venue count published
+02164,Lake and Peninsula Borough,AK,0,0.0,32.0,no venue count published
+02170,Matanuska-Susitna Borough,AK,4,42.0,66.0,
+02180,Nome Census Area,AK,2,6.0,34.0,
+02185,North Slope Borough,AK,0,0.0,32.0,no venue count published
+02188,Northwest Arctic Borough,AK,1,5.0,35.0,
+02195,Petersburg Borough,AK,0,0.0,32.0,no venue count published
+02198,Prince of Wales-Hyder Census Area,AK,2,8.0,36.0,
+02220,Sitka City and Borough,AK,0,0.0,32.0,no venue count published
+02230,Skagway Municipality,AK,0,0.0,32.0,no venue count published
+02240,Southeast Fairbanks Census Area,AK,0,0.0,32.0,no venue count published
+02275,Wrangell City and Borough,AK,0,0.0,32.0,no venue count published
+02282,Yakutat City and Borough,AK,0,0.0,32.0,no venue count published
+02290,Yukon-Koyukuk Census Area,AK,0,0.0,32.0,no venue count published
+04001,Apache County,AZ,1,3.0,33.0,
+04003,Cochise County,AZ,4,58.0,82.0,
+04005,Coconino County,AZ,9,81.0,95.0,
+04007,Gila County,AZ,3,25.0,51.0,
+04009,Graham County,AZ,2,10.0,38.0,
+04011,Greenlee County,AZ,0,0.0,32.0,no venue count published
+04012,La Paz County,AZ,1,3.0,33.0,
+04013,Maricopa County,AZ,15,1492.0,1494.0,
+04015,Mohave County,AZ,6,74.0,94.0,
+04017,Navajo County,AZ,5,33.0,55.0,
+04019,Pima County,AZ,11,390.0,400.0,
+04021,Pinal County,AZ,5,69.0,91.0,
+04023,Santa Cruz County,AZ,3,11.0,37.0,
+04025,Yavapai County,AZ,8,107.0,123.0,
+04027,Yuma County,AZ,4,48.0,72.0,
+05001,Arkansas County,AR,0,0.0,32.0,no venue count published
+05003,Ashley County,AR,0,0.0,32.0,no venue count published
+05005,Baxter County,AR,3,13.0,39.0,
+05007,Benton County,AR,7,106.0,124.0,
+05009,Boone County,AR,2,6.0,34.0,
+05011,Bradley County,AR,0,0.0,32.0,no venue count published
+05013,Calhoun County,AR,0,0.0,32.0,no venue count published
+05015,Carroll County,AR,1,4.0,34.0,
+05017,Chicot County,AR,0,0.0,32.0,no venue count published
+05019,Clark County,AR,0,0.0,32.0,no venue count published
+05021,Clay County,AR,0,0.0,32.0,no venue count published
+05023,Cleburne County,AR,1,3.0,33.0,
+05025,Cleveland County,AR,0,0.0,32.0,no venue count published
+05027,Columbia County,AR,2,7.0,35.0,
+05029,Conway County,AR,0,0.0,32.0,no venue count published
+05031,Craighead County,AR,4,21.0,45.0,
+05033,Crawford County,AR,1,3.0,33.0,
+05035,Crittenden County,AR,1,3.0,33.0,
+05037,Cross County,AR,0,0.0,32.0,no venue count published
+05039,Dallas County,AR,0,0.0,32.0,no venue count published
+05041,Desha County,AR,0,0.0,32.0,no venue count published
+05043,Drew County,AR,0,0.0,32.0,no venue count published
+05045,Faulkner County,AR,3,19.0,45.0,
+05047,Franklin County,AR,1,3.0,33.0,
+05049,Fulton County,AR,0,0.0,32.0,no venue count published
+05051,Garland County,AR,6,30.0,50.0,
+05053,Grant County,AR,0,0.0,32.0,no venue count published
+05055,Greene County,AR,2,9.0,37.0,
+05057,Hempstead County,AR,0,0.0,32.0,no venue count published
+05059,Hot Spring County,AR,1,3.0,33.0,
+05061,Howard County,AR,1,3.0,33.0,
+05063,Independence County,AR,1,3.0,33.0,
+05065,Izard County,AR,1,3.0,33.0,
+05067,Jackson County,AR,0,0.0,32.0,no venue count published
+05069,Jefferson County,AR,1,4.0,34.0,
+05071,Johnson County,AR,1,3.0,33.0,
+05073,Lafayette County,AR,0,0.0,32.0,no venue count published
+05075,Lawrence County,AR,0,0.0,32.0,no venue count published
+05077,Lee County,AR,0,0.0,32.0,no venue count published
+05079,Lincoln County,AR,0,0.0,32.0,no venue count published
+05081,Little River County,AR,0,0.0,32.0,no venue count published
+05083,Logan County,AR,0,0.0,32.0,no venue count published
+05085,Lonoke County,AR,3,10.0,36.0,
+05087,Madison County,AR,0,0.0,32.0,no venue count published
+05089,Marion County,AR,0,0.0,32.0,no venue count published
+05091,Miller County,AR,3,13.0,39.0,
+05093,Mississippi County,AR,1,5.0,35.0,
+05095,Monroe County,AR,0,0.0,32.0,no venue count published
+05097,Montgomery County,AR,0,0.0,32.0,no venue count published
+05099,Nevada County,AR,0,0.0,32.0,no venue count published
+05101,Newton County,AR,0,0.0,32.0,no venue count published
+05103,Ouachita County,AR,0,0.0,32.0,no venue count published
+05105,Perry County,AR,0,0.0,32.0,no venue count published
+05107,Phillips County,AR,0,0.0,32.0,no venue count published
+05109,Pike County,AR,0,0.0,32.0,no venue count published
+05111,Poinsett County,AR,0,0.0,32.0,no venue count published
+05113,Polk County,AR,0,0.0,32.0,no venue count published
+05115,Pope County,AR,3,15.0,41.0,
+05117,Prairie County,AR,0,0.0,32.0,no venue count published
+05119,Pulaski County,AR,10,159.0,171.0,
+05121,Randolph County,AR,0,0.0,32.0,no venue count published
+05123,St. Francis County,AR,0,0.0,32.0,no venue count published
+05125,Saline County,AR,4,23.0,47.0,
+05127,Scott County,AR,0,0.0,32.0,no venue count published
+05129,Searcy County,AR,0,0.0,32.0,no venue count published
+05131,Sebastian County,AR,7,56.0,74.0,
+05133,Sevier County,AR,0,0.0,32.0,no venue count published
+05135,Sharp County,AR,1,3.0,33.0,
+05137,Stone County,AR,0,0.0,32.0,no venue count published
+05139,Union County,AR,0,0.0,32.0,no venue count published
+05141,Van Buren County,AR,0,0.0,32.0,no venue count published
+05143,Washington County,AR,6,93.0,113.0,
+05145,White County,AR,2,7.0,35.0,
+05147,Woodruff County,AR,0,0.0,32.0,no venue count published
+05149,Yell County,AR,0,0.0,32.0,no venue count published
+06001,Alameda County,CA,10,664.0,676.0,
+06003,Alpine County,CA,0,0.0,32.0,no venue count published
+06005,Amador County,CA,3,13.0,39.0,
+06007,Butte County,CA,7,98.0,116.0,
+06009,Calaveras County,CA,4,17.0,41.0,
+06011,Colusa County,CA,0,0.0,32.0,no venue count published
+06013,Contra Costa County,CA,11,375.0,385.0,
+06015,Del Norte County,CA,0,0.0,32.0,no venue count published
+06017,El Dorado County,CA,4,71.0,95.0,
+06019,Fresno County,CA,13,243.0,249.0,
+06021,Glenn County,CA,1,3.0,33.0,
+06023,Humboldt County,CA,8,74.0,90.0,
+06025,Imperial County,CA,4,33.0,57.0,
+06027,Inyo County,CA,1,3.0,33.0,
+06029,Kern County,CA,8,180.0,196.0,
+06031,Kings County,CA,3,22.0,48.0,
+06033,Lake County,CA,4,20.0,44.0,
+06035,Lassen County,CA,2,7.0,35.0,
+06037,Los Angeles County,CA,16,3534.0,3534.0,
+06039,Madera County,CA,4,34.0,58.0,
+06041,Marin County,CA,9,197.0,211.0,
+06043,Mariposa County,CA,2,6.0,34.0,
+06045,Mendocino County,CA,6,55.0,75.0,
+06047,Merced County,CA,6,49.0,69.0,
+06049,Modoc County,CA,0,0.0,32.0,no venue count published
+06051,Mono County,CA,0,0.0,32.0,no venue count published
+06053,Monterey County,CA,11,149.0,159.0,
+06055,Napa County,CA,6,82.0,102.0,
+06057,Nevada County,CA,7,69.0,87.0,
+06059,Orange County,CA,13,1192.0,1198.0,
+06061,Placer County,CA,9,178.0,192.0,
+06063,Plumas County,CA,3,15.0,41.0,
+06065,Riverside County,CA,12,643.0,651.0,
+06067,Sacramento County,CA,12,490.0,498.0,
+06069,San Benito County,CA,3,15.0,41.0,
+06071,San Bernardino County,CA,11,486.0,496.0,
+06073,San Diego County,CA,16,1407.0,1407.0,
+06075,San Francisco County,CA,11,882.0,892.0,
+06077,San Joaquin County,CA,9,150.0,164.0,
+06079,San Luis Obispo County,CA,11,166.0,176.0,
+06081,San Mateo County,CA,11,282.0,292.0,
+06083,Santa Barbara County,CA,11,247.0,257.0,
+06085,Santa Clara County,CA,11,675.0,685.0,
+06087,Santa Cruz County,CA,7,140.0,158.0,
+06089,Shasta County,CA,6,73.0,93.0,
+06091,Sierra County,CA,0,0.0,32.0,no venue count published
+06093,Siskiyou County,CA,3,15.0,41.0,
+06095,Solano County,CA,8,125.0,141.0,
+06097,Sonoma County,CA,9,297.0,311.0,
+06099,Stanislaus County,CA,8,133.0,149.0,
+06101,Sutter County,CA,3,19.0,45.0,
+06103,Tehama County,CA,2,6.0,34.0,
+06105,Trinity County,CA,1,5.0,35.0,
+06107,Tulare County,CA,8,76.0,92.0,
+06109,Tuolumne County,CA,3,13.0,39.0,
+06111,Ventura County,CA,11,291.0,301.0,
+06113,Yolo County,CA,6,89.0,109.0,
+06115,Yuba County,CA,1,10.0,40.0,
+08001,Adams County,CO,6,127.0,147.0,
+08003,Alamosa County,CO,2,6.0,34.0,
+08005,Arapahoe County,CO,10,253.0,265.0,
+08007,Archuleta County,CO,2,6.0,34.0,
+08009,Baca County,CO,0,0.0,32.0,no venue count published
+08011,Bent County,CO,0,0.0,32.0,no venue count published
+08013,Boulder County,CO,9,189.0,203.0,
+08014,Broomfield County,CO,3,25.0,51.0,
+08015,Chaffee County,CO,3,13.0,39.0,
+08017,Cheyenne County,CO,0,0.0,32.0,no venue count published
+08019,Clear Creek County,CO,1,7.0,37.0,
+08021,Conejos County,CO,0,0.0,32.0,no venue count published
+08023,Costilla County,CO,0,0.0,32.0,no venue count published
+08025,Crowley County,CO,0,0.0,32.0,no venue count published
+08027,Custer County,CO,0,0.0,32.0,no venue count published
+08029,Delta County,CO,3,11.0,37.0,
+08031,Denver County,CO,12,603.0,611.0,
+08033,Dolores County,CO,0,0.0,32.0,no venue count published
+08035,Douglas County,CO,8,140.0,156.0,
+08037,Eagle County,CO,5,42.0,64.0,
+08039,Elbert County,CO,0,0.0,32.0,no venue count published
+08041,El Paso County,CO,10,310.0,322.0,
+08043,Fremont County,CO,4,21.0,45.0,
+08045,Garfield County,CO,5,38.0,60.0,
+08047,Gilpin County,CO,1,6.0,36.0,
+08049,Grand County,CO,1,6.0,36.0,
+08051,Gunnison County,CO,1,7.0,37.0,
+08053,Hinsdale County,CO,0,0.0,32.0,no venue count published
+08055,Huerfano County,CO,0,0.0,32.0,no venue count published
+08057,Jackson County,CO,0,0.0,32.0,no venue count published
+08059,Jefferson County,CO,11,252.0,262.0,
+08061,Kiowa County,CO,0,0.0,32.0,no venue count published
+08063,Kit Carson County,CO,0,0.0,32.0,no venue count published
+08065,Lake County,CO,1,4.0,34.0,
+08067,La Plata County,CO,6,39.0,59.0,
+08069,Larimer County,CO,10,215.0,227.0,
+08071,Las Animas County,CO,0,0.0,32.0,no venue count published
+08073,Lincoln County,CO,0,0.0,32.0,no venue count published
+08075,Logan County,CO,0,0.0,32.0,no venue count published
+08077,Mesa County,CO,6,66.0,86.0,
+08079,Mineral County,CO,0,0.0,32.0,no venue count published
+08081,Moffat County,CO,0,0.0,32.0,no venue count published
+08083,Montezuma County,CO,1,4.0,34.0,
+08085,Montrose County,CO,3,16.0,42.0,
+08087,Morgan County,CO,2,8.0,36.0,
+08089,Otero County,CO,0,0.0,32.0,no venue count published
+08091,Ouray County,CO,2,6.0,34.0,
+08093,Park County,CO,1,4.0,34.0,
+08095,Phillips County,CO,0,0.0,32.0,no venue count published
+08097,Pitkin County,CO,3,20.0,46.0,
+08099,Prowers County,CO,0,0.0,32.0,no venue count published
+08101,Pueblo County,CO,6,64.0,84.0,
+08103,Rio Blanco County,CO,0,0.0,32.0,no venue count published
+08105,Rio Grande County,CO,0,0.0,32.0,no venue count published
+08107,Routt County,CO,5,29.0,51.0,
+08109,Saguache County,CO,0,0.0,32.0,no venue count published
+08111,San Juan County,CO,0,0.0,32.0,no venue count published
+08113,San Miguel County,CO,2,15.0,43.0,
+08115,Sedgwick County,CO,0,0.0,32.0,no venue count published
+08117,Summit County,CO,2,17.0,45.0,
+08119,Teller County,CO,3,14.0,40.0,
+08121,Washington County,CO,0,0.0,32.0,no venue count published
+08123,Weld County,CO,5,83.0,105.0,
+08125,Yuma County,CO,0,0.0,32.0,no venue count published
+09110,Capitol Planning Region,CT,12,411.0,419.0,
+09120,Greater Bridgeport Planning Region,CT,8,97.0,113.0,
+09130,Lower Connecticut River Valley Planning Region,CT,8,90.0,106.0,
+09140,Naugatuck Valley Planning Region,CT,10,155.0,167.0,
+09150,Northeastern Connecticut Planning Region,CT,4,23.0,47.0,
+09160,Northwest Hills Planning Region,CT,8,61.0,77.0,
+09170,South Central Connecticut Planning Region,CT,11,255.0,265.0,
+09180,Southeastern Connecticut Planning Region,CT,7,110.0,128.0,
+09190,Western Connecticut Planning Region,CT,13,358.0,364.0,
+10001,Kent County,DE,6,67.0,87.0,
+10003,New Castle County,DE,12,292.0,300.0,
+10005,Sussex County,DE,11,107.0,117.0,
+11001,District of Columbia,DC,9,644.0,658.0,
+12001,Alachua County,FL,6,101.0,121.0,
+12003,Baker County,FL,1,3.0,33.0,
+12005,Bay County,FL,7,82.0,100.0,
+12007,Bradford County,FL,0,0.0,32.0,no venue count published
+12009,Brevard County,FL,11,213.0,223.0,
+12011,Broward County,FL,13,667.0,673.0,
+12013,Calhoun County,FL,0,0.0,32.0,no venue count published
+12015,Charlotte County,FL,4,41.0,65.0,
+12017,Citrus County,FL,4,40.0,64.0,
+12019,Clay County,FL,5,50.0,72.0,
+12021,Collier County,FL,8,176.0,192.0,
+12023,Columbia County,FL,3,12.0,38.0,
+12027,DeSoto County,FL,1,5.0,35.0,
+12029,Dixie County,FL,1,3.0,33.0,
+12031,Duval County,FL,12,312.0,320.0,
+12033,Escambia County,FL,6,113.0,133.0,
+12035,Flagler County,FL,4,38.0,62.0,
+12037,Franklin County,FL,2,6.0,34.0,
+12039,Gadsden County,FL,0,0.0,32.0,no venue count published
+12041,Gilchrist County,FL,0,0.0,32.0,no venue count published
+12043,Glades County,FL,0,0.0,32.0,no venue count published
+12045,Gulf County,FL,1,4.0,34.0,
+12047,Hamilton County,FL,0,0.0,32.0,no venue count published
+12049,Hardee County,FL,0,0.0,32.0,no venue count published
+12051,Hendry County,FL,2,9.0,37.0,
+12053,Hernando County,FL,6,68.0,88.0,
+12055,Highlands County,FL,5,38.0,60.0,
+12057,Hillsborough County,FL,12,540.0,548.0,
+12059,Holmes County,FL,0,0.0,32.0,no venue count published
+12061,Indian River County,FL,5,57.0,79.0,
+12063,Jackson County,FL,0,0.0,32.0,no venue count published
+12065,Jefferson County,FL,0,0.0,32.0,no venue count published
+12067,Lafayette County,FL,0,0.0,32.0,no venue count published
+12069,Lake County,FL,8,109.0,125.0,
+12071,Lee County,FL,10,267.0,279.0,
+12073,Leon County,FL,8,128.0,144.0,
+12075,Levy County,FL,2,14.0,42.0,
+12077,Liberty County,FL,0,0.0,32.0,no venue count published
+12079,Madison County,FL,0,0.0,32.0,no venue count published
+12081,Manatee County,FL,6,130.0,150.0,
+12083,Marion County,FL,5,81.0,103.0,
+12085,Martin County,FL,7,96.0,114.0,
+12086,Miami-Dade County,FL,13,816.0,822.0,
+12087,Monroe County,FL,10,114.0,126.0,
+12089,Nassau County,FL,4,26.0,50.0,
+12091,Okaloosa County,FL,7,105.0,123.0,
+12093,Okeechobee County,FL,2,8.0,36.0,
+12095,Orange County,FL,12,582.0,590.0,
+12097,Osceola County,FL,7,71.0,89.0,
+12099,Palm Beach County,FL,13,601.0,607.0,
+12101,Pasco County,FL,7,171.0,189.0,
+12103,Pinellas County,FL,10,504.0,516.0,
+12105,Polk County,FL,8,165.0,181.0,
+12107,Putnam County,FL,2,17.0,45.0,
+12109,St. Johns County,FL,8,125.0,141.0,
+12111,St. Lucie County,FL,6,93.0,113.0,
+12113,Santa Rosa County,FL,4,37.0,61.0,
+12115,Sarasota County,FL,10,233.0,245.0,
+12117,Seminole County,FL,9,186.0,200.0,
+12119,Sumter County,FL,4,19.0,43.0,
+12121,Suwannee County,FL,0,0.0,32.0,no venue count published
+12123,Taylor County,FL,1,4.0,34.0,
+12125,Union County,FL,0,0.0,32.0,no venue count published
+12127,Volusia County,FL,10,258.0,270.0,
+12129,Wakulla County,FL,0,0.0,32.0,no venue count published
+12131,Walton County,FL,4,32.0,56.0,
+12133,Washington County,FL,0,0.0,32.0,no venue count published
+13001,Appling County,GA,0,0.0,32.0,no venue count published
+13003,Atkinson County,GA,0,0.0,32.0,no venue count published
+13005,Bacon County,GA,0,0.0,32.0,no venue count published
+13007,Baker County,GA,0,0.0,32.0,no venue count published
+13009,Baldwin County,GA,3,10.0,36.0,
+13011,Banks County,GA,0,0.0,32.0,no venue count published
+13013,Barrow County,GA,2,11.0,39.0,
+13015,Bartow County,GA,5,27.0,49.0,
+13017,Ben Hill County,GA,0,0.0,32.0,no venue count published
+13019,Berrien County,GA,0,0.0,32.0,no venue count published
+13021,Bibb County,GA,8,61.0,77.0,
+13023,Bleckley County,GA,0,0.0,32.0,no venue count published
+13025,Brantley County,GA,0,0.0,32.0,no venue count published
+13027,Brooks County,GA,0,0.0,32.0,no venue count published
+13029,Bryan County,GA,3,10.0,36.0,
+13031,Bulloch County,GA,3,13.0,39.0,
+13033,Burke County,GA,0,0.0,32.0,no venue count published
+13035,Butts County,GA,0,0.0,32.0,no venue count published
+13037,Calhoun County,GA,0,0.0,32.0,no venue count published
+13039,Camden County,GA,3,11.0,37.0,
+13043,Candler County,GA,0,0.0,32.0,no venue count published
+13045,Carroll County,GA,2,14.0,42.0,
+13047,Catoosa County,GA,1,7.0,37.0,
+13049,Charlton County,GA,0,0.0,32.0,no venue count published
+13051,Chatham County,GA,10,159.0,171.0,
+13053,Chattahoochee County,GA,0,0.0,32.0,no venue count published
+13055,Chattooga County,GA,0,0.0,32.0,no venue count published
+13057,Cherokee County,GA,5,69.0,91.0,
+13059,Clarke County,GA,5,81.0,103.0,
+13061,Clay County,GA,0,0.0,32.0,no venue count published
+13063,Clayton County,GA,3,23.0,49.0,
+13065,Clinch County,GA,0,0.0,32.0,no venue count published
+13067,Cobb County,GA,11,241.0,251.0,
+13069,Coffee County,GA,2,6.0,34.0,
+13071,Colquitt County,GA,0,0.0,32.0,no venue count published
+13073,Columbia County,GA,3,29.0,55.0,
+13075,Cook County,GA,0,0.0,32.0,no venue count published
+13077,Coweta County,GA,2,21.0,49.0,
+13079,Crawford County,GA,0,0.0,32.0,no venue count published
+13081,Crisp County,GA,0,0.0,32.0,no venue count published
+13083,Dade County,GA,0,0.0,32.0,no venue count published
+13085,Dawson County,GA,1,3.0,33.0,
+13087,Decatur County,GA,0,0.0,32.0,no venue count published
+13089,DeKalb County,GA,11,211.0,221.0,
+13091,Dodge County,GA,0,0.0,32.0,no venue count published
+13093,Dooly County,GA,0,0.0,32.0,no venue count published
+13095,Dougherty County,GA,4,22.0,46.0,
+13097,Douglas County,GA,3,15.0,41.0,
+13099,Early County,GA,0,0.0,32.0,no venue count published
+13101,Echols County,GA,0,0.0,32.0,no venue count published
+13103,Effingham County,GA,0,0.0,32.0,no venue count published
+13105,Elbert County,GA,0,0.0,32.0,no venue count published
+13107,Emanuel County,GA,0,0.0,32.0,no venue count published
+13109,Evans County,GA,0,0.0,32.0,no venue count published
+13111,Fannin County,GA,1,5.0,35.0,
+13113,Fayette County,GA,5,45.0,67.0,
+13115,Floyd County,GA,2,12.0,40.0,
+13117,Forsyth County,GA,5,62.0,84.0,
+13119,Franklin County,GA,1,3.0,33.0,
+13121,Fulton County,GA,13,631.0,637.0,
+13123,Gilmer County,GA,1,3.0,33.0,
+13125,Glascock County,GA,0,0.0,32.0,no venue count published
+13127,Glynn County,GA,4,29.0,53.0,
+13129,Gordon County,GA,2,10.0,38.0,
+13131,Grady County,GA,0,0.0,32.0,no venue count published
+13133,Greene County,GA,0,0.0,32.0,no venue count published
+13135,Gwinnett County,GA,9,229.0,243.0,
+13137,Habersham County,GA,1,3.0,33.0,
+13139,Hall County,GA,4,35.0,59.0,
+13141,Hancock County,GA,0,0.0,32.0,no venue count published
+13143,Haralson County,GA,0,0.0,32.0,no venue count published
+13145,Harris County,GA,0,0.0,32.0,no venue count published
+13147,Hart County,GA,0,0.0,32.0,no venue count published
+13149,Heard County,GA,0,0.0,32.0,no venue count published
+13151,Henry County,GA,5,40.0,62.0,
+13153,Houston County,GA,5,41.0,63.0,
+13155,Irwin County,GA,0,0.0,32.0,no venue count published
+13157,Jackson County,GA,2,10.0,38.0,
+13159,Jasper County,GA,0,0.0,32.0,no venue count published
+13161,Jeff Davis County,GA,0,0.0,32.0,no venue count published
+13163,Jefferson County,GA,0,0.0,32.0,no venue count published
+13165,Jenkins County,GA,0,0.0,32.0,no venue count published
+13167,Johnson County,GA,0,0.0,32.0,no venue count published
+13169,Jones County,GA,0,0.0,32.0,no venue count published
+13171,Lamar County,GA,0,0.0,32.0,no venue count published
+13173,Lanier County,GA,0,0.0,32.0,no venue count published
+13175,Laurens County,GA,1,4.0,34.0,
+13177,Lee County,GA,0,0.0,32.0,no venue count published
+13179,Liberty County,GA,3,12.0,38.0,
+13181,Lincoln County,GA,0,0.0,32.0,no venue count published
+13183,Long County,GA,0,0.0,32.0,no venue count published
+13185,Lowndes County,GA,4,24.0,48.0,
+13187,Lumpkin County,GA,0,0.0,32.0,no venue count published
+13189,McDuffie County,GA,0,0.0,32.0,no venue count published
+13191,McIntosh County,GA,0,0.0,32.0,no venue count published
+13193,Macon County,GA,0,0.0,32.0,no venue count published
+13195,Madison County,GA,0,0.0,32.0,no venue count published
+13197,Marion County,GA,0,0.0,32.0,no venue count published
+13199,Meriwether County,GA,0,0.0,32.0,no venue count published
+13201,Miller County,GA,0,0.0,32.0,no venue count published
+13205,Mitchell County,GA,0,0.0,32.0,no venue count published
+13207,Monroe County,GA,1,3.0,33.0,
+13209,Montgomery County,GA,0,0.0,32.0,no venue count published
+13211,Morgan County,GA,0,0.0,32.0,no venue count published
+13213,Murray County,GA,0,0.0,32.0,no venue count published
+13215,Muscogee County,GA,6,72.0,92.0,
+13217,Newton County,GA,2,11.0,39.0,
+13219,Oconee County,GA,2,17.0,45.0,
+13221,Oglethorpe County,GA,0,0.0,32.0,no venue count published
+13223,Paulding County,GA,1,15.0,45.0,
+13225,Peach County,GA,1,4.0,34.0,
+13227,Pickens County,GA,0,0.0,32.0,no venue count published
+13229,Pierce County,GA,0,0.0,32.0,no venue count published
+13231,Pike County,GA,0,0.0,32.0,no venue count published
+13233,Polk County,GA,1,3.0,33.0,
+13235,Pulaski County,GA,0,0.0,32.0,no venue count published
+13237,Putnam County,GA,1,3.0,33.0,
+13239,Quitman County,GA,0,0.0,32.0,no venue count published
+13241,Rabun County,GA,0,0.0,32.0,no venue count published
+13243,Randolph County,GA,0,0.0,32.0,no venue count published
+13245,Richmond County,GA,7,80.0,98.0,
+13247,Rockdale County,GA,2,11.0,39.0,
+13249,Schley County,GA,0,0.0,32.0,no venue count published
+13251,Screven County,GA,0,0.0,32.0,no venue count published
+13253,Seminole County,GA,0,0.0,32.0,no venue count published
+13255,Spalding County,GA,3,12.0,38.0,
+13257,Stephens County,GA,1,4.0,34.0,
+13259,Stewart County,GA,0,0.0,32.0,no venue count published
+13261,Sumter County,GA,1,3.0,33.0,
+13263,Talbot County,GA,0,0.0,32.0,no venue count published
+13265,Taliaferro County,GA,0,0.0,32.0,no venue count published
+13267,Tattnall County,GA,0,0.0,32.0,no venue count published
+13269,Taylor County,GA,0,0.0,32.0,no venue count published
+13271,Telfair County,GA,0,0.0,32.0,no venue count published
+13273,Terrell County,GA,0,0.0,32.0,no venue count published
+13275,Thomas County,GA,2,10.0,38.0,
+13277,Tift County,GA,1,5.0,35.0,
+13279,Toombs County,GA,1,4.0,34.0,
+13281,Towns County,GA,0,0.0,32.0,no venue count published
+13283,Treutlen County,GA,0,0.0,32.0,no venue count published
+13285,Troup County,GA,3,14.0,40.0,
+13287,Turner County,GA,0,0.0,32.0,no venue count published
+13289,Twiggs County,GA,0,0.0,32.0,no venue count published
+13291,Union County,GA,0,0.0,32.0,no venue count published
+13293,Upson County,GA,0,0.0,32.0,no venue count published
+13295,Walker County,GA,0,0.0,32.0,no venue count published
+13297,Walton County,GA,2,7.0,35.0,
+13299,Ware County,GA,1,6.0,36.0,
+13301,Warren County,GA,0,0.0,32.0,no venue count published
+13303,Washington County,GA,0,0.0,32.0,no venue count published
+13305,Wayne County,GA,0,0.0,32.0,no venue count published
+13307,Webster County,GA,0,0.0,32.0,no venue count published
+13309,Wheeler County,GA,0,0.0,32.0,no venue count published
+13311,White County,GA,1,3.0,33.0,
+13313,Whitfield County,GA,4,21.0,45.0,
+13315,Wilcox County,GA,0,0.0,32.0,no venue count published
+13317,Wilkes County,GA,0,0.0,32.0,no venue count published
+13319,Wilkinson County,GA,0,0.0,32.0,no venue count published
+13321,Worth County,GA,0,0.0,32.0,no venue count published
+15001,Hawaii County,HI,8,62.0,78.0,
+15003,Honolulu County,HI,11,296.0,306.0,
+15005,Kalawao County,HI,0,0.0,32.0,no venue count published
+15007,Kauai County,HI,5,25.0,47.0,
+15009,Maui County,HI,10,85.0,97.0,
+16001,Ada County,ID,11,284.0,294.0,
+16003,Adams County,ID,1,3.0,33.0,
+16005,Bannock County,ID,4,35.0,59.0,
+16007,Bear Lake County,ID,0,0.0,32.0,no venue count published
+16009,Benewah County,ID,1,6.0,36.0,
+16011,Bingham County,ID,1,3.0,33.0,
+16013,Blaine County,ID,3,22.0,48.0,
+16015,Boise County,ID,0,0.0,32.0,no venue count published
+16017,Bonner County,ID,3,26.0,52.0,
+16019,Bonneville County,ID,6,38.0,58.0,
+16021,Boundary County,ID,0,0.0,32.0,no venue count published
+16023,Butte County,ID,0,0.0,32.0,no venue count published
+16025,Camas County,ID,0,0.0,32.0,no venue count published
+16027,Canyon County,ID,7,57.0,75.0,
+16029,Caribou County,ID,1,3.0,33.0,
+16031,Cassia County,ID,2,9.0,37.0,
+16033,Clark County,ID,0,0.0,32.0,no venue count published
+16035,Clearwater County,ID,1,5.0,35.0,
+16037,Custer County,ID,1,4.0,34.0,
+16039,Elmore County,ID,1,9.0,39.0,
+16041,Franklin County,ID,0,0.0,32.0,no venue count published
+16043,Fremont County,ID,1,3.0,33.0,
+16045,Gem County,ID,1,3.0,33.0,
+16047,Gooding County,ID,1,6.0,36.0,
+16049,Idaho County,ID,1,7.0,37.0,
+16051,Jefferson County,ID,2,9.0,37.0,
+16053,Jerome County,ID,1,4.0,34.0,
+16055,Kootenai County,ID,4,90.0,114.0,
+16057,Latah County,ID,4,29.0,53.0,
+16059,Lemhi County,ID,2,6.0,34.0,
+16061,Lewis County,ID,0,0.0,32.0,no venue count published
+16063,Lincoln County,ID,0,0.0,32.0,no venue count published
+16065,Madison County,ID,0,0.0,32.0,no venue count published
+16067,Minidoka County,ID,2,9.0,37.0,
+16069,Nez Perce County,ID,3,21.0,47.0,
+16071,Oneida County,ID,0,0.0,32.0,no venue count published
+16073,Owyhee County,ID,1,4.0,34.0,
+16075,Payette County,ID,0,0.0,32.0,no venue count published
+16077,Power County,ID,1,3.0,33.0,
+16079,Shoshone County,ID,2,15.0,43.0,
+16081,Teton County,ID,1,4.0,34.0,
+16083,Twin Falls County,ID,5,40.0,62.0,
+16085,Valley County,ID,2,8.0,36.0,
+16087,Washington County,ID,0,0.0,32.0,no venue count published
+17001,Adams County,IL,5,58.0,80.0,
+17003,Alexander County,IL,0,0.0,32.0,no venue count published
+17005,Bond County,IL,1,6.0,36.0,
+17007,Boone County,IL,3,20.0,46.0,
+17009,Brown County,IL,0,0.0,32.0,no venue count published
+17011,Bureau County,IL,2,26.0,54.0,
+17013,Calhoun County,IL,1,5.0,35.0,
+17015,Carroll County,IL,1,11.0,41.0,
+17017,Cass County,IL,1,6.0,36.0,
+17019,Champaign County,IL,6,119.0,139.0,
+17021,Christian County,IL,2,32.0,60.0,
+17023,Clark County,IL,2,7.0,35.0,
+17025,Clay County,IL,2,8.0,36.0,
+17027,Clinton County,IL,3,41.0,67.0,
+17029,Coles County,IL,4,37.0,61.0,
+17031,Cook County,IL,14,2290.0,2294.0,
+17033,Crawford County,IL,2,7.0,35.0,
+17035,Cumberland County,IL,2,7.0,35.0,
+17037,DeKalb County,IL,6,55.0,75.0,
+17039,De Witt County,IL,1,4.0,34.0,
+17041,Douglas County,IL,2,14.0,42.0,
+17043,DuPage County,IL,11,424.0,434.0,
+17045,Edgar County,IL,1,3.0,33.0,
+17047,Edwards County,IL,0,0.0,32.0,no venue count published
+17049,Effingham County,IL,4,34.0,58.0,
+17051,Fayette County,IL,2,7.0,35.0,
+17053,Ford County,IL,1,3.0,33.0,
+17055,Franklin County,IL,2,20.0,48.0,
+17057,Fulton County,IL,3,24.0,50.0,
+17059,Gallatin County,IL,0,0.0,32.0,no venue count published
+17061,Greene County,IL,1,5.0,35.0,
+17063,Grundy County,IL,3,33.0,59.0,
+17065,Hamilton County,IL,1,4.0,34.0,
+17067,Hancock County,IL,3,16.0,42.0,
+17069,Hardin County,IL,0,0.0,32.0,no venue count published
+17071,Henderson County,IL,0,0.0,32.0,no venue count published
+17073,Henry County,IL,5,35.0,57.0,
+17075,Iroquois County,IL,2,15.0,43.0,
+17077,Jackson County,IL,3,29.0,55.0,
+17079,Jasper County,IL,1,5.0,35.0,
+17081,Jefferson County,IL,3,18.0,44.0,
+17083,Jersey County,IL,3,16.0,42.0,
+17085,Jo Daviess County,IL,1,17.0,47.0,
+17087,Johnson County,IL,0,0.0,32.0,no venue count published
+17089,Kane County,IL,9,226.0,240.0,
+17091,Kankakee County,IL,6,66.0,86.0,
+17093,Kendall County,IL,4,43.0,67.0,
+17095,Knox County,IL,5,41.0,63.0,
+17097,Lake County,IL,11,375.0,385.0,
+17099,LaSalle County,IL,8,109.0,125.0,
+17101,Lawrence County,IL,2,9.0,37.0,
+17103,Lee County,IL,2,22.0,50.0,
+17105,Livingston County,IL,3,19.0,45.0,
+17107,Logan County,IL,2,16.0,44.0,
+17109,McDonough County,IL,3,16.0,42.0,
+17111,McHenry County,IL,6,154.0,174.0,
+17113,McLean County,IL,4,94.0,118.0,
+17115,Macon County,IL,4,58.0,82.0,
+17117,Macoupin County,IL,4,41.0,65.0,
+17119,Madison County,IL,6,188.0,208.0,
+17121,Marion County,IL,4,33.0,57.0,
+17123,Marshall County,IL,1,7.0,37.0,
+17125,Mason County,IL,1,13.0,43.0,
+17127,Massac County,IL,0,0.0,32.0,no venue count published
+17129,Menard County,IL,1,7.0,37.0,
+17131,Mercer County,IL,0,0.0,32.0,no venue count published
+17133,Monroe County,IL,4,35.0,59.0,
+17135,Montgomery County,IL,3,19.0,45.0,
+17137,Morgan County,IL,3,20.0,46.0,
+17139,Moultrie County,IL,1,9.0,39.0,
+17141,Ogle County,IL,3,34.0,60.0,
+17143,Peoria County,IL,7,139.0,157.0,
+17145,Perry County,IL,2,14.0,42.0,
+17147,Piatt County,IL,1,5.0,35.0,
+17149,Pike County,IL,1,4.0,34.0,
+17151,Pope County,IL,0,0.0,32.0,no venue count published
+17153,Pulaski County,IL,0,0.0,32.0,no venue count published
+17155,Putnam County,IL,0,0.0,32.0,no venue count published
+17157,Randolph County,IL,4,36.0,60.0,
+17159,Richland County,IL,2,12.0,40.0,
+17161,Rock Island County,IL,5,83.0,105.0,
+17163,St. Clair County,IL,5,142.0,164.0,
+17165,Saline County,IL,2,9.0,37.0,
+17167,Sangamon County,IL,6,164.0,184.0,
+17169,Schuyler County,IL,0,0.0,32.0,no venue count published
+17171,Scott County,IL,1,4.0,34.0,
+17173,Shelby County,IL,1,10.0,40.0,
+17175,Stark County,IL,1,3.0,33.0,
+17177,Stephenson County,IL,4,31.0,55.0,
+17179,Tazewell County,IL,6,83.0,103.0,
+17181,Union County,IL,2,10.0,38.0,
+17183,Vermilion County,IL,4,45.0,69.0,
+17185,Wabash County,IL,1,4.0,34.0,
+17187,Warren County,IL,3,16.0,42.0,
+17189,Washington County,IL,2,19.0,47.0,
+17191,Wayne County,IL,1,3.0,33.0,
+17193,White County,IL,1,6.0,36.0,
+17195,Whiteside County,IL,5,51.0,73.0,
+17197,Will County,IL,9,270.0,284.0,
+17199,Williamson County,IL,4,39.0,63.0,
+17201,Winnebago County,IL,9,176.0,190.0,
+17203,Woodford County,IL,3,12.0,38.0,
+18001,Adams County,IN,3,19.0,45.0,
+18003,Allen County,IN,12,181.0,189.0,
+18005,Bartholomew County,IN,3,26.0,52.0,
+18007,Benton County,IN,0,0.0,32.0,no venue count published
+18009,Blackford County,IN,1,4.0,34.0,
+18011,Boone County,IN,4,33.0,57.0,
+18013,Brown County,IN,0,0.0,32.0,no venue count published
+18015,Carroll County,IN,1,5.0,35.0,
+18017,Cass County,IN,2,15.0,43.0,
+18019,Clark County,IN,5,33.0,55.0,
+18021,Clay County,IN,2,8.0,36.0,
+18023,Clinton County,IN,1,4.0,34.0,
+18025,Crawford County,IN,0,0.0,32.0,no venue count published
+18027,Daviess County,IN,3,15.0,41.0,
+18029,Dearborn County,IN,4,24.0,48.0,
+18031,Decatur County,IN,4,12.0,36.0,
+18033,DeKalb County,IN,5,25.0,47.0,
+18035,Delaware County,IN,5,52.0,74.0,
+18037,Dubois County,IN,3,24.0,50.0,
+18039,Elkhart County,IN,8,83.0,99.0,
+18041,Fayette County,IN,1,4.0,34.0,
+18043,Floyd County,IN,5,31.0,53.0,
+18045,Fountain County,IN,1,3.0,33.0,
+18047,Franklin County,IN,1,3.0,33.0,
+18049,Fulton County,IN,2,13.0,41.0,
+18051,Gibson County,IN,2,11.0,39.0,
+18053,Grant County,IN,4,27.0,51.0,
+18055,Greene County,IN,2,13.0,41.0,
+18057,Hamilton County,IN,9,191.0,205.0,
+18059,Hancock County,IN,2,13.0,41.0,
+18061,Harrison County,IN,1,3.0,33.0,
+18063,Hendricks County,IN,6,65.0,85.0,
+18065,Henry County,IN,5,26.0,48.0,
+18067,Howard County,IN,4,36.0,60.0,
+18069,Huntington County,IN,4,28.0,52.0,
+18071,Jackson County,IN,3,19.0,45.0,
+18073,Jasper County,IN,3,14.0,40.0,
+18075,Jay County,IN,1,8.0,38.0,
+18077,Jefferson County,IN,2,13.0,41.0,
+18079,Jennings County,IN,0,0.0,32.0,no venue count published
+18081,Johnson County,IN,5,46.0,68.0,
+18083,Knox County,IN,3,16.0,42.0,
+18085,Kosciusko County,IN,5,38.0,60.0,
+18087,LaGrange County,IN,1,3.0,33.0,
+18089,Lake County,IN,8,222.0,238.0,
+18091,LaPorte County,IN,5,63.0,85.0,
+18093,Lawrence County,IN,2,13.0,41.0,
+18095,Madison County,IN,5,51.0,73.0,
+18097,Marion County,IN,12,457.0,465.0,
+18099,Marshall County,IN,3,17.0,43.0,
+18101,Martin County,IN,1,5.0,35.0,
+18103,Miami County,IN,3,14.0,40.0,
+18105,Monroe County,IN,5,61.0,83.0,
+18107,Montgomery County,IN,2,11.0,39.0,
+18109,Morgan County,IN,3,21.0,47.0,
+18111,Newton County,IN,1,4.0,34.0,
+18113,Noble County,IN,3,13.0,39.0,
+18115,Ohio County,IN,0,0.0,32.0,no venue count published
+18117,Orange County,IN,1,3.0,33.0,
+18119,Owen County,IN,2,9.0,37.0,
+18121,Parke County,IN,2,10.0,38.0,
+18123,Perry County,IN,2,8.0,36.0,
+18125,Pike County,IN,1,4.0,34.0,
+18127,Porter County,IN,5,65.0,87.0,
+18129,Posey County,IN,1,6.0,36.0,
+18131,Pulaski County,IN,2,6.0,34.0,
+18133,Putnam County,IN,2,15.0,43.0,
+18135,Randolph County,IN,1,7.0,37.0,
+18137,Ripley County,IN,3,15.0,41.0,
+18139,Rush County,IN,3,10.0,36.0,
+18141,St. Joseph County,IN,7,116.0,134.0,
+18143,Scott County,IN,2,7.0,35.0,
+18145,Shelby County,IN,2,8.0,36.0,
+18147,Spencer County,IN,1,4.0,34.0,
+18149,Starke County,IN,2,11.0,39.0,
+18151,Steuben County,IN,4,16.0,40.0,
+18153,Sullivan County,IN,1,6.0,36.0,
+18155,Switzerland County,IN,0,0.0,32.0,no venue count published
+18157,Tippecanoe County,IN,6,75.0,95.0,
+18159,Tipton County,IN,2,9.0,37.0,
+18161,Union County,IN,0,0.0,32.0,no venue count published
+18163,Vanderburgh County,IN,9,116.0,130.0,
+18165,Vermillion County,IN,2,9.0,37.0,
+18167,Vigo County,IN,6,64.0,84.0,
+18169,Wabash County,IN,4,15.0,39.0,
+18171,Warren County,IN,0,0.0,32.0,no venue count published
+18173,Warrick County,IN,4,26.0,50.0,
+18175,Washington County,IN,1,4.0,34.0,
+18177,Wayne County,IN,5,36.0,58.0,
+18179,Wells County,IN,1,4.0,34.0,
+18181,White County,IN,2,9.0,37.0,
+18183,Whitley County,IN,3,20.0,46.0,
+19001,Adair County,IA,1,3.0,33.0,
+19003,Adams County,IA,0,0.0,32.0,no venue count published
+19005,Allamakee County,IA,1,4.0,34.0,
+19007,Appanoose County,IA,0,0.0,32.0,no venue count published
+19009,Audubon County,IA,0,0.0,32.0,no venue count published
+19011,Benton County,IA,2,11.0,39.0,
+19013,Black Hawk County,IA,7,88.0,106.0,
+19015,Boone County,IA,3,11.0,37.0,
+19017,Bremer County,IA,2,9.0,37.0,
+19019,Buchanan County,IA,2,9.0,37.0,
+19021,Buena Vista County,IA,2,9.0,37.0,
+19023,Butler County,IA,1,5.0,35.0,
+19025,Calhoun County,IA,2,8.0,36.0,
+19027,Carroll County,IA,3,22.0,48.0,
+19029,Cass County,IA,3,9.0,35.0,
+19031,Cedar County,IA,2,9.0,37.0,
+19033,Cerro Gordo County,IA,4,29.0,53.0,
+19035,Cherokee County,IA,2,9.0,37.0,
+19037,Chickasaw County,IA,2,6.0,34.0,
+19039,Clarke County,IA,0,0.0,32.0,no venue count published
+19041,Clay County,IA,1,3.0,33.0,
+19043,Clayton County,IA,3,10.0,36.0,
+19045,Clinton County,IA,5,43.0,65.0,
+19047,Crawford County,IA,1,6.0,36.0,
+19049,Dallas County,IA,4,44.0,68.0,
+19051,Davis County,IA,0,0.0,32.0,no venue count published
+19053,Decatur County,IA,0,0.0,32.0,no venue count published
+19055,Delaware County,IA,2,9.0,37.0,
+19057,Des Moines County,IA,2,25.0,53.0,
+19059,Dickinson County,IA,4,30.0,54.0,
+19061,Dubuque County,IA,6,70.0,90.0,
+19063,Emmet County,IA,0,0.0,32.0,no venue count published
+19065,Fayette County,IA,2,10.0,38.0,
+19067,Floyd County,IA,1,3.0,33.0,
+19069,Franklin County,IA,1,3.0,33.0,
+19071,Fremont County,IA,0,0.0,32.0,no venue count published
+19073,Greene County,IA,1,3.0,33.0,
+19075,Grundy County,IA,1,5.0,35.0,
+19077,Guthrie County,IA,1,6.0,36.0,
+19079,Hamilton County,IA,1,3.0,33.0,
+19081,Hancock County,IA,2,7.0,35.0,
+19083,Hardin County,IA,3,16.0,42.0,
+19085,Harrison County,IA,2,6.0,34.0,
+19087,Henry County,IA,1,3.0,33.0,
+19089,Howard County,IA,1,6.0,36.0,
+19091,Humboldt County,IA,0,0.0,32.0,no venue count published
+19093,Ida County,IA,1,5.0,35.0,
+19095,Iowa County,IA,2,11.0,39.0,
+19097,Jackson County,IA,3,12.0,38.0,
+19099,Jasper County,IA,4,19.0,43.0,
+19101,Jefferson County,IA,1,5.0,35.0,
+19103,Johnson County,IA,6,79.0,99.0,
+19105,Jones County,IA,2,11.0,39.0,
+19107,Keokuk County,IA,0,0.0,32.0,no venue count published
+19109,Kossuth County,IA,1,4.0,34.0,
+19111,Lee County,IA,3,28.0,54.0,
+19113,Linn County,IA,10,133.0,145.0,
+19115,Louisa County,IA,0,0.0,32.0,no venue count published
+19117,Lucas County,IA,1,4.0,34.0,
+19119,Lyon County,IA,2,8.0,36.0,
+19121,Madison County,IA,1,3.0,33.0,
+19123,Mahaska County,IA,0,0.0,32.0,no venue count published
+19125,Marion County,IA,4,21.0,45.0,
+19127,Marshall County,IA,2,17.0,45.0,
+19129,Mills County,IA,2,7.0,35.0,
+19131,Mitchell County,IA,1,3.0,33.0,
+19133,Monona County,IA,1,3.0,33.0,
+19135,Monroe County,IA,1,3.0,33.0,
+19137,Montgomery County,IA,0,0.0,32.0,no venue count published
+19139,Muscatine County,IA,2,19.0,47.0,
+19141,O'Brien County,IA,3,12.0,38.0,
+19143,Osceola County,IA,0,0.0,32.0,no venue count published
+19145,Page County,IA,1,5.0,35.0,
+19147,Palo Alto County,IA,1,3.0,33.0,
+19149,Plymouth County,IA,4,18.0,42.0,
+19151,Pocahontas County,IA,1,4.0,34.0,
+19153,Polk County,IA,10,325.0,337.0,
+19155,Pottawattamie County,IA,4,42.0,66.0,
+19157,Poweshiek County,IA,3,9.0,35.0,
+19159,Ringgold County,IA,1,3.0,33.0,
+19161,Sac County,IA,0,0.0,32.0,no venue count published
+19163,Scott County,IA,7,137.0,155.0,
+19165,Shelby County,IA,1,7.0,37.0,
+19167,Sioux County,IA,5,18.0,40.0,
+19169,Story County,IA,5,53.0,75.0,
+19171,Tama County,IA,2,8.0,36.0,
+19173,Taylor County,IA,0,0.0,32.0,no venue count published
+19175,Union County,IA,1,3.0,33.0,
+19177,Van Buren County,IA,0,0.0,32.0,no venue count published
+19179,Wapello County,IA,3,11.0,37.0,
+19181,Warren County,IA,3,24.0,50.0,
+19183,Washington County,IA,3,13.0,39.0,
+19185,Wayne County,IA,0,0.0,32.0,no venue count published
+19187,Webster County,IA,2,18.0,46.0,
+19189,Winnebago County,IA,1,3.0,33.0,
+19191,Winneshiek County,IA,3,20.0,46.0,
+19193,Woodbury County,IA,6,72.0,92.0,
+19195,Worth County,IA,0,0.0,32.0,no venue count published
+19197,Wright County,IA,2,8.0,36.0,
+20001,Allen County,KS,0,0.0,32.0,no venue count published
+20003,Anderson County,KS,0,0.0,32.0,no venue count published
+20005,Atchison County,KS,2,7.0,35.0,
+20007,Barber County,KS,0,0.0,32.0,no venue count published
+20009,Barton County,KS,1,5.0,35.0,
+20011,Bourbon County,KS,0,0.0,32.0,no venue count published
+20013,Brown County,KS,1,3.0,33.0,
+20015,Butler County,KS,3,15.0,41.0,
+20017,Chase County,KS,0,0.0,32.0,no venue count published
+20019,Chautauqua County,KS,0,0.0,32.0,no venue count published
+20021,Cherokee County,KS,1,3.0,33.0,
+20023,Cheyenne County,KS,0,0.0,32.0,no venue count published
+20025,Clark County,KS,0,0.0,32.0,no venue count published
+20027,Clay County,KS,0,0.0,32.0,no venue count published
+20029,Cloud County,KS,1,3.0,33.0,
+20031,Coffey County,KS,0,0.0,32.0,no venue count published
+20033,Comanche County,KS,0,0.0,32.0,no venue count published
+20035,Cowley County,KS,3,14.0,40.0,
+20037,Crawford County,KS,3,14.0,40.0,
+20039,Decatur County,KS,0,0.0,32.0,no venue count published
+20041,Dickinson County,KS,2,7.0,35.0,
+20043,Doniphan County,KS,0,0.0,32.0,no venue count published
+20045,Douglas County,KS,5,63.0,85.0,
+20047,Edwards County,KS,0,0.0,32.0,no venue count published
+20049,Elk County,KS,0,0.0,32.0,no venue count published
+20051,Ellis County,KS,4,17.0,41.0,
+20053,Ellsworth County,KS,0,0.0,32.0,no venue count published
+20055,Finney County,KS,2,9.0,37.0,
+20057,Ford County,KS,2,9.0,37.0,
+20059,Franklin County,KS,1,4.0,34.0,
+20061,Geary County,KS,3,12.0,38.0,
+20063,Gove County,KS,0,0.0,32.0,no venue count published
+20065,Graham County,KS,0,0.0,32.0,no venue count published
+20067,Grant County,KS,0,0.0,32.0,no venue count published
+20069,Gray County,KS,0,0.0,32.0,no venue count published
+20071,Greeley County,KS,0,0.0,32.0,no venue count published
+20073,Greenwood County,KS,0,0.0,32.0,no venue count published
+20075,Hamilton County,KS,0,0.0,32.0,no venue count published
+20077,Harper County,KS,0,0.0,32.0,no venue count published
+20079,Harvey County,KS,1,5.0,35.0,
+20081,Haskell County,KS,0,0.0,32.0,no venue count published
+20083,Hodgeman County,KS,0,0.0,32.0,no venue count published
+20085,Jackson County,KS,0,0.0,32.0,no venue count published
+20087,Jefferson County,KS,0,0.0,32.0,no venue count published
+20089,Jewell County,KS,0,0.0,32.0,no venue count published
+20091,Johnson County,KS,10,233.0,245.0,
+20093,Kearny County,KS,0,0.0,32.0,no venue count published
+20095,Kingman County,KS,0,0.0,32.0,no venue count published
+20097,Kiowa County,KS,0,0.0,32.0,no venue count published
+20099,Labette County,KS,0,0.0,32.0,no venue count published
+20101,Lane County,KS,0,0.0,32.0,no venue count published
+20103,Leavenworth County,KS,3,21.0,47.0,
+20105,Lincoln County,KS,0,0.0,32.0,no venue count published
+20107,Linn County,KS,0,0.0,32.0,no venue count published
+20109,Logan County,KS,0,0.0,32.0,no venue count published
+20111,Lyon County,KS,3,19.0,45.0,
+20113,McPherson County,KS,4,14.0,38.0,
+20115,Marion County,KS,1,3.0,33.0,
+20117,Marshall County,KS,1,3.0,33.0,
+20119,Meade County,KS,0,0.0,32.0,no venue count published
+20121,Miami County,KS,2,8.0,36.0,
+20123,Mitchell County,KS,0,0.0,32.0,no venue count published
+20125,Montgomery County,KS,4,15.0,39.0,
+20127,Morris County,KS,0,0.0,32.0,no venue count published
+20129,Morton County,KS,1,3.0,33.0,
+20131,Nemaha County,KS,0,0.0,32.0,no venue count published
+20133,Neosho County,KS,1,3.0,33.0,
+20135,Ness County,KS,0,0.0,32.0,no venue count published
+20137,Norton County,KS,0,0.0,32.0,no venue count published
+20139,Osage County,KS,0,0.0,32.0,no venue count published
+20141,Osborne County,KS,0,0.0,32.0,no venue count published
+20143,Ottawa County,KS,0,0.0,32.0,no venue count published
+20145,Pawnee County,KS,0,0.0,32.0,no venue count published
+20147,Phillips County,KS,0,0.0,32.0,no venue count published
+20149,Pottawatomie County,KS,0,0.0,32.0,no venue count published
+20151,Pratt County,KS,0,0.0,32.0,no venue count published
+20153,Rawlins County,KS,0,0.0,32.0,no venue count published
+20155,Reno County,KS,3,10.0,36.0,
+20157,Republic County,KS,0,0.0,32.0,no venue count published
+20159,Rice County,KS,0,0.0,32.0,no venue count published
+20161,Riley County,KS,5,37.0,59.0,
+20163,Rooks County,KS,0,0.0,32.0,no venue count published
+20165,Rush County,KS,0,0.0,32.0,no venue count published
+20167,Russell County,KS,1,3.0,33.0,
+20169,Saline County,KS,4,24.0,48.0,
+20171,Scott County,KS,1,3.0,33.0,
+20173,Sedgwick County,KS,11,196.0,206.0,
+20175,Seward County,KS,1,4.0,34.0,
+20177,Shawnee County,KS,6,84.0,104.0,
+20179,Sheridan County,KS,0,0.0,32.0,no venue count published
+20181,Sherman County,KS,1,3.0,33.0,
+20183,Smith County,KS,0,0.0,32.0,no venue count published
+20185,Stafford County,KS,0,0.0,32.0,no venue count published
+20187,Stanton County,KS,0,0.0,32.0,no venue count published
+20189,Stevens County,KS,0,0.0,32.0,no venue count published
+20191,Sumner County,KS,0,0.0,32.0,no venue count published
+20193,Thomas County,KS,0,0.0,32.0,no venue count published
+20195,Trego County,KS,0,0.0,32.0,no venue count published
+20197,Wabaunsee County,KS,1,3.0,33.0,
+20199,Wallace County,KS,0,0.0,32.0,no venue count published
+20201,Washington County,KS,0,0.0,32.0,no venue count published
+20203,Wichita County,KS,0,0.0,32.0,no venue count published
+20205,Wilson County,KS,0,0.0,32.0,no venue count published
+20207,Woodson County,KS,0,0.0,32.0,no venue count published
+20209,Wyandotte County,KS,4,41.0,65.0,
+21001,Adair County,KY,0,0.0,32.0,no venue count published
+21003,Allen County,KY,0,0.0,32.0,no venue count published
+21005,Anderson County,KY,0,0.0,32.0,no venue count published
+21007,Ballard County,KY,0,0.0,32.0,no venue count published
+21009,Barren County,KY,3,9.0,35.0,
+21011,Bath County,KY,0,0.0,32.0,no venue count published
+21013,Bell County,KY,1,4.0,34.0,
+21015,Boone County,KY,2,19.0,47.0,
+21017,Bourbon County,KY,0,0.0,32.0,no venue count published
+21019,Boyd County,KY,2,8.0,36.0,
+21021,Boyle County,KY,2,9.0,37.0,
+21023,Bracken County,KY,0,0.0,32.0,no venue count published
+21025,Breathitt County,KY,0,0.0,32.0,no venue count published
+21027,Breckinridge County,KY,0,0.0,32.0,no venue count published
+21029,Bullitt County,KY,2,10.0,38.0,
+21031,Butler County,KY,1,3.0,33.0,
+21033,Caldwell County,KY,0,0.0,32.0,no venue count published
+21035,Calloway County,KY,1,3.0,33.0,
+21037,Campbell County,KY,4,57.0,81.0,
+21039,Carlisle County,KY,0,0.0,32.0,no venue count published
+21041,Carroll County,KY,0,0.0,32.0,no venue count published
+21043,Carter County,KY,1,3.0,33.0,
+21045,Casey County,KY,0,0.0,32.0,no venue count published
+21047,Christian County,KY,2,16.0,44.0,
+21049,Clark County,KY,0,0.0,32.0,no venue count published
+21051,Clay County,KY,0,0.0,32.0,no venue count published
+21053,Clinton County,KY,0,0.0,32.0,no venue count published
+21055,Crittenden County,KY,0,0.0,32.0,no venue count published
+21057,Cumberland County,KY,0,0.0,32.0,no venue count published
+21059,Daviess County,KY,6,37.0,57.0,
+21061,Edmonson County,KY,0,0.0,32.0,no venue count published
+21063,Elliott County,KY,0,0.0,32.0,no venue count published
+21065,Estill County,KY,0,0.0,32.0,no venue count published
+21067,Fayette County,KY,10,178.0,190.0,
+21069,Fleming County,KY,0,0.0,32.0,no venue count published
+21071,Floyd County,KY,0,0.0,32.0,no venue count published
+21073,Franklin County,KY,3,19.0,45.0,
+21075,Fulton County,KY,0,0.0,32.0,no venue count published
+21077,Gallatin County,KY,0,0.0,32.0,no venue count published
+21079,Garrard County,KY,0,0.0,32.0,no venue count published
+21081,Grant County,KY,0,0.0,32.0,no venue count published
+21083,Graves County,KY,1,3.0,33.0,
+21085,Grayson County,KY,0,0.0,32.0,no venue count published
+21087,Green County,KY,0,0.0,32.0,no venue count published
+21089,Greenup County,KY,0,0.0,32.0,no venue count published
+21091,Hancock County,KY,0,0.0,32.0,no venue count published
+21093,Hardin County,KY,4,20.0,44.0,
+21095,Harlan County,KY,2,6.0,34.0,
+21097,Harrison County,KY,0,0.0,32.0,no venue count published
+21099,Hart County,KY,0,0.0,32.0,no venue count published
+21101,Henderson County,KY,3,15.0,41.0,
+21103,Henry County,KY,0,0.0,32.0,no venue count published
+21105,Hickman County,KY,0,0.0,32.0,no venue count published
+21107,Hopkins County,KY,1,3.0,33.0,
+21109,Jackson County,KY,0,0.0,32.0,no venue count published
+21111,Jefferson County,KY,11,346.0,356.0,
+21113,Jessamine County,KY,2,11.0,39.0,
+21115,Johnson County,KY,0,0.0,32.0,no venue count published
+21117,Kenton County,KY,4,73.0,97.0,
+21119,Knott County,KY,0,0.0,32.0,no venue count published
+21121,Knox County,KY,0,0.0,32.0,no venue count published
+21123,Larue County,KY,0,0.0,32.0,no venue count published
+21125,Laurel County,KY,1,3.0,33.0,
+21127,Lawrence County,KY,0,0.0,32.0,no venue count published
+21129,Lee County,KY,0,0.0,32.0,no venue count published
+21131,Leslie County,KY,0,0.0,32.0,no venue count published
+21133,Letcher County,KY,0,0.0,32.0,no venue count published
+21135,Lewis County,KY,0,0.0,32.0,no venue count published
+21137,Lincoln County,KY,0,0.0,32.0,no venue count published
+21139,Livingston County,KY,0,0.0,32.0,no venue count published
+21141,Logan County,KY,0,0.0,32.0,no venue count published
+21143,Lyon County,KY,0,0.0,32.0,no venue count published
+21145,McCracken County,KY,3,20.0,46.0,
+21147,McCreary County,KY,0,0.0,32.0,no venue count published
+21149,McLean County,KY,0,0.0,32.0,no venue count published
+21151,Madison County,KY,3,16.0,42.0,
+21153,Magoffin County,KY,0,0.0,32.0,no venue count published
+21155,Marion County,KY,0,0.0,32.0,no venue count published
+21157,Marshall County,KY,2,6.0,34.0,
+21159,Martin County,KY,0,0.0,32.0,no venue count published
+21161,Mason County,KY,2,12.0,40.0,
+21163,Meade County,KY,2,9.0,37.0,
+21165,Menifee County,KY,0,0.0,32.0,no venue count published
+21167,Mercer County,KY,0,0.0,32.0,no venue count published
+21169,Metcalfe County,KY,0,0.0,32.0,no venue count published
+21171,Monroe County,KY,0,0.0,32.0,no venue count published
+21173,Montgomery County,KY,1,3.0,33.0,
+21175,Morgan County,KY,0,0.0,32.0,no venue count published
+21177,Muhlenberg County,KY,1,4.0,34.0,
+21179,Nelson County,KY,3,14.0,40.0,
+21181,Nicholas County,KY,0,0.0,32.0,no venue count published
+21183,Ohio County,KY,0,0.0,32.0,no venue count published
+21185,Oldham County,KY,3,17.0,43.0,
+21187,Owen County,KY,0,0.0,32.0,no venue count published
+21189,Owsley County,KY,0,0.0,32.0,no venue count published
+21191,Pendleton County,KY,0,0.0,32.0,no venue count published
+21193,Perry County,KY,0,0.0,32.0,no venue count published
+21195,Pike County,KY,1,3.0,33.0,
+21197,Powell County,KY,0,0.0,32.0,no venue count published
+21199,Pulaski County,KY,1,5.0,35.0,
+21201,Robertson County,KY,0,0.0,32.0,no venue count published
+21203,Rockcastle County,KY,0,0.0,32.0,no venue count published
+21205,Rowan County,KY,1,4.0,34.0,
+21207,Russell County,KY,0,0.0,32.0,no venue count published
+21209,Scott County,KY,2,6.0,34.0,
+21211,Shelby County,KY,2,8.0,36.0,
+21213,Simpson County,KY,1,4.0,34.0,
+21215,Spencer County,KY,0,0.0,32.0,no venue count published
+21217,Taylor County,KY,0,0.0,32.0,no venue count published
+21219,Todd County,KY,0,0.0,32.0,no venue count published
+21221,Trigg County,KY,0,0.0,32.0,no venue count published
+21223,Trimble County,KY,0,0.0,32.0,no venue count published
+21225,Union County,KY,0,0.0,32.0,no venue count published
+21227,Warren County,KY,5,43.0,65.0,
+21229,Washington County,KY,0,0.0,32.0,no venue count published
+21231,Wayne County,KY,0,0.0,32.0,no venue count published
+21233,Webster County,KY,0,0.0,32.0,no venue count published
+21235,Whitley County,KY,0,0.0,32.0,no venue count published
+21237,Wolfe County,KY,0,0.0,32.0,no venue count published
+21239,Woodford County,KY,1,4.0,34.0,
+22001,Acadia Parish,LA,2,12.0,40.0,
+22003,Allen Parish,LA,0,0.0,32.0,no venue count published
+22005,Ascension Parish,LA,3,32.0,58.0,
+22007,Assumption Parish,LA,0,0.0,32.0,no venue count published
+22009,Avoyelles Parish,LA,1,5.0,35.0,
+22011,Beauregard Parish,LA,1,3.0,33.0,
+22013,Bienville Parish,LA,0,0.0,32.0,no venue count published
+22015,Bossier Parish,LA,4,34.0,58.0,
+22017,Caddo Parish,LA,7,109.0,127.0,
+22019,Calcasieu Parish,LA,5,83.0,105.0,
+22021,Caldwell Parish,LA,0,0.0,32.0,no venue count published
+22023,Cameron Parish,LA,0,0.0,32.0,no venue count published
+22025,Catahoula Parish,LA,0,0.0,32.0,no venue count published
+22027,Claiborne Parish,LA,0,0.0,32.0,no venue count published
+22029,Concordia Parish,LA,0,0.0,32.0,no venue count published
+22031,De Soto Parish,LA,0,0.0,32.0,no venue count published
+22033,East Baton Rouge Parish,LA,9,211.0,225.0,
+22035,East Carroll Parish,LA,0,0.0,32.0,no venue count published
+22037,East Feliciana Parish,LA,0,0.0,32.0,no venue count published
+22039,Evangeline Parish,LA,0,0.0,32.0,no venue count published
+22041,Franklin Parish,LA,0,0.0,32.0,no venue count published
+22043,Grant Parish,LA,0,0.0,32.0,no venue count published
+22045,Iberia Parish,LA,1,6.0,36.0,
+22047,Iberville Parish,LA,1,4.0,34.0,
+22049,Jackson Parish,LA,0,0.0,32.0,no venue count published
+22051,Jefferson Parish,LA,9,201.0,215.0,
+22053,Jefferson Davis Parish,LA,2,11.0,39.0,
+22055,Lafayette Parish,LA,6,115.0,135.0,
+22057,Lafourche Parish,LA,4,35.0,59.0,
+22059,LaSalle Parish,LA,0,0.0,32.0,no venue count published
+22061,Lincoln Parish,LA,1,5.0,35.0,
+22063,Livingston Parish,LA,2,27.0,55.0,
+22065,Madison Parish,LA,0,0.0,32.0,no venue count published
+22067,Morehouse Parish,LA,0,0.0,32.0,no venue count published
+22069,Natchitoches Parish,LA,1,4.0,34.0,
+22071,Orleans Parish,LA,8,407.0,423.0,
+22073,Ouachita Parish,LA,5,52.0,74.0,
+22075,Plaquemines Parish,LA,2,10.0,38.0,
+22077,Pointe Coupee Parish,LA,1,7.0,37.0,
+22079,Rapides Parish,LA,4,28.0,52.0,
+22081,Red River Parish,LA,0,0.0,32.0,no venue count published
+22083,Richland Parish,LA,0,0.0,32.0,no venue count published
+22085,Sabine Parish,LA,0,0.0,32.0,no venue count published
+22087,St. Bernard Parish,LA,1,10.0,40.0,
+22089,St. Charles Parish,LA,2,14.0,42.0,
+22091,St. Helena Parish,LA,0,0.0,32.0,no venue count published
+22093,St. James Parish,LA,2,8.0,36.0,
+22095,St. John the Baptist Parish,LA,1,3.0,33.0,
+22097,St. Landry Parish,LA,3,21.0,47.0,
+22099,St. Martin Parish,LA,1,8.0,38.0,
+22101,St. Mary Parish,LA,1,9.0,39.0,
+22103,St. Tammany Parish,LA,6,94.0,114.0,
+22105,Tangipahoa Parish,LA,4,36.0,60.0,
+22107,Tensas Parish,LA,0,0.0,32.0,no venue count published
+22109,Terrebonne Parish,LA,3,34.0,60.0,
+22111,Union Parish,LA,0,0.0,32.0,no venue count published
+22113,Vermilion Parish,LA,2,12.0,40.0,
+22115,Vernon Parish,LA,2,11.0,39.0,
+22117,Washington Parish,LA,0,0.0,32.0,no venue count published
+22119,Webster Parish,LA,1,3.0,33.0,
+22121,West Baton Rouge Parish,LA,1,4.0,34.0,
+22123,West Carroll Parish,LA,0,0.0,32.0,no venue count published
+22125,West Feliciana Parish,LA,0,0.0,32.0,no venue count published
+22127,Winn Parish,LA,0,0.0,32.0,no venue count published
+23001,Androscoggin County,ME,5,56.0,78.0,
+23003,Aroostook County,ME,5,27.0,49.0,
+23005,Cumberland County,ME,12,284.0,292.0,
+23007,Franklin County,ME,2,9.0,37.0,
+23009,Hancock County,ME,7,53.0,71.0,
+23011,Kennebec County,ME,6,65.0,85.0,
+23013,Knox County,ME,7,40.0,58.0,
+23015,Lincoln County,ME,7,28.0,46.0,
+23017,Oxford County,ME,4,18.0,42.0,
+23019,Penobscot County,ME,6,63.0,83.0,
+23021,Piscataquis County,ME,1,3.0,33.0,
+23023,Sagadahoc County,ME,3,13.0,39.0,
+23025,Somerset County,ME,3,17.0,43.0,
+23027,Waldo County,ME,2,10.0,38.0,
+23029,Washington County,ME,2,9.0,37.0,
+23031,York County,ME,10,112.0,124.0,
+24001,Allegany County,MD,3,40.0,66.0,
+24003,Anne Arundel County,MD,10,211.0,223.0,
+24005,Baltimore County,MD,10,294.0,306.0,
+24009,Calvert County,MD,3,18.0,44.0,
+24011,Caroline County,MD,1,4.0,34.0,
+24013,Carroll County,MD,5,54.0,76.0,
+24015,Cecil County,MD,4,33.0,57.0,
+24017,Charles County,MD,4,36.0,60.0,
+24019,Dorchester County,MD,2,11.0,39.0,
+24021,Frederick County,MD,7,102.0,120.0,
+24023,Garrett County,MD,4,20.0,44.0,
+24025,Harford County,MD,8,87.0,103.0,
+24027,Howard County,MD,8,110.0,126.0,
+24029,Kent County,MD,1,7.0,37.0,
+24031,Montgomery County,MD,10,328.0,340.0,
+24033,Prince George's County,MD,10,166.0,178.0,
+24035,Queen Anne's County,MD,3,14.0,40.0,
+24037,St. Mary's County,MD,3,29.0,55.0,
+24039,Somerset County,MD,1,3.0,33.0,
+24041,Talbot County,MD,5,29.0,51.0,
+24043,Washington County,MD,8,68.0,84.0,
+24045,Wicomico County,MD,3,26.0,52.0,
+24047,Worcester County,MD,8,56.0,72.0,
+24510,Baltimore city,MD,9,292.0,306.0,
+25001,Barnstable County,MA,11,189.0,199.0,
+25003,Berkshire County,MA,9,88.0,102.0,
+25005,Bristol County,MA,11,249.0,259.0,
+25007,Dukes County,MA,5,26.0,48.0,
+25009,Essex County,MA,11,408.0,418.0,
+25011,Franklin County,MA,6,39.0,59.0,
+25013,Hampden County,MA,8,199.0,215.0,
+25015,Hampshire County,MA,9,89.0,103.0,
+25017,Middlesex County,MA,12,807.0,815.0,
+25019,Nantucket County,MA,4,22.0,46.0,
+25021,Norfolk County,MA,11,358.0,368.0,
+25023,Plymouth County,MA,12,297.0,305.0,
+25025,Suffolk County,MA,10,478.0,490.0,
+25027,Worcester County,MA,9,383.0,397.0,
+26001,Alcona County,MI,1,4.0,34.0,
+26003,Alger County,MI,1,4.0,34.0,
+26005,Allegan County,MI,5,31.0,53.0,
+26007,Alpena County,MI,2,12.0,40.0,
+26009,Antrim County,MI,2,6.0,34.0,
+26011,Arenac County,MI,1,4.0,34.0,
+26013,Baraga County,MI,1,3.0,33.0,
+26015,Barry County,MI,3,14.0,40.0,
+26017,Bay County,MI,5,63.0,85.0,
+26019,Benzie County,MI,3,14.0,40.0,
+26021,Berrien County,MI,10,89.0,101.0,
+26023,Branch County,MI,3,11.0,37.0,
+26025,Calhoun County,MI,9,63.0,77.0,
+26027,Cass County,MI,3,16.0,42.0,
+26029,Charlevoix County,MI,4,19.0,43.0,
+26031,Cheboygan County,MI,3,20.0,46.0,
+26033,Chippewa County,MI,3,24.0,50.0,
+26035,Clare County,MI,4,20.0,44.0,
+26037,Clinton County,MI,4,15.0,39.0,
+26039,Crawford County,MI,3,14.0,40.0,
+26041,Delta County,MI,4,33.0,57.0,
+26043,Dickinson County,MI,3,22.0,48.0,
+26045,Eaton County,MI,4,21.0,45.0,
+26047,Emmet County,MI,4,31.0,55.0,
+26049,Genesee County,MI,6,143.0,163.0,
+26051,Gladwin County,MI,1,4.0,34.0,
+26053,Gogebic County,MI,2,7.0,35.0,
+26055,Grand Traverse County,MI,5,49.0,71.0,
+26057,Gratiot County,MI,3,15.0,41.0,
+26059,Hillsdale County,MI,4,18.0,42.0,
+26061,Houghton County,MI,3,24.0,50.0,
+26063,Huron County,MI,3,17.0,43.0,
+26065,Ingham County,MI,7,99.0,117.0,
+26067,Ionia County,MI,5,18.0,40.0,
+26069,Iosco County,MI,4,20.0,44.0,
+26071,Iron County,MI,1,6.0,36.0,
+26073,Isabella County,MI,4,27.0,51.0,
+26075,Jackson County,MI,6,57.0,77.0,
+26077,Kalamazoo County,MI,10,111.0,123.0,
+26079,Kalkaska County,MI,2,7.0,35.0,
+26081,Kent County,MI,13,317.0,323.0,
+26083,Keweenaw County,MI,0,0.0,32.0,no venue count published
+26085,Lake County,MI,1,3.0,33.0,
+26087,Lapeer County,MI,5,28.0,50.0,
+26089,Leelanau County,MI,5,24.0,46.0,
+26091,Lenawee County,MI,5,36.0,58.0,
+26093,Livingston County,MI,6,64.0,84.0,
+26095,Luce County,MI,1,3.0,33.0,
+26097,Mackinac County,MI,1,4.0,34.0,
+26099,Macomb County,MI,9,274.0,288.0,
+26101,Manistee County,MI,2,13.0,41.0,
+26103,Marquette County,MI,5,50.0,72.0,
+26105,Mason County,MI,3,16.0,42.0,
+26107,Mecosta County,MI,3,17.0,43.0,
+26109,Menominee County,MI,2,7.0,35.0,
+26111,Midland County,MI,4,23.0,47.0,
+26113,Missaukee County,MI,1,4.0,34.0,
+26115,Monroe County,MI,4,55.0,79.0,
+26117,Montcalm County,MI,5,24.0,46.0,
+26119,Montmorency County,MI,0,0.0,32.0,no venue count published
+26121,Muskegon County,MI,6,80.0,100.0,
+26123,Newaygo County,MI,3,13.0,39.0,
+26125,Oakland County,MI,11,523.0,533.0,
+26127,Oceana County,MI,3,12.0,38.0,
+26129,Ogemaw County,MI,1,3.0,33.0,
+26131,Ontonagon County,MI,1,9.0,39.0,
+26133,Osceola County,MI,3,10.0,36.0,
+26135,Oscoda County,MI,1,3.0,33.0,
+26137,Otsego County,MI,3,9.0,35.0,
+26139,Ottawa County,MI,8,98.0,114.0,
+26141,Presque Isle County,MI,1,7.0,37.0,
+26143,Roscommon County,MI,3,19.0,45.0,
+26145,Saginaw County,MI,8,93.0,109.0,
+26147,St. Clair County,MI,6,54.0,74.0,
+26149,St. Joseph County,MI,3,20.0,46.0,
+26151,Sanilac County,MI,2,10.0,38.0,
+26153,Schoolcraft County,MI,0,0.0,32.0,no venue count published
+26155,Shiawassee County,MI,4,22.0,46.0,
+26157,Tuscola County,MI,3,23.0,49.0,
+26159,Van Buren County,MI,5,29.0,51.0,
+26161,Washtenaw County,MI,10,168.0,180.0,
+26163,Wayne County,MI,11,611.0,621.0,
+26165,Wexford County,MI,4,20.0,44.0,
+27001,Aitkin County,MN,2,27.0,55.0,
+27003,Anoka County,MN,7,94.0,112.0,
+27005,Becker County,MN,3,16.0,42.0,
+27007,Beltrami County,MN,5,33.0,55.0,
+27009,Benton County,MN,3,19.0,45.0,
+27011,Big Stone County,MN,1,4.0,34.0,
+27013,Blue Earth County,MN,4,38.0,62.0,
+27015,Brown County,MN,4,27.0,51.0,
+27017,Carlton County,MN,2,18.0,46.0,
+27019,Carver County,MN,4,53.0,77.0,
+27021,Cass County,MN,3,25.0,51.0,
+27023,Chippewa County,MN,2,13.0,41.0,
+27025,Chisago County,MN,5,26.0,48.0,
+27027,Clay County,MN,6,40.0,60.0,
+27029,Clearwater County,MN,1,6.0,36.0,
+27031,Cook County,MN,1,5.0,35.0,
+27033,Cottonwood County,MN,1,6.0,36.0,
+27035,Crow Wing County,MN,4,63.0,87.0,
+27037,Dakota County,MN,8,164.0,180.0,
+27039,Dodge County,MN,4,12.0,36.0,
+27041,Douglas County,MN,4,32.0,56.0,
+27043,Faribault County,MN,2,13.0,41.0,
+27045,Fillmore County,MN,4,27.0,51.0,
+27047,Freeborn County,MN,4,30.0,54.0,
+27049,Goodhue County,MN,6,41.0,61.0,
+27051,Grant County,MN,2,7.0,35.0,
+27053,Hennepin County,MN,12,654.0,662.0,
+27055,Houston County,MN,2,10.0,38.0,
+27057,Hubbard County,MN,2,10.0,38.0,
+27059,Isanti County,MN,3,10.0,36.0,
+27061,Itasca County,MN,5,34.0,56.0,
+27063,Jackson County,MN,0,0.0,32.0,no venue count published
+27065,Kanabec County,MN,1,3.0,33.0,
+27067,Kandiyohi County,MN,4,20.0,44.0,
+27069,Kittson County,MN,2,8.0,36.0,
+27071,Koochiching County,MN,2,7.0,35.0,
+27073,Lac qui Parle County,MN,2,6.0,34.0,
+27075,Lake County,MN,2,7.0,35.0,
+27077,Lake of the Woods County,MN,1,4.0,34.0,
+27079,Le Sueur County,MN,4,35.0,59.0,
+27081,Lincoln County,MN,0,0.0,32.0,no venue count published
+27083,Lyon County,MN,4,21.0,45.0,
+27085,McLeod County,MN,4,28.0,52.0,
+27087,Mahnomen County,MN,0,0.0,32.0,no venue count published
+27089,Marshall County,MN,2,17.0,45.0,
+27091,Martin County,MN,4,20.0,44.0,
+27093,Meeker County,MN,2,16.0,44.0,
+27095,Mille Lacs County,MN,4,27.0,51.0,
+27097,Morrison County,MN,4,50.0,74.0,
+27099,Mower County,MN,3,19.0,45.0,
+27101,Murray County,MN,3,9.0,35.0,
+27103,Nicollet County,MN,2,10.0,38.0,
+27105,Nobles County,MN,2,9.0,37.0,
+27107,Norman County,MN,1,3.0,33.0,
+27109,Olmsted County,MN,8,77.0,93.0,
+27111,Otter Tail County,MN,6,47.0,67.0,
+27113,Pennington County,MN,1,5.0,35.0,
+27115,Pine County,MN,3,27.0,53.0,
+27117,Pipestone County,MN,0,0.0,32.0,no venue count published
+27119,Polk County,MN,4,27.0,51.0,
+27121,Pope County,MN,2,8.0,36.0,
+27123,Ramsey County,MN,13,270.0,276.0,
+27125,Red Lake County,MN,2,6.0,34.0,
+27127,Redwood County,MN,2,17.0,45.0,
+27129,Renville County,MN,3,13.0,39.0,
+27131,Rice County,MN,4,35.0,59.0,
+27133,Rock County,MN,2,6.0,34.0,
+27135,Roseau County,MN,2,13.0,41.0,
+27137,St. Louis County,MN,8,171.0,187.0,
+27139,Scott County,MN,5,55.0,77.0,
+27141,Sherburne County,MN,4,36.0,60.0,
+27143,Sibley County,MN,2,8.0,36.0,
+27145,Stearns County,MN,8,136.0,152.0,
+27147,Steele County,MN,4,25.0,49.0,
+27149,Stevens County,MN,1,3.0,33.0,
+27151,Swift County,MN,2,9.0,37.0,
+27153,Todd County,MN,3,25.0,51.0,
+27155,Traverse County,MN,0,0.0,32.0,no venue count published
+27157,Wabasha County,MN,3,23.0,49.0,
+27159,Wadena County,MN,1,6.0,36.0,
+27161,Waseca County,MN,3,15.0,41.0,
+27163,Washington County,MN,6,114.0,134.0,
+27165,Watonwan County,MN,1,6.0,36.0,
+27167,Wilkin County,MN,0,0.0,32.0,no venue count published
+27169,Winona County,MN,5,54.0,76.0,
+27171,Wright County,MN,6,76.0,96.0,
+27173,Yellow Medicine County,MN,2,10.0,38.0,
+28001,Adams County,MS,2,9.0,37.0,
+28003,Alcorn County,MS,0,0.0,32.0,no venue count published
+28005,Amite County,MS,0,0.0,32.0,no venue count published
+28007,Attala County,MS,0,0.0,32.0,no venue count published
+28009,Benton County,MS,0,0.0,32.0,no venue count published
+28011,Bolivar County,MS,2,7.0,35.0,
+28013,Calhoun County,MS,0,0.0,32.0,no venue count published
+28015,Carroll County,MS,0,0.0,32.0,no venue count published
+28017,Chickasaw County,MS,0,0.0,32.0,no venue count published
+28019,Choctaw County,MS,0,0.0,32.0,no venue count published
+28021,Claiborne County,MS,0,0.0,32.0,no venue count published
+28023,Clarke County,MS,0,0.0,32.0,no venue count published
+28025,Clay County,MS,1,3.0,33.0,
+28027,Coahoma County,MS,1,3.0,33.0,
+28029,Copiah County,MS,0,0.0,32.0,no venue count published
+28031,Covington County,MS,0,0.0,32.0,no venue count published
+28033,DeSoto County,MS,4,32.0,56.0,
+28035,Forrest County,MS,3,21.0,47.0,
+28037,Franklin County,MS,0,0.0,32.0,no venue count published
+28039,George County,MS,0,0.0,32.0,no venue count published
+28041,Greene County,MS,0,0.0,32.0,no venue count published
+28043,Grenada County,MS,1,4.0,34.0,
+28045,Hancock County,MS,3,14.0,40.0,
+28047,Harrison County,MS,6,75.0,95.0,
+28049,Hinds County,MS,5,69.0,91.0,
+28051,Holmes County,MS,0,0.0,32.0,no venue count published
+28053,Humphreys County,MS,0,0.0,32.0,no venue count published
+28055,Issaquena County,MS,0,0.0,32.0,no venue count published
+28057,Itawamba County,MS,0,0.0,32.0,no venue count published
+28059,Jackson County,MS,4,40.0,64.0,
+28061,Jasper County,MS,0,0.0,32.0,no venue count published
+28063,Jefferson County,MS,0,0.0,32.0,no venue count published
+28065,Jefferson Davis County,MS,0,0.0,32.0,no venue count published
+28067,Jones County,MS,1,3.0,33.0,
+28069,Kemper County,MS,0,0.0,32.0,no venue count published
+28071,Lafayette County,MS,3,26.0,52.0,
+28073,Lamar County,MS,2,12.0,40.0,
+28075,Lauderdale County,MS,3,17.0,43.0,
+28077,Lawrence County,MS,0,0.0,32.0,no venue count published
+28079,Leake County,MS,0,0.0,32.0,no venue count published
+28081,Lee County,MS,4,21.0,45.0,
+28083,Leflore County,MS,1,4.0,34.0,
+28085,Lincoln County,MS,1,3.0,33.0,
+28087,Lowndes County,MS,4,20.0,44.0,
+28089,Madison County,MS,3,31.0,57.0,
+28091,Marion County,MS,1,3.0,33.0,
+28093,Marshall County,MS,0,0.0,32.0,no venue count published
+28095,Monroe County,MS,1,3.0,33.0,
+28097,Montgomery County,MS,0,0.0,32.0,no venue count published
+28099,Neshoba County,MS,0,0.0,32.0,no venue count published
+28101,Newton County,MS,1,3.0,33.0,
+28103,Noxubee County,MS,0,0.0,32.0,no venue count published
+28105,Oktibbeha County,MS,3,14.0,40.0,
+28107,Panola County,MS,0,0.0,32.0,no venue count published
+28109,Pearl River County,MS,1,4.0,34.0,
+28111,Perry County,MS,0,0.0,32.0,no venue count published
+28113,Pike County,MS,1,4.0,34.0,
+28115,Pontotoc County,MS,0,0.0,32.0,no venue count published
+28117,Prentiss County,MS,0,0.0,32.0,no venue count published
+28119,Quitman County,MS,0,0.0,32.0,no venue count published
+28121,Rankin County,MS,5,39.0,61.0,
+28123,Scott County,MS,0,0.0,32.0,no venue count published
+28125,Sharkey County,MS,0,0.0,32.0,no venue count published
+28127,Simpson County,MS,0,0.0,32.0,no venue count published
+28129,Smith County,MS,0,0.0,32.0,no venue count published
+28131,Stone County,MS,0,0.0,32.0,no venue count published
+28133,Sunflower County,MS,0,0.0,32.0,no venue count published
+28135,Tallahatchie County,MS,0,0.0,32.0,no venue count published
+28137,Tate County,MS,0,0.0,32.0,no venue count published
+28139,Tippah County,MS,0,0.0,32.0,no venue count published
+28141,Tishomingo County,MS,0,0.0,32.0,no venue count published
+28143,Tunica County,MS,0,0.0,32.0,no venue count published
+28145,Union County,MS,0,0.0,32.0,no venue count published
+28147,Walthall County,MS,0,0.0,32.0,no venue count published
+28149,Warren County,MS,3,12.0,38.0,
+28151,Washington County,MS,1,4.0,34.0,
+28153,Wayne County,MS,0,0.0,32.0,no venue count published
+28155,Webster County,MS,0,0.0,32.0,no venue count published
+28157,Wilkinson County,MS,0,0.0,32.0,no venue count published
+28159,Winston County,MS,0,0.0,32.0,no venue count published
+28161,Yalobusha County,MS,0,0.0,32.0,no venue count published
+28163,Yazoo County,MS,0,0.0,32.0,no venue count published
+29001,Adair County,MO,2,8.0,36.0,
+29003,Andrew County,MO,0,0.0,32.0,no venue count published
+29005,Atchison County,MO,0,0.0,32.0,no venue count published
+29007,Audrain County,MO,0,0.0,32.0,no venue count published
+29009,Barry County,MO,2,6.0,34.0,
+29011,Barton County,MO,0,0.0,32.0,no venue count published
+29013,Bates County,MO,0,0.0,32.0,no venue count published
+29015,Benton County,MO,2,6.0,34.0,
+29017,Bollinger County,MO,0,0.0,32.0,no venue count published
+29019,Boone County,MO,6,101.0,121.0,
+29021,Buchanan County,MO,4,42.0,66.0,
+29023,Butler County,MO,3,18.0,44.0,
+29025,Caldwell County,MO,0,0.0,32.0,no venue count published
+29027,Callaway County,MO,4,13.0,37.0,
+29029,Camden County,MO,4,23.0,47.0,
+29031,Cape Girardeau County,MO,4,31.0,55.0,
+29033,Carroll County,MO,0,0.0,32.0,no venue count published
+29035,Carter County,MO,0,0.0,32.0,no venue count published
+29037,Cass County,MO,4,21.0,45.0,
+29039,Cedar County,MO,0,0.0,32.0,no venue count published
+29041,Chariton County,MO,1,4.0,34.0,
+29043,Christian County,MO,2,12.0,40.0,
+29045,Clark County,MO,0,0.0,32.0,no venue count published
+29047,Clay County,MO,5,63.0,85.0,
+29049,Clinton County,MO,0,0.0,32.0,no venue count published
+29051,Cole County,MO,3,33.0,59.0,
+29053,Cooper County,MO,1,4.0,34.0,
+29055,Crawford County,MO,0,0.0,32.0,no venue count published
+29057,Dade County,MO,0,0.0,32.0,no venue count published
+29059,Dallas County,MO,0,0.0,32.0,no venue count published
+29061,Daviess County,MO,0,0.0,32.0,no venue count published
+29063,DeKalb County,MO,0,0.0,32.0,no venue count published
+29065,Dent County,MO,0,0.0,32.0,no venue count published
+29067,Douglas County,MO,0,0.0,32.0,no venue count published
+29069,Dunklin County,MO,2,6.0,34.0,
+29071,Franklin County,MO,6,60.0,80.0,
+29073,Gasconade County,MO,1,6.0,36.0,
+29075,Gentry County,MO,0,0.0,32.0,no venue count published
+29077,Greene County,MO,10,163.0,175.0,
+29079,Grundy County,MO,0,0.0,32.0,no venue count published
+29081,Harrison County,MO,0,0.0,32.0,no venue count published
+29083,Henry County,MO,2,7.0,35.0,
+29085,Hickory County,MO,0,0.0,32.0,no venue count published
+29087,Holt County,MO,0,0.0,32.0,no venue count published
+29089,Howard County,MO,0,0.0,32.0,no venue count published
+29091,Howell County,MO,1,4.0,34.0,
+29093,Iron County,MO,1,4.0,34.0,
+29095,Jackson County,MO,11,342.0,352.0,
+29097,Jasper County,MO,8,48.0,64.0,
+29099,Jefferson County,MO,5,58.0,80.0,
+29101,Johnson County,MO,3,15.0,41.0,
+29103,Knox County,MO,0,0.0,32.0,no venue count published
+29105,Laclede County,MO,2,6.0,34.0,
+29107,Lafayette County,MO,0,0.0,32.0,no venue count published
+29109,Lawrence County,MO,0,0.0,32.0,no venue count published
+29111,Lewis County,MO,0,0.0,32.0,no venue count published
+29113,Lincoln County,MO,1,3.0,33.0,
+29115,Linn County,MO,1,3.0,33.0,
+29117,Livingston County,MO,2,7.0,35.0,
+29119,McDonald County,MO,0,0.0,32.0,no venue count published
+29121,Macon County,MO,0,0.0,32.0,no venue count published
+29123,Madison County,MO,0,0.0,32.0,no venue count published
+29125,Maries County,MO,0,0.0,32.0,no venue count published
+29127,Marion County,MO,3,11.0,37.0,
+29129,Mercer County,MO,0,0.0,32.0,no venue count published
+29131,Miller County,MO,2,9.0,37.0,
+29133,Mississippi County,MO,0,0.0,32.0,no venue count published
+29135,Moniteau County,MO,1,4.0,34.0,
+29137,Monroe County,MO,0,0.0,32.0,no venue count published
+29139,Montgomery County,MO,0,0.0,32.0,no venue count published
+29141,Morgan County,MO,1,4.0,34.0,
+29143,New Madrid County,MO,0,0.0,32.0,no venue count published
+29145,Newton County,MO,2,6.0,34.0,
+29147,Nodaway County,MO,1,5.0,35.0,
+29149,Oregon County,MO,0,0.0,32.0,no venue count published
+29151,Osage County,MO,0,0.0,32.0,no venue count published
+29153,Ozark County,MO,0,0.0,32.0,no venue count published
+29155,Pemiscot County,MO,0,0.0,32.0,no venue count published
+29157,Perry County,MO,2,14.0,42.0,
+29159,Pettis County,MO,3,11.0,37.0,
+29161,Phelps County,MO,3,18.0,44.0,
+29163,Pike County,MO,1,3.0,33.0,
+29165,Platte County,MO,3,29.0,55.0,
+29167,Polk County,MO,1,3.0,33.0,
+29169,Pulaski County,MO,2,11.0,39.0,
+29171,Putnam County,MO,0,0.0,32.0,no venue count published
+29173,Ralls County,MO,0,0.0,32.0,no venue count published
+29175,Randolph County,MO,2,7.0,35.0,
+29177,Ray County,MO,1,3.0,33.0,
+29179,Reynolds County,MO,0,0.0,32.0,no venue count published
+29181,Ripley County,MO,0,0.0,32.0,no venue count published
+29183,St. Charles County,MO,8,169.0,185.0,
+29185,St. Clair County,MO,0,0.0,32.0,no venue count published
+29186,Ste. Genevieve County,MO,1,6.0,36.0,
+29187,St. Francois County,MO,3,19.0,45.0,
+29189,St. Louis County,MO,12,409.0,417.0,
+29195,Saline County,MO,0,0.0,32.0,no venue count published
+29197,Schuyler County,MO,0,0.0,32.0,no venue count published
+29199,Scotland County,MO,0,0.0,32.0,no venue count published
+29201,Scott County,MO,2,11.0,39.0,
+29203,Shannon County,MO,0,0.0,32.0,no venue count published
+29205,Shelby County,MO,0,0.0,32.0,no venue count published
+29207,Stoddard County,MO,1,4.0,34.0,
+29209,Stone County,MO,1,3.0,33.0,
+29211,Sullivan County,MO,0,0.0,32.0,no venue count published
+29213,Taney County,MO,9,69.0,83.0,
+29215,Texas County,MO,0,0.0,32.0,no venue count published
+29217,Vernon County,MO,1,4.0,34.0,
+29219,Warren County,MO,2,7.0,35.0,
+29221,Washington County,MO,0,0.0,32.0,no venue count published
+29223,Wayne County,MO,0,0.0,32.0,no venue count published
+29225,Webster County,MO,0,0.0,32.0,no venue count published
+29227,Worth County,MO,0,0.0,32.0,no venue count published
+29229,Wright County,MO,0,0.0,32.0,no venue count published
+29510,St. Louis city,MO,11,265.0,275.0,
+30001,Beaverhead County,MT,2,13.0,41.0,
+30003,Big Horn County,MT,0,0.0,32.0,no venue count published
+30005,Blaine County,MT,1,3.0,33.0,
+30007,Broadwater County,MT,1,7.0,37.0,
+30009,Carbon County,MT,2,14.0,42.0,
+30011,Carter County,MT,0,0.0,32.0,no venue count published
+30013,Cascade County,MT,4,73.0,97.0,
+30015,Chouteau County,MT,1,5.0,35.0,
+30017,Custer County,MT,2,8.0,36.0,
+30019,Daniels County,MT,1,4.0,34.0,
+30021,Dawson County,MT,1,3.0,33.0,
+30023,Deer Lodge County,MT,1,9.0,39.0,
+30025,Fallon County,MT,1,4.0,34.0,
+30027,Fergus County,MT,2,13.0,41.0,
+30029,Flathead County,MT,9,104.0,118.0,
+30031,Gallatin County,MT,9,128.0,142.0,
+30033,Garfield County,MT,0,0.0,32.0,no venue count published
+30035,Glacier County,MT,1,5.0,35.0,
+30037,Golden Valley County,MT,0,0.0,32.0,no venue count published
+30039,Granite County,MT,1,3.0,33.0,
+30041,Hill County,MT,3,20.0,46.0,
+30043,Jefferson County,MT,1,7.0,37.0,
+30045,Judith Basin County,MT,0,0.0,32.0,no venue count published
+30047,Lake County,MT,3,22.0,48.0,
+30049,Lewis and Clark County,MT,4,55.0,79.0,
+30051,Liberty County,MT,0,0.0,32.0,no venue count published
+30053,Lincoln County,MT,3,19.0,45.0,
+30055,McCone County,MT,0,0.0,32.0,no venue count published
+30057,Madison County,MT,2,12.0,40.0,
+30059,Meagher County,MT,1,3.0,33.0,
+30061,Mineral County,MT,1,6.0,36.0,
+30063,Missoula County,MT,5,93.0,115.0,
+30065,Musselshell County,MT,0,0.0,32.0,no venue count published
+30067,Park County,MT,2,20.0,48.0,
+30069,Petroleum County,MT,0,0.0,32.0,no venue count published
+30071,Phillips County,MT,1,7.0,37.0,
+30073,Pondera County,MT,1,4.0,34.0,
+30075,Powder River County,MT,0,0.0,32.0,no venue count published
+30077,Powell County,MT,1,6.0,36.0,
+30079,Prairie County,MT,0,0.0,32.0,no venue count published
+30081,Ravalli County,MT,4,26.0,50.0,
+30083,Richland County,MT,2,11.0,39.0,
+30085,Roosevelt County,MT,1,9.0,39.0,
+30087,Rosebud County,MT,1,6.0,36.0,
+30089,Sanders County,MT,2,11.0,39.0,
+30091,Sheridan County,MT,1,5.0,35.0,
+30093,Silver Bow County,MT,3,45.0,71.0,
+30095,Stillwater County,MT,1,5.0,35.0,
+30097,Sweet Grass County,MT,0,0.0,32.0,no venue count published
+30099,Teton County,MT,1,5.0,35.0,
+30101,Toole County,MT,1,5.0,35.0,
+30103,Treasure County,MT,0,0.0,32.0,no venue count published
+30105,Valley County,MT,1,9.0,39.0,
+30107,Wheatland County,MT,1,4.0,34.0,
+30109,Wibaux County,MT,0,0.0,32.0,no venue count published
+30111,Yellowstone County,MT,10,149.0,161.0,
+31001,Adams County,NE,3,20.0,46.0,
+31003,Antelope County,NE,1,3.0,33.0,
+31005,Arthur County,NE,0,0.0,32.0,no venue count published
+31007,Banner County,NE,0,0.0,32.0,no venue count published
+31009,Blaine County,NE,0,0.0,32.0,no venue count published
+31011,Boone County,NE,1,3.0,33.0,
+31013,Box Butte County,NE,2,6.0,34.0,
+31015,Boyd County,NE,0,0.0,32.0,no venue count published
+31017,Brown County,NE,0,0.0,32.0,no venue count published
+31019,Buffalo County,NE,6,40.0,60.0,
+31021,Burt County,NE,1,3.0,33.0,
+31023,Butler County,NE,1,4.0,34.0,
+31025,Cass County,NE,1,3.0,33.0,
+31027,Cedar County,NE,1,3.0,33.0,
+31029,Chase County,NE,0,0.0,32.0,no venue count published
+31031,Cherry County,NE,1,3.0,33.0,
+31033,Cheyenne County,NE,0,0.0,32.0,no venue count published
+31035,Clay County,NE,0,0.0,32.0,no venue count published
+31037,Colfax County,NE,0,0.0,32.0,no venue count published
+31039,Cuming County,NE,0,0.0,32.0,no venue count published
+31041,Custer County,NE,1,3.0,33.0,
+31043,Dakota County,NE,3,11.0,37.0,
+31045,Dawes County,NE,0,0.0,32.0,no venue count published
+31047,Dawson County,NE,4,14.0,38.0,
+31049,Deuel County,NE,0,0.0,32.0,no venue count published
+31051,Dixon County,NE,1,4.0,34.0,
+31053,Dodge County,NE,5,26.0,48.0,
+31055,Douglas County,NE,10,460.0,472.0,
+31057,Dundy County,NE,0,0.0,32.0,no venue count published
+31059,Fillmore County,NE,0,0.0,32.0,no venue count published
+31061,Franklin County,NE,1,3.0,33.0,
+31063,Frontier County,NE,0,0.0,32.0,no venue count published
+31065,Furnas County,NE,0,0.0,32.0,no venue count published
+31067,Gage County,NE,4,17.0,41.0,
+31069,Garden County,NE,0,0.0,32.0,no venue count published
+31071,Garfield County,NE,0,0.0,32.0,no venue count published
+31073,Gosper County,NE,0,0.0,32.0,no venue count published
+31075,Grant County,NE,0,0.0,32.0,no venue count published
+31077,Greeley County,NE,0,0.0,32.0,no venue count published
+31079,Hall County,NE,4,45.0,69.0,
+31081,Hamilton County,NE,0,0.0,32.0,no venue count published
+31083,Harlan County,NE,0,0.0,32.0,no venue count published
+31085,Hayes County,NE,0,0.0,32.0,no venue count published
+31087,Hitchcock County,NE,0,0.0,32.0,no venue count published
+31089,Holt County,NE,1,4.0,34.0,
+31091,Hooker County,NE,1,3.0,33.0,
+31093,Howard County,NE,0,0.0,32.0,no venue count published
+31095,Jefferson County,NE,0,0.0,32.0,no venue count published
+31097,Johnson County,NE,0,0.0,32.0,no venue count published
+31099,Kearney County,NE,0,0.0,32.0,no venue count published
+31101,Keith County,NE,2,7.0,35.0,
+31103,Keya Paha County,NE,0,0.0,32.0,no venue count published
+31105,Kimball County,NE,1,3.0,33.0,
+31107,Knox County,NE,2,8.0,36.0,
+31109,Lancaster County,NE,7,189.0,207.0,
+31111,Lincoln County,NE,6,31.0,51.0,
+31113,Logan County,NE,0,0.0,32.0,no venue count published
+31115,Loup County,NE,0,0.0,32.0,no venue count published
+31117,McPherson County,NE,0,0.0,32.0,no venue count published
+31119,Madison County,NE,4,26.0,50.0,
+31121,Merrick County,NE,2,6.0,34.0,
+31123,Morrill County,NE,0,0.0,32.0,no venue count published
+31125,Nance County,NE,0,0.0,32.0,no venue count published
+31127,Nemaha County,NE,0,0.0,32.0,no venue count published
+31129,Nuckolls County,NE,0,0.0,32.0,no venue count published
+31131,Otoe County,NE,3,16.0,42.0,
+31133,Pawnee County,NE,0,0.0,32.0,no venue count published
+31135,Perkins County,NE,0,0.0,32.0,no venue count published
+31137,Phelps County,NE,1,3.0,33.0,
+31139,Pierce County,NE,0,0.0,32.0,no venue count published
+31141,Platte County,NE,4,28.0,52.0,
+31143,Polk County,NE,0,0.0,32.0,no venue count published
+31145,Red Willow County,NE,1,5.0,35.0,
+31147,Richardson County,NE,2,6.0,34.0,
+31149,Rock County,NE,0,0.0,32.0,no venue count published
+31151,Saline County,NE,2,7.0,35.0,
+31153,Sarpy County,NE,5,68.0,90.0,
+31155,Saunders County,NE,3,17.0,43.0,
+31157,Scotts Bluff County,NE,4,21.0,45.0,
+31159,Seward County,NE,1,3.0,33.0,
+31161,Sheridan County,NE,1,3.0,33.0,
+31163,Sherman County,NE,0,0.0,32.0,no venue count published
+31165,Sioux County,NE,0,0.0,32.0,no venue count published
+31167,Stanton County,NE,0,0.0,32.0,no venue count published
+31169,Thayer County,NE,0,0.0,32.0,no venue count published
+31171,Thomas County,NE,0,0.0,32.0,no venue count published
+31173,Thurston County,NE,0,0.0,32.0,no venue count published
+31175,Valley County,NE,0,0.0,32.0,no venue count published
+31177,Washington County,NE,1,4.0,34.0,
+31179,Wayne County,NE,1,4.0,34.0,
+31181,Webster County,NE,0,0.0,32.0,no venue count published
+31183,Wheeler County,NE,0,0.0,32.0,no venue count published
+31185,York County,NE,0,0.0,32.0,no venue count published
+32001,Churchill County,NV,3,14.0,40.0,
+32003,Clark County,NV,12,969.0,977.0,
+32005,Douglas County,NV,3,24.0,50.0,
+32007,Elko County,NV,3,30.0,56.0,
+32009,Esmeralda County,NV,0,0.0,32.0,no venue count published
+32011,Eureka County,NV,0,0.0,32.0,no venue count published
+32013,Humboldt County,NV,2,13.0,41.0,
+32015,Lander County,NV,0,0.0,32.0,no venue count published
+32017,Lincoln County,NV,1,3.0,33.0,
+32019,Lyon County,NV,3,17.0,43.0,
+32021,Mineral County,NV,1,5.0,35.0,
+32023,Nye County,NV,4,24.0,48.0,
+32027,Pershing County,NV,0,0.0,32.0,no venue count published
+32029,Storey County,NV,2,8.0,36.0,
+32031,Washoe County,NV,10,290.0,302.0,
+32033,White Pine County,NV,1,3.0,33.0,
+32510,Carson City,NV,4,35.0,59.0,
+33001,Belknap County,NH,7,41.0,59.0,
+33003,Carroll County,NH,8,41.0,57.0,
+33005,Cheshire County,NH,6,37.0,57.0,
+33007,Coos County,NH,3,14.0,40.0,
+33009,Grafton County,NH,8,68.0,84.0,
+33011,Hillsborough County,NH,10,203.0,215.0,
+33013,Merrimack County,NH,9,85.0,99.0,
+33015,Rockingham County,NH,12,192.0,200.0,
+33017,Strafford County,NH,4,39.0,63.0,
+33019,Sullivan County,NH,1,8.0,38.0,
+34001,Atlantic County,NJ,7,98.0,116.0,
+34003,Bergen County,NJ,10,341.0,353.0,
+34005,Burlington County,NJ,9,159.0,173.0,
+34007,Camden County,NJ,9,178.0,192.0,
+34009,Cape May County,NJ,9,96.0,110.0,
+34011,Cumberland County,NJ,4,46.0,70.0,
+34013,Essex County,NJ,9,268.0,282.0,
+34015,Gloucester County,NJ,5,76.0,98.0,
+34017,Hudson County,NJ,8,227.0,243.0,
+34019,Hunterdon County,NJ,7,62.0,80.0,
+34021,Mercer County,NJ,9,165.0,179.0,
+34023,Middlesex County,NJ,9,240.0,254.0,
+34025,Monmouth County,NJ,12,331.0,339.0,
+34027,Morris County,NJ,9,244.0,258.0,
+34029,Ocean County,NJ,11,180.0,190.0,
+34031,Passaic County,NJ,6,156.0,176.0,
+34033,Salem County,NJ,4,22.0,46.0,
+34035,Somerset County,NJ,7,138.0,156.0,
+34037,Sussex County,NJ,4,40.0,64.0,
+34039,Union County,NJ,9,217.0,231.0,
+34041,Warren County,NJ,5,36.0,58.0,
+35001,Bernalillo County,NM,10,239.0,251.0,
+35003,Catron County,NM,0,0.0,32.0,no venue count published
+35005,Chaves County,NM,3,16.0,42.0,
+35006,Cibola County,NM,1,3.0,33.0,
+35007,Colfax County,NM,1,5.0,35.0,
+35009,Curry County,NM,2,13.0,41.0,
+35011,De Baca County,NM,0,0.0,32.0,no venue count published
+35013,Doña Ana County,NM,5,39.0,61.0,
+35015,Eddy County,NM,2,14.0,42.0,
+35017,Grant County,NM,1,4.0,34.0,
+35019,Guadalupe County,NM,0,0.0,32.0,no venue count published
+35021,Harding County,NM,0,0.0,32.0,no venue count published
+35023,Hidalgo County,NM,0,0.0,32.0,no venue count published
+35025,Lea County,NM,3,13.0,39.0,
+35027,Lincoln County,NM,3,11.0,37.0,
+35028,Los Alamos County,NM,2,12.0,40.0,
+35029,Luna County,NM,2,7.0,35.0,
+35031,McKinley County,NM,1,6.0,36.0,
+35033,Mora County,NM,0,0.0,32.0,no venue count published
+35035,Otero County,NM,3,16.0,42.0,
+35037,Quay County,NM,0,0.0,32.0,no venue count published
+35039,Rio Arriba County,NM,1,4.0,34.0,
+35041,Roosevelt County,NM,0,0.0,32.0,no venue count published
+35043,Sandoval County,NM,3,24.0,50.0,
+35045,San Juan County,NM,3,16.0,42.0,
+35047,San Miguel County,NM,1,4.0,34.0,
+35049,Santa Fe County,NM,10,84.0,96.0,
+35051,Sierra County,NM,2,6.0,34.0,
+35053,Socorro County,NM,0,0.0,32.0,no venue count published
+35055,Taos County,NM,4,21.0,45.0,
+35057,Torrance County,NM,0,0.0,32.0,no venue count published
+35059,Union County,NM,0,0.0,32.0,no venue count published
+35061,Valencia County,NM,2,10.0,38.0,
+36001,Albany County,NY,11,189.0,199.0,
+36003,Allegany County,NY,4,31.0,55.0,
+36005,Bronx County,NY,8,168.0,184.0,
+36007,Broome County,NY,7,118.0,136.0,
+36009,Cattaraugus County,NY,4,54.0,78.0,
+36011,Cayuga County,NY,7,52.0,70.0,
+36013,Chautauqua County,NY,8,113.0,129.0,
+36015,Chemung County,NY,5,56.0,78.0,
+36017,Chenango County,NY,6,27.0,47.0,
+36019,Clinton County,NY,6,35.0,55.0,
+36021,Columbia County,NY,6,42.0,62.0,
+36023,Cortland County,NY,6,36.0,56.0,
+36025,Delaware County,NY,3,26.0,52.0,
+36027,Dutchess County,NY,11,127.0,137.0,
+36029,Erie County,NY,11,542.0,552.0,
+36031,Essex County,NY,6,42.0,62.0,
+36033,Franklin County,NY,6,37.0,57.0,
+36035,Fulton County,NY,4,22.0,46.0,
+36037,Genesee County,NY,4,30.0,54.0,
+36039,Greene County,NY,5,28.0,50.0,
+36041,Hamilton County,NY,0,0.0,32.0,no venue count published
+36043,Herkimer County,NY,5,44.0,66.0,
+36045,Jefferson County,NY,6,64.0,84.0,
+36047,Kings County,NY,14,991.0,995.0,
+36049,Lewis County,NY,4,27.0,51.0,
+36051,Livingston County,NY,6,39.0,59.0,
+36053,Madison County,NY,6,40.0,60.0,
+36055,Monroe County,NY,10,351.0,363.0,
+36057,Montgomery County,NY,1,10.0,40.0,
+36059,Nassau County,NY,11,577.0,587.0,
+36061,New York County,NY,13,2228.0,2234.0,
+36063,Niagara County,NY,8,117.0,133.0,
+36065,Oneida County,NY,9,165.0,179.0,
+36067,Onondaga County,NY,10,284.0,296.0,
+36069,Ontario County,NY,6,63.0,83.0,
+36071,Orange County,NY,11,149.0,159.0,
+36073,Orleans County,NY,3,16.0,42.0,
+36075,Oswego County,NY,6,83.0,103.0,
+36077,Otsego County,NY,5,38.0,60.0,
+36079,Putnam County,NY,5,45.0,67.0,
+36081,Queens County,NY,12,604.0,612.0,
+36083,Rensselaer County,NY,7,61.0,79.0,
+36085,Richmond County,NY,9,107.0,121.0,
+36087,Rockland County,NY,9,107.0,121.0,
+36089,St. Lawrence County,NY,6,73.0,93.0,
+36091,Saratoga County,NY,8,120.0,136.0,
+36093,Schenectady County,NY,6,62.0,82.0,
+36095,Schoharie County,NY,2,12.0,40.0,
+36097,Schuyler County,NY,1,7.0,37.0,
+36099,Seneca County,NY,4,19.0,43.0,
+36101,Steuben County,NY,7,64.0,82.0,
+36103,Suffolk County,NY,14,736.0,740.0,
+36105,Sullivan County,NY,6,42.0,62.0,
+36107,Tioga County,NY,4,27.0,51.0,
+36109,Tompkins County,NY,6,65.0,85.0,
+36111,Ulster County,NY,11,131.0,141.0,
+36113,Warren County,NY,6,58.0,78.0,
+36115,Washington County,NY,5,30.0,52.0,
+36117,Wayne County,NY,5,35.0,57.0,
+36119,Westchester County,NY,12,478.0,486.0,
+36121,Wyoming County,NY,4,21.0,45.0,
+36123,Yates County,NY,3,18.0,44.0,
+37001,Alamance County,NC,6,49.0,69.0,
+37003,Alexander County,NC,0,0.0,32.0,no venue count published
+37005,Alleghany County,NC,1,3.0,33.0,
+37007,Anson County,NC,0,0.0,32.0,no venue count published
+37009,Ashe County,NC,0,0.0,32.0,no venue count published
+37011,Avery County,NC,1,4.0,34.0,
+37013,Beaufort County,NC,2,10.0,38.0,
+37015,Bertie County,NC,0,0.0,32.0,no venue count published
+37017,Bladen County,NC,0,0.0,32.0,no venue count published
+37019,Brunswick County,NC,4,54.0,78.0,
+37021,Buncombe County,NC,9,178.0,192.0,
+37023,Burke County,NC,3,16.0,42.0,
+37025,Cabarrus County,NC,6,70.0,90.0,
+37027,Caldwell County,NC,3,14.0,40.0,
+37029,Camden County,NC,0,0.0,32.0,no venue count published
+37031,Carteret County,NC,5,39.0,61.0,
+37033,Caswell County,NC,0,0.0,32.0,no venue count published
+37035,Catawba County,NC,6,55.0,75.0,
+37037,Chatham County,NC,4,19.0,43.0,
+37039,Cherokee County,NC,1,3.0,33.0,
+37041,Chowan County,NC,0,0.0,32.0,no venue count published
+37043,Clay County,NC,0,0.0,32.0,no venue count published
+37045,Cleveland County,NC,4,19.0,43.0,
+37047,Columbus County,NC,3,10.0,36.0,
+37049,Craven County,NC,5,38.0,60.0,
+37051,Cumberland County,NC,9,102.0,116.0,
+37053,Currituck County,NC,3,11.0,37.0,
+37055,Dare County,NC,5,19.0,41.0,
+37057,Davidson County,NC,3,33.0,59.0,
+37059,Davie County,NC,2,9.0,37.0,
+37061,Duplin County,NC,1,3.0,33.0,
+37063,Durham County,NC,10,155.0,167.0,
+37065,Edgecombe County,NC,0,0.0,32.0,no venue count published
+37067,Forsyth County,NC,9,185.0,199.0,
+37069,Franklin County,NC,2,11.0,39.0,
+37071,Gaston County,NC,6,53.0,73.0,
+37073,Gates County,NC,0,0.0,32.0,no venue count published
+37075,Graham County,NC,0,0.0,32.0,no venue count published
+37077,Granville County,NC,1,4.0,34.0,
+37079,Greene County,NC,0,0.0,32.0,no venue count published
+37081,Guilford County,NC,11,221.0,231.0,
+37083,Halifax County,NC,1,3.0,33.0,
+37085,Harnett County,NC,4,17.0,41.0,
+37087,Haywood County,NC,1,4.0,34.0,
+37089,Henderson County,NC,5,29.0,51.0,
+37091,Hertford County,NC,0,0.0,32.0,no venue count published
+37093,Hoke County,NC,0,0.0,32.0,no venue count published
+37095,Hyde County,NC,0,0.0,32.0,no venue count published
+37097,Iredell County,NC,5,76.0,98.0,
+37099,Jackson County,NC,4,26.0,50.0,
+37101,Johnston County,NC,5,46.0,68.0,
+37103,Jones County,NC,0,0.0,32.0,no venue count published
+37105,Lee County,NC,3,17.0,43.0,
+37107,Lenoir County,NC,3,18.0,44.0,
+37109,Lincoln County,NC,2,17.0,45.0,
+37111,McDowell County,NC,2,9.0,37.0,
+37113,Macon County,NC,6,25.0,45.0,
+37115,Madison County,NC,0,0.0,32.0,no venue count published
+37117,Martin County,NC,1,3.0,33.0,
+37119,Mecklenburg County,NC,10,546.0,558.0,
+37121,Mitchell County,NC,0,0.0,32.0,no venue count published
+37123,Montgomery County,NC,0,0.0,32.0,no venue count published
+37125,Moore County,NC,4,52.0,76.0,
+37127,Nash County,NC,3,19.0,45.0,
+37129,New Hanover County,NC,9,157.0,171.0,
+37131,Northampton County,NC,0,0.0,32.0,no venue count published
+37133,Onslow County,NC,5,63.0,85.0,
+37135,Orange County,NC,6,71.0,91.0,
+37137,Pamlico County,NC,0,0.0,32.0,no venue count published
+37139,Pasquotank County,NC,3,15.0,41.0,
+37141,Pender County,NC,2,16.0,44.0,
+37143,Perquimans County,NC,0,0.0,32.0,no venue count published
+37145,Person County,NC,1,8.0,38.0,
+37147,Pitt County,NC,6,68.0,88.0,
+37149,Polk County,NC,2,7.0,35.0,
+37151,Randolph County,NC,4,27.0,51.0,
+37153,Richmond County,NC,1,3.0,33.0,
+37155,Robeson County,NC,3,18.0,44.0,
+37157,Rockingham County,NC,2,13.0,41.0,
+37159,Rowan County,NC,6,49.0,69.0,
+37161,Rutherford County,NC,2,6.0,34.0,
+37163,Sampson County,NC,1,3.0,33.0,
+37165,Scotland County,NC,0,0.0,32.0,no venue count published
+37167,Stanly County,NC,2,16.0,44.0,
+37169,Stokes County,NC,1,3.0,33.0,
+37171,Surry County,NC,4,18.0,42.0,
+37173,Swain County,NC,0,0.0,32.0,no venue count published
+37175,Transylvania County,NC,3,18.0,44.0,
+37177,Tyrrell County,NC,0,0.0,32.0,no venue count published
+37179,Union County,NC,4,59.0,83.0,
+37181,Vance County,NC,1,3.0,33.0,
+37183,Wake County,NC,10,558.0,570.0,
+37185,Warren County,NC,0,0.0,32.0,no venue count published
+37187,Washington County,NC,0,0.0,32.0,no venue count published
+37189,Watauga County,NC,4,18.0,42.0,
+37191,Wayne County,NC,3,33.0,59.0,
+37193,Wilkes County,NC,2,7.0,35.0,
+37195,Wilson County,NC,4,19.0,43.0,
+37197,Yadkin County,NC,0,0.0,32.0,no venue count published
+37199,Yancey County,NC,1,3.0,33.0,
+38001,Adams County,ND,0,0.0,32.0,no venue count published
+38003,Barnes County,ND,1,7.0,37.0,
+38005,Benson County,ND,1,6.0,36.0,
+38007,Billings County,ND,0,0.0,32.0,no venue count published
+38009,Bottineau County,ND,1,7.0,37.0,
+38011,Bowman County,ND,0,0.0,32.0,no venue count published
+38013,Burke County,ND,0,0.0,32.0,no venue count published
+38015,Burleigh County,ND,3,52.0,78.0,
+38017,Cass County,ND,8,131.0,147.0,
+38019,Cavalier County,ND,1,3.0,33.0,
+38021,Dickey County,ND,0,0.0,32.0,no venue count published
+38023,Divide County,ND,1,4.0,34.0,
+38025,Dunn County,ND,2,6.0,34.0,
+38027,Eddy County,ND,1,3.0,33.0,
+38029,Emmons County,ND,1,5.0,35.0,
+38031,Foster County,ND,1,4.0,34.0,
+38033,Golden Valley County,ND,0,0.0,32.0,no venue count published
+38035,Grand Forks County,ND,4,54.0,78.0,
+38037,Grant County,ND,1,5.0,35.0,
+38039,Griggs County,ND,0,0.0,32.0,no venue count published
+38041,Hettinger County,ND,0,0.0,32.0,no venue count published
+38043,Kidder County,ND,0,0.0,32.0,no venue count published
+38045,LaMoure County,ND,1,4.0,34.0,
+38047,Logan County,ND,0,0.0,32.0,no venue count published
+38049,McHenry County,ND,1,6.0,36.0,
+38051,McIntosh County,ND,0,0.0,32.0,no venue count published
+38053,McKenzie County,ND,3,12.0,38.0,
+38055,McLean County,ND,1,6.0,36.0,
+38057,Mercer County,ND,2,14.0,42.0,
+38059,Morton County,ND,3,32.0,58.0,
+38061,Mountrail County,ND,1,10.0,40.0,
+38063,Nelson County,ND,1,4.0,34.0,
+38065,Oliver County,ND,0,0.0,32.0,no venue count published
+38067,Pembina County,ND,2,8.0,36.0,
+38069,Pierce County,ND,0,0.0,32.0,no venue count published
+38071,Ramsey County,ND,2,15.0,43.0,
+38073,Ransom County,ND,2,11.0,39.0,
+38075,Renville County,ND,1,6.0,36.0,
+38077,Richland County,ND,2,20.0,48.0,
+38079,Rolette County,ND,1,6.0,36.0,
+38081,Sargent County,ND,1,6.0,36.0,
+38083,Sheridan County,ND,0,0.0,32.0,no venue count published
+38085,Sioux County,ND,0,0.0,32.0,no venue count published
+38087,Slope County,ND,0,0.0,32.0,no venue count published
+38089,Stark County,ND,3,22.0,48.0,
+38091,Steele County,ND,1,5.0,35.0,
+38093,Stutsman County,ND,4,16.0,40.0,
+38095,Towner County,ND,1,3.0,33.0,
+38097,Traill County,ND,2,17.0,45.0,
+38099,Walsh County,ND,1,8.0,38.0,
+38101,Ward County,ND,7,60.0,78.0,
+38103,Wells County,ND,1,4.0,34.0,
+38105,Williams County,ND,4,35.0,59.0,
+39001,Adams County,OH,0,0.0,32.0,no venue count published
+39003,Allen County,OH,6,52.0,72.0,
+39005,Ashland County,OH,3,21.0,47.0,
+39007,Ashtabula County,OH,6,62.0,82.0,
+39009,Athens County,OH,3,34.0,60.0,
+39011,Auglaize County,OH,5,32.0,54.0,
+39013,Belmont County,OH,5,41.0,63.0,
+39015,Brown County,OH,1,4.0,34.0,
+39017,Butler County,OH,9,160.0,174.0,
+39019,Carroll County,OH,3,15.0,41.0,
+39021,Champaign County,OH,4,18.0,42.0,
+39023,Clark County,OH,6,46.0,66.0,
+39025,Clermont County,OH,7,57.0,75.0,
+39027,Clinton County,OH,2,7.0,35.0,
+39029,Columbiana County,OH,4,58.0,82.0,
+39031,Coshocton County,OH,3,13.0,39.0,
+39033,Crawford County,OH,4,34.0,58.0,
+39035,Cuyahoga County,OH,11,603.0,613.0,
+39037,Darke County,OH,4,24.0,48.0,
+39039,Defiance County,OH,3,16.0,42.0,
+39041,Delaware County,OH,6,97.0,117.0,
+39043,Erie County,OH,7,73.0,91.0,
+39045,Fairfield County,OH,5,60.0,82.0,
+39047,Fayette County,OH,2,9.0,37.0,
+39049,Franklin County,OH,10,654.0,666.0,
+39051,Fulton County,OH,4,17.0,41.0,
+39053,Gallia County,OH,3,10.0,36.0,
+39055,Geauga County,OH,4,46.0,70.0,
+39057,Greene County,OH,5,51.0,73.0,
+39059,Guernsey County,OH,2,17.0,45.0,
+39061,Hamilton County,OH,11,528.0,538.0,
+39063,Hancock County,OH,4,36.0,60.0,
+39065,Hardin County,OH,2,8.0,36.0,
+39067,Harrison County,OH,1,5.0,35.0,
+39069,Henry County,OH,2,10.0,38.0,
+39071,Highland County,OH,2,12.0,40.0,
+39073,Hocking County,OH,1,7.0,37.0,
+39075,Holmes County,OH,2,7.0,35.0,
+39077,Huron County,OH,3,26.0,52.0,
+39079,Jackson County,OH,2,10.0,38.0,
+39081,Jefferson County,OH,3,25.0,51.0,
+39083,Knox County,OH,3,17.0,43.0,
+39085,Lake County,OH,6,107.0,127.0,
+39087,Lawrence County,OH,1,5.0,35.0,
+39089,Licking County,OH,7,82.0,100.0,
+39091,Logan County,OH,4,22.0,46.0,
+39093,Lorain County,OH,7,139.0,157.0,
+39095,Lucas County,OH,10,212.0,224.0,
+39097,Madison County,OH,2,11.0,39.0,
+39099,Mahoning County,OH,8,100.0,116.0,
+39101,Marion County,OH,4,26.0,50.0,
+39103,Medina County,OH,7,82.0,100.0,
+39105,Meigs County,OH,1,3.0,33.0,
+39107,Mercer County,OH,4,29.0,53.0,
+39109,Miami County,OH,3,45.0,71.0,
+39111,Monroe County,OH,1,6.0,36.0,
+39113,Montgomery County,OH,10,249.0,261.0,
+39115,Morgan County,OH,1,3.0,33.0,
+39117,Morrow County,OH,0,0.0,32.0,no venue count published
+39119,Muskingum County,OH,5,43.0,65.0,
+39121,Noble County,OH,1,5.0,35.0,
+39123,Ottawa County,OH,5,36.0,58.0,
+39125,Paulding County,OH,0,0.0,32.0,no venue count published
+39127,Perry County,OH,2,16.0,44.0,
+39129,Pickaway County,OH,3,17.0,43.0,
+39131,Pike County,OH,3,10.0,36.0,
+39133,Portage County,OH,7,78.0,96.0,
+39135,Preble County,OH,2,8.0,36.0,
+39137,Putnam County,OH,3,22.0,48.0,
+39139,Richland County,OH,4,60.0,84.0,
+39141,Ross County,OH,4,24.0,48.0,
+39143,Sandusky County,OH,4,30.0,54.0,
+39145,Scioto County,OH,3,21.0,47.0,
+39147,Seneca County,OH,4,28.0,52.0,
+39149,Shelby County,OH,3,17.0,43.0,
+39151,Stark County,OH,10,184.0,196.0,
+39153,Summit County,OH,10,301.0,313.0,
+39155,Trumbull County,OH,7,90.0,108.0,
+39157,Tuscarawas County,OH,5,40.0,62.0,
+39159,Union County,OH,4,22.0,46.0,
+39161,Van Wert County,OH,4,17.0,41.0,
+39163,Vinton County,OH,0,0.0,32.0,no venue count published
+39165,Warren County,OH,5,60.0,82.0,
+39167,Washington County,OH,3,18.0,44.0,
+39169,Wayne County,OH,5,31.0,53.0,
+39171,Williams County,OH,2,12.0,40.0,
+39173,Wood County,OH,5,71.0,93.0,
+39175,Wyandot County,OH,2,14.0,42.0,
+40001,Adair County,OK,0,0.0,32.0,no venue count published
+40003,Alfalfa County,OK,0,0.0,32.0,no venue count published
+40005,Atoka County,OK,0,0.0,32.0,no venue count published
+40007,Beaver County,OK,0,0.0,32.0,no venue count published
+40009,Beckham County,OK,0,0.0,32.0,no venue count published
+40011,Blaine County,OK,0,0.0,32.0,no venue count published
+40013,Bryan County,OK,2,8.0,36.0,
+40015,Caddo County,OK,0,0.0,32.0,no venue count published
+40017,Canadian County,OK,5,36.0,58.0,
+40019,Carter County,OK,3,11.0,37.0,
+40021,Cherokee County,OK,1,3.0,33.0,
+40023,Choctaw County,OK,0,0.0,32.0,no venue count published
+40025,Cimarron County,OK,0,0.0,32.0,no venue count published
+40027,Cleveland County,OK,8,84.0,100.0,
+40029,Coal County,OK,0,0.0,32.0,no venue count published
+40031,Comanche County,OK,3,35.0,61.0,
+40033,Cotton County,OK,0,0.0,32.0,no venue count published
+40035,Craig County,OK,0,0.0,32.0,no venue count published
+40037,Creek County,OK,2,10.0,38.0,
+40039,Custer County,OK,3,14.0,40.0,
+40041,Delaware County,OK,2,6.0,34.0,
+40043,Dewey County,OK,0,0.0,32.0,no venue count published
+40045,Ellis County,OK,0,0.0,32.0,no venue count published
+40047,Garfield County,OK,4,21.0,45.0,
+40049,Garvin County,OK,0,0.0,32.0,no venue count published
+40051,Grady County,OK,2,8.0,36.0,
+40053,Grant County,OK,0,0.0,32.0,no venue count published
+40055,Greer County,OK,0,0.0,32.0,no venue count published
+40057,Harmon County,OK,0,0.0,32.0,no venue count published
+40059,Harper County,OK,0,0.0,32.0,no venue count published
+40061,Haskell County,OK,0,0.0,32.0,no venue count published
+40063,Hughes County,OK,0,0.0,32.0,no venue count published
+40065,Jackson County,OK,2,6.0,34.0,
+40067,Jefferson County,OK,0,0.0,32.0,no venue count published
+40069,Johnston County,OK,0,0.0,32.0,no venue count published
+40071,Kay County,OK,2,8.0,36.0,
+40073,Kingfisher County,OK,0,0.0,32.0,no venue count published
+40075,Kiowa County,OK,0,0.0,32.0,no venue count published
+40077,Latimer County,OK,0,0.0,32.0,no venue count published
+40079,Le Flore County,OK,2,6.0,34.0,
+40081,Lincoln County,OK,1,3.0,33.0,
+40083,Logan County,OK,4,16.0,40.0,
+40085,Love County,OK,1,4.0,34.0,
+40087,McClain County,OK,1,5.0,35.0,
+40089,McCurtain County,OK,1,5.0,35.0,
+40091,McIntosh County,OK,1,3.0,33.0,
+40093,Major County,OK,0,0.0,32.0,no venue count published
+40095,Marshall County,OK,0,0.0,32.0,no venue count published
+40097,Mayes County,OK,3,10.0,36.0,
+40099,Murray County,OK,0,0.0,32.0,no venue count published
+40101,Muskogee County,OK,2,11.0,39.0,
+40103,Noble County,OK,0,0.0,32.0,no venue count published
+40105,Nowata County,OK,0,0.0,32.0,no venue count published
+40107,Okfuskee County,OK,0,0.0,32.0,no venue count published
+40109,Oklahoma County,OK,11,341.0,351.0,
+40111,Okmulgee County,OK,2,6.0,34.0,
+40113,Osage County,OK,1,4.0,34.0,
+40115,Ottawa County,OK,1,3.0,33.0,
+40117,Pawnee County,OK,0,0.0,32.0,no venue count published
+40119,Payne County,OK,4,37.0,61.0,
+40121,Pittsburg County,OK,2,9.0,37.0,
+40123,Pontotoc County,OK,3,11.0,37.0,
+40125,Pottawatomie County,OK,3,18.0,44.0,
+40127,Pushmataha County,OK,0,0.0,32.0,no venue count published
+40129,Roger Mills County,OK,0,0.0,32.0,no venue count published
+40131,Rogers County,OK,2,9.0,37.0,
+40133,Seminole County,OK,0,0.0,32.0,no venue count published
+40135,Sequoyah County,OK,0,0.0,32.0,no venue count published
+40137,Stephens County,OK,4,19.0,43.0,
+40139,Texas County,OK,1,3.0,33.0,
+40141,Tillman County,OK,0,0.0,32.0,no venue count published
+40143,Tulsa County,OK,10,330.0,342.0,
+40145,Wagoner County,OK,1,3.0,33.0,
+40147,Washington County,OK,2,13.0,41.0,
+40149,Washita County,OK,0,0.0,32.0,no venue count published
+40151,Woods County,OK,0,0.0,32.0,no venue count published
+40153,Woodward County,OK,2,6.0,34.0,
+41001,Baker County,OR,2,10.0,38.0,
+41003,Benton County,OR,5,47.0,69.0,
+41005,Clackamas County,OR,8,178.0,194.0,
+41007,Clatsop County,OR,6,45.0,65.0,
+41009,Columbia County,OR,3,23.0,49.0,
+41011,Coos County,OR,5,30.0,52.0,
+41013,Crook County,OR,2,8.0,36.0,
+41015,Curry County,OR,2,9.0,37.0,
+41017,Deschutes County,OR,8,152.0,168.0,
+41019,Douglas County,OR,4,38.0,62.0,
+41021,Gilliam County,OR,0,0.0,32.0,no venue count published
+41023,Grant County,OR,0,0.0,32.0,no venue count published
+41025,Harney County,OR,0,0.0,32.0,no venue count published
+41027,Hood River County,OR,4,19.0,43.0,
+41029,Jackson County,OR,7,105.0,123.0,
+41031,Jefferson County,OR,1,4.0,34.0,
+41033,Josephine County,OR,4,25.0,49.0,
+41035,Klamath County,OR,5,35.0,57.0,
+41037,Lake County,OR,1,4.0,34.0,
+41039,Lane County,OR,11,188.0,198.0,
+41041,Lincoln County,OR,5,27.0,49.0,
+41043,Linn County,OR,5,51.0,73.0,
+41045,Malheur County,OR,1,8.0,38.0,
+41047,Marion County,OR,11,190.0,200.0,
+41049,Morrow County,OR,0,0.0,32.0,no venue count published
+41051,Multnomah County,OR,12,670.0,678.0,
+41053,Polk County,OR,3,31.0,57.0,
+41055,Sherman County,OR,0,0.0,32.0,no venue count published
+41057,Tillamook County,OR,3,15.0,41.0,
+41059,Umatilla County,OR,4,28.0,52.0,
+41061,Union County,OR,2,7.0,35.0,
+41063,Wallowa County,OR,1,3.0,33.0,
+41065,Wasco County,OR,3,9.0,35.0,
+41067,Washington County,OR,10,251.0,263.0,
+41069,Wheeler County,OR,0,0.0,32.0,no venue count published
+41071,Yamhill County,OR,4,29.0,53.0,
+42001,Adams County,PA,5,54.0,76.0,
+42003,Allegheny County,PA,14,866.0,870.0,
+42005,Armstrong County,PA,4,49.0,73.0,
+42007,Beaver County,PA,6,112.0,132.0,
+42009,Bedford County,PA,3,26.0,52.0,
+42011,Berks County,PA,10,222.0,234.0,
+42013,Blair County,PA,5,80.0,102.0,
+42015,Bradford County,PA,5,39.0,61.0,
+42017,Bucks County,PA,13,281.0,287.0,
+42019,Butler County,PA,8,107.0,123.0,
+42021,Cambria County,PA,6,148.0,168.0,
+42023,Cameron County,PA,2,7.0,35.0,
+42025,Carbon County,PA,5,35.0,57.0,
+42027,Centre County,PA,6,83.0,103.0,
+42029,Chester County,PA,13,245.0,251.0,
+42031,Clarion County,PA,4,25.0,49.0,
+42033,Clearfield County,PA,4,54.0,78.0,
+42035,Clinton County,PA,2,31.0,59.0,
+42037,Columbia County,PA,4,39.0,63.0,
+42039,Crawford County,PA,5,74.0,96.0,
+42041,Cumberland County,PA,8,124.0,140.0,
+42043,Dauphin County,PA,10,157.0,169.0,
+42045,Delaware County,PA,10,252.0,264.0,
+42047,Elk County,PA,4,37.0,61.0,
+42049,Erie County,PA,8,211.0,227.0,
+42051,Fayette County,PA,5,77.0,99.0,
+42053,Forest County,PA,1,4.0,34.0,
+42055,Franklin County,PA,6,65.0,85.0,
+42057,Fulton County,PA,1,3.0,33.0,
+42059,Greene County,PA,2,17.0,45.0,
+42061,Huntingdon County,PA,3,19.0,45.0,
+42063,Indiana County,PA,5,57.0,79.0,
+42065,Jefferson County,PA,3,32.0,58.0,
+42067,Juniata County,PA,1,4.0,34.0,
+42069,Lackawanna County,PA,6,120.0,140.0,
+42071,Lancaster County,PA,11,237.0,247.0,
+42073,Lawrence County,PA,4,46.0,70.0,
+42075,Lebanon County,PA,6,73.0,93.0,
+42077,Lehigh County,PA,7,158.0,176.0,
+42079,Luzerne County,PA,7,189.0,207.0,
+42081,Lycoming County,PA,4,74.0,98.0,
+42083,McKean County,PA,5,40.0,62.0,
+42085,Mercer County,PA,6,82.0,102.0,
+42087,Mifflin County,PA,3,24.0,50.0,
+42089,Monroe County,PA,5,49.0,71.0,
+42091,Montgomery County,PA,13,459.0,465.0,
+42093,Montour County,PA,2,13.0,41.0,
+42095,Northampton County,PA,9,140.0,154.0,
+42097,Northumberland County,PA,4,53.0,77.0,
+42099,Perry County,PA,3,23.0,49.0,
+42101,Philadelphia County,PA,13,823.0,829.0,
+42103,Pike County,PA,4,17.0,41.0,
+42105,Potter County,PA,2,13.0,41.0,
+42107,Schuylkill County,PA,4,67.0,91.0,
+42109,Snyder County,PA,2,12.0,40.0,
+42111,Somerset County,PA,5,62.0,84.0,
+42113,Sullivan County,PA,2,7.0,35.0,
+42115,Susquehanna County,PA,3,23.0,49.0,
+42117,Tioga County,PA,2,26.0,54.0,
+42119,Union County,PA,1,11.0,41.0,
+42121,Venango County,PA,5,38.0,60.0,
+42123,Warren County,PA,3,28.0,54.0,
+42125,Washington County,PA,7,139.0,157.0,
+42127,Wayne County,PA,3,24.0,50.0,
+42129,Westmoreland County,PA,9,291.0,305.0,
+42131,Wyoming County,PA,3,13.0,39.0,
+42133,York County,PA,10,183.0,195.0,
+44001,Bristol County,RI,4,32.0,56.0,
+44003,Kent County,RI,5,97.0,119.0,
+44005,Newport County,RI,7,80.0,98.0,
+44007,Providence County,RI,11,388.0,398.0,
+44009,Washington County,RI,10,99.0,111.0,
+45001,Abbeville County,SC,0,0.0,32.0,no venue count published
+45003,Aiken County,SC,5,37.0,59.0,
+45005,Allendale County,SC,0,0.0,32.0,no venue count published
+45007,Anderson County,SC,5,50.0,72.0,
+45009,Bamberg County,SC,0,0.0,32.0,no venue count published
+45011,Barnwell County,SC,1,3.0,33.0,
+45013,Beaufort County,SC,6,88.0,108.0,
+45015,Berkeley County,SC,4,36.0,60.0,
+45017,Calhoun County,SC,0,0.0,32.0,no venue count published
+45019,Charleston County,SC,10,282.0,294.0,
+45021,Cherokee County,SC,1,5.0,35.0,
+45023,Chester County,SC,0,0.0,32.0,no venue count published
+45025,Chesterfield County,SC,1,3.0,33.0,
+45027,Clarendon County,SC,1,4.0,34.0,
+45029,Colleton County,SC,1,4.0,34.0,
+45031,Darlington County,SC,3,16.0,42.0,
+45033,Dillon County,SC,0,0.0,32.0,no venue count published
+45035,Dorchester County,SC,3,30.0,56.0,
+45037,Edgefield County,SC,1,3.0,33.0,
+45039,Fairfield County,SC,0,0.0,32.0,no venue count published
+45041,Florence County,SC,4,26.0,50.0,
+45043,Georgetown County,SC,4,24.0,48.0,
+45045,Greenville County,SC,11,238.0,248.0,
+45047,Greenwood County,SC,3,13.0,39.0,
+45049,Hampton County,SC,0,0.0,32.0,no venue count published
+45051,Horry County,SC,12,215.0,223.0,
+45053,Jasper County,SC,1,3.0,33.0,
+45055,Kershaw County,SC,3,12.0,38.0,
+45057,Lancaster County,SC,3,16.0,42.0,
+45059,Laurens County,SC,2,6.0,34.0,
+45061,Lee County,SC,1,3.0,33.0,
+45063,Lexington County,SC,7,92.0,110.0,
+45065,McCormick County,SC,0,0.0,32.0,no venue count published
+45067,Marion County,SC,0,0.0,32.0,no venue count published
+45069,Marlboro County,SC,0,0.0,32.0,no venue count published
+45071,Newberry County,SC,1,4.0,34.0,
+45073,Oconee County,SC,4,26.0,50.0,
+45075,Orangeburg County,SC,1,4.0,34.0,
+45077,Pickens County,SC,4,38.0,62.0,
+45079,Richland County,SC,7,138.0,156.0,
+45081,Saluda County,SC,0,0.0,32.0,no venue count published
+45083,Spartanburg County,SC,5,84.0,106.0,
+45085,Sumter County,SC,3,17.0,43.0,
+45087,Union County,SC,0,0.0,32.0,no venue count published
+45089,Williamsburg County,SC,0,0.0,32.0,no venue count published
+45091,York County,SC,7,94.0,112.0,
+46003,Aurora County,SD,0,0.0,32.0,no venue count published
+46005,Beadle County,SD,2,11.0,39.0,
+46007,Bennett County,SD,0,0.0,32.0,no venue count published
+46009,Bon Homme County,SD,1,3.0,33.0,
+46011,Brookings County,SD,4,32.0,56.0,
+46013,Brown County,SD,4,32.0,56.0,
+46015,Brule County,SD,1,3.0,33.0,
+46017,Buffalo County,SD,0,0.0,32.0,no venue count published
+46019,Butte County,SD,1,6.0,36.0,
+46021,Campbell County,SD,0,0.0,32.0,no venue count published
+46023,Charles Mix County,SD,0,0.0,32.0,no venue count published
+46025,Clark County,SD,0,0.0,32.0,no venue count published
+46027,Clay County,SD,2,8.0,36.0,
+46029,Codington County,SD,4,29.0,53.0,
+46031,Corson County,SD,0,0.0,32.0,no venue count published
+46033,Custer County,SD,0,0.0,32.0,no venue count published
+46035,Davison County,SD,4,17.0,41.0,
+46037,Day County,SD,1,5.0,35.0,
+46039,Deuel County,SD,0,0.0,32.0,no venue count published
+46041,Dewey County,SD,0,0.0,32.0,no venue count published
+46043,Douglas County,SD,0,0.0,32.0,no venue count published
+46045,Edmunds County,SD,1,3.0,33.0,
+46047,Fall River County,SD,2,8.0,36.0,
+46049,Faulk County,SD,1,3.0,33.0,
+46051,Grant County,SD,2,8.0,36.0,
+46053,Gregory County,SD,0,0.0,32.0,no venue count published
+46055,Haakon County,SD,0,0.0,32.0,no venue count published
+46057,Hamlin County,SD,0,0.0,32.0,no venue count published
+46059,Hand County,SD,1,4.0,34.0,
+46061,Hanson County,SD,0,0.0,32.0,no venue count published
+46063,Harding County,SD,0,0.0,32.0,no venue count published
+46065,Hughes County,SD,4,17.0,41.0,
+46067,Hutchinson County,SD,1,6.0,36.0,
+46069,Hyde County,SD,0,0.0,32.0,no venue count published
+46071,Jackson County,SD,0,0.0,32.0,no venue count published
+46073,Jerauld County,SD,1,3.0,33.0,
+46075,Jones County,SD,0,0.0,32.0,no venue count published
+46077,Kingsbury County,SD,1,4.0,34.0,
+46079,Lake County,SD,1,9.0,39.0,
+46081,Lawrence County,SD,6,42.0,62.0,
+46083,Lincoln County,SD,4,44.0,68.0,
+46085,Lyman County,SD,0,0.0,32.0,no venue count published
+46087,McCook County,SD,0,0.0,32.0,no venue count published
+46089,McPherson County,SD,0,0.0,32.0,no venue count published
+46091,Marshall County,SD,1,4.0,34.0,
+46093,Meade County,SD,3,17.0,43.0,
+46095,Mellette County,SD,0,0.0,32.0,no venue count published
+46097,Miner County,SD,1,3.0,33.0,
+46099,Minnehaha County,SD,9,160.0,174.0,
+46101,Moody County,SD,1,3.0,33.0,
+46102,Oglala Lakota County,SD,0,0.0,32.0,no venue count published
+46103,Pennington County,SD,9,84.0,98.0,
+46105,Perkins County,SD,0,0.0,32.0,no venue count published
+46107,Potter County,SD,0,0.0,32.0,no venue count published
+46109,Roberts County,SD,0,0.0,32.0,no venue count published
+46111,Sanborn County,SD,0,0.0,32.0,no venue count published
+46115,Spink County,SD,0,0.0,32.0,no venue count published
+46117,Stanley County,SD,0,0.0,32.0,no venue count published
+46119,Sully County,SD,0,0.0,32.0,no venue count published
+46121,Todd County,SD,0,0.0,32.0,no venue count published
+46123,Tripp County,SD,2,7.0,35.0,
+46125,Turner County,SD,1,5.0,35.0,
+46127,Union County,SD,1,8.0,38.0,
+46129,Walworth County,SD,1,7.0,37.0,
+46135,Yankton County,SD,3,24.0,50.0,
+46137,Ziebach County,SD,0,0.0,32.0,no venue count published
+47001,Anderson County,TN,4,30.0,54.0,
+47003,Bedford County,TN,0,0.0,32.0,no venue count published
+47005,Benton County,TN,0,0.0,32.0,no venue count published
+47007,Bledsoe County,TN,0,0.0,32.0,no venue count published
+47009,Blount County,TN,5,23.0,45.0,
+47011,Bradley County,TN,3,24.0,50.0,
+47013,Campbell County,TN,1,3.0,33.0,
+47015,Cannon County,TN,0,0.0,32.0,no venue count published
+47017,Carroll County,TN,1,4.0,34.0,
+47019,Carter County,TN,1,3.0,33.0,
+47021,Cheatham County,TN,1,3.0,33.0,
+47023,Chester County,TN,0,0.0,32.0,no venue count published
+47025,Claiborne County,TN,0,0.0,32.0,no venue count published
+47027,Clay County,TN,0,0.0,32.0,no venue count published
+47029,Cocke County,TN,0,0.0,32.0,no venue count published
+47031,Coffee County,TN,2,9.0,37.0,
+47033,Crockett County,TN,0,0.0,32.0,no venue count published
+47035,Cumberland County,TN,3,10.0,36.0,
+47037,Davidson County,TN,12,456.0,464.0,
+47039,Decatur County,TN,0,0.0,32.0,no venue count published
+47041,DeKalb County,TN,0,0.0,32.0,no venue count published
+47043,Dickson County,TN,0,0.0,32.0,no venue count published
+47045,Dyer County,TN,1,5.0,35.0,
+47047,Fayette County,TN,1,3.0,33.0,
+47049,Fentress County,TN,0,0.0,32.0,no venue count published
+47051,Franklin County,TN,1,4.0,34.0,
+47053,Gibson County,TN,1,7.0,37.0,
+47055,Giles County,TN,1,3.0,33.0,
+47057,Grainger County,TN,0,0.0,32.0,no venue count published
+47059,Greene County,TN,3,11.0,37.0,
+47061,Grundy County,TN,0,0.0,32.0,no venue count published
+47063,Hamblen County,TN,1,7.0,37.0,
+47065,Hamilton County,TN,10,156.0,168.0,
+47067,Hancock County,TN,0,0.0,32.0,no venue count published
+47069,Hardeman County,TN,0,0.0,32.0,no venue count published
+47071,Hardin County,TN,1,3.0,33.0,
+47073,Hawkins County,TN,1,3.0,33.0,
+47075,Haywood County,TN,0,0.0,32.0,no venue count published
+47077,Henderson County,TN,0,0.0,32.0,no venue count published
+47079,Henry County,TN,2,10.0,38.0,
+47081,Hickman County,TN,0,0.0,32.0,no venue count published
+47083,Houston County,TN,0,0.0,32.0,no venue count published
+47085,Humphreys County,TN,0,0.0,32.0,no venue count published
+47087,Jackson County,TN,0,0.0,32.0,no venue count published
+47089,Jefferson County,TN,1,3.0,33.0,
+47091,Johnson County,TN,0,0.0,32.0,no venue count published
+47093,Knox County,TN,11,208.0,218.0,
+47095,Lake County,TN,0,0.0,32.0,no venue count published
+47097,Lauderdale County,TN,0,0.0,32.0,no venue count published
+47099,Lawrence County,TN,1,3.0,33.0,
+47101,Lewis County,TN,0,0.0,32.0,no venue count published
+47103,Lincoln County,TN,1,4.0,34.0,
+47105,Loudon County,TN,2,8.0,36.0,
+47107,McMinn County,TN,3,13.0,39.0,
+47109,McNairy County,TN,0,0.0,32.0,no venue count published
+47111,Macon County,TN,0,0.0,32.0,no venue count published
+47113,Madison County,TN,4,40.0,64.0,
+47115,Marion County,TN,0,0.0,32.0,no venue count published
+47117,Marshall County,TN,0,0.0,32.0,no venue count published
+47119,Maury County,TN,4,24.0,48.0,
+47121,Meigs County,TN,0,0.0,32.0,no venue count published
+47123,Monroe County,TN,1,4.0,34.0,
+47125,Montgomery County,TN,5,46.0,68.0,
+47127,Moore County,TN,0,0.0,32.0,no venue count published
+47129,Morgan County,TN,0,0.0,32.0,no venue count published
+47131,Obion County,TN,0,0.0,32.0,no venue count published
+47133,Overton County,TN,0,0.0,32.0,no venue count published
+47135,Perry County,TN,0,0.0,32.0,no venue count published
+47137,Pickett County,TN,0,0.0,32.0,no venue count published
+47139,Polk County,TN,0,0.0,32.0,no venue count published
+47141,Putnam County,TN,3,22.0,48.0,
+47143,Rhea County,TN,1,4.0,34.0,
+47145,Roane County,TN,2,6.0,34.0,
+47147,Robertson County,TN,2,8.0,36.0,
+47149,Rutherford County,TN,8,75.0,91.0,
+47151,Scott County,TN,0,0.0,32.0,no venue count published
+47153,Sequatchie County,TN,0,0.0,32.0,no venue count published
+47155,Sevier County,TN,7,59.0,77.0,
+47157,Shelby County,TN,11,283.0,293.0,
+47159,Smith County,TN,0,0.0,32.0,no venue count published
+47161,Stewart County,TN,0,0.0,32.0,no venue count published
+47163,Sullivan County,TN,5,40.0,62.0,
+47165,Sumner County,TN,3,42.0,68.0,
+47167,Tipton County,TN,1,4.0,34.0,
+47169,Trousdale County,TN,0,0.0,32.0,no venue count published
+47171,Unicoi County,TN,0,0.0,32.0,no venue count published
+47173,Union County,TN,0,0.0,32.0,no venue count published
+47175,Van Buren County,TN,0,0.0,32.0,no venue count published
+47177,Warren County,TN,0,0.0,32.0,no venue count published
+47179,Washington County,TN,4,40.0,64.0,
+47181,Wayne County,TN,0,0.0,32.0,no venue count published
+47183,Weakley County,TN,0,0.0,32.0,no venue count published
+47185,White County,TN,0,0.0,32.0,no venue count published
+47187,Williamson County,TN,6,107.0,127.0,
+47189,Wilson County,TN,5,34.0,56.0,
+48001,Anderson County,TX,2,8.0,36.0,
+48003,Andrews County,TX,0,0.0,32.0,no venue count published
+48005,Angelina County,TX,3,12.0,38.0,
+48007,Aransas County,TX,2,14.0,42.0,
+48009,Archer County,TX,0,0.0,32.0,no venue count published
+48011,Armstrong County,TX,0,0.0,32.0,no venue count published
+48013,Atascosa County,TX,1,3.0,33.0,
+48015,Austin County,TX,2,7.0,35.0,
+48017,Bailey County,TX,0,0.0,32.0,no venue count published
+48019,Bandera County,TX,1,6.0,36.0,
+48021,Bastrop County,TX,4,27.0,51.0,
+48023,Baylor County,TX,0,0.0,32.0,no venue count published
+48025,Bee County,TX,1,5.0,35.0,
+48027,Bell County,TX,7,134.0,152.0,
+48029,Bexar County,TX,13,769.0,775.0,
+48031,Blanco County,TX,1,3.0,33.0,
+48033,Borden County,TX,0,0.0,32.0,no venue count published
+48035,Bosque County,TX,0,0.0,32.0,no venue count published
+48037,Bowie County,TX,3,23.0,49.0,
+48039,Brazoria County,TX,6,80.0,100.0,
+48041,Brazos County,TX,6,104.0,124.0,
+48043,Brewster County,TX,2,7.0,35.0,
+48045,Briscoe County,TX,0,0.0,32.0,no venue count published
+48047,Brooks County,TX,0,0.0,32.0,no venue count published
+48049,Brown County,TX,3,16.0,42.0,
+48051,Burleson County,TX,2,6.0,34.0,
+48053,Burnet County,TX,2,7.0,35.0,
+48055,Caldwell County,TX,3,9.0,35.0,
+48057,Calhoun County,TX,1,3.0,33.0,
+48059,Callahan County,TX,0,0.0,32.0,no venue count published
+48061,Cameron County,TX,7,114.0,132.0,
+48063,Camp County,TX,0,0.0,32.0,no venue count published
+48065,Carson County,TX,0,0.0,32.0,no venue count published
+48067,Cass County,TX,0,0.0,32.0,no venue count published
+48069,Castro County,TX,0,0.0,32.0,no venue count published
+48071,Chambers County,TX,2,7.0,35.0,
+48073,Cherokee County,TX,1,4.0,34.0,
+48075,Childress County,TX,0,0.0,32.0,no venue count published
+48077,Clay County,TX,0,0.0,32.0,no venue count published
+48079,Cochran County,TX,0,0.0,32.0,no venue count published
+48081,Coke County,TX,0,0.0,32.0,no venue count published
+48083,Coleman County,TX,0,0.0,32.0,no venue count published
+48085,Collin County,TX,10,367.0,379.0,
+48087,Collingsworth County,TX,0,0.0,32.0,no venue count published
+48089,Colorado County,TX,1,4.0,34.0,
+48091,Comal County,TX,9,104.0,118.0,
+48093,Comanche County,TX,0,0.0,32.0,no venue count published
+48095,Concho County,TX,0,0.0,32.0,no venue count published
+48097,Cooke County,TX,1,3.0,33.0,
+48099,Coryell County,TX,3,14.0,40.0,
+48101,Cottle County,TX,0,0.0,32.0,no venue count published
+48103,Crane County,TX,0,0.0,32.0,no venue count published
+48105,Crockett County,TX,0,0.0,32.0,no venue count published
+48107,Crosby County,TX,0,0.0,32.0,no venue count published
+48109,Culberson County,TX,0,0.0,32.0,no venue count published
+48111,Dallam County,TX,0,0.0,32.0,no venue count published
+48113,Dallas County,TX,14,921.0,925.0,
+48115,Dawson County,TX,0,0.0,32.0,no venue count published
+48117,Deaf Smith County,TX,1,4.0,34.0,
+48119,Delta County,TX,0,0.0,32.0,no venue count published
+48121,Denton County,TX,9,265.0,279.0,
+48123,DeWitt County,TX,1,8.0,38.0,
+48125,Dickens County,TX,0,0.0,32.0,no venue count published
+48127,Dimmit County,TX,0,0.0,32.0,no venue count published
+48129,Donley County,TX,0,0.0,32.0,no venue count published
+48131,Duval County,TX,0,0.0,32.0,no venue count published
+48133,Eastland County,TX,0,0.0,32.0,no venue count published
+48135,Ector County,TX,4,61.0,85.0,
+48137,Edwards County,TX,0,0.0,32.0,no venue count published
+48139,Ellis County,TX,4,34.0,58.0,
+48141,El Paso County,TX,9,311.0,325.0,
+48143,Erath County,TX,2,11.0,39.0,
+48145,Falls County,TX,0,0.0,32.0,no venue count published
+48147,Fannin County,TX,1,3.0,33.0,
+48149,Fayette County,TX,4,17.0,41.0,
+48151,Fisher County,TX,0,0.0,32.0,no venue count published
+48153,Floyd County,TX,0,0.0,32.0,no venue count published
+48155,Foard County,TX,0,0.0,32.0,no venue count published
+48157,Fort Bend County,TX,9,214.0,228.0,
+48159,Franklin County,TX,0,0.0,32.0,no venue count published
+48161,Freestone County,TX,0,0.0,32.0,no venue count published
+48163,Frio County,TX,0,0.0,32.0,no venue count published
+48165,Gaines County,TX,0,0.0,32.0,no venue count published
+48167,Galveston County,TX,8,157.0,173.0,
+48169,Garza County,TX,0,0.0,32.0,no venue count published
+48171,Gillespie County,TX,2,24.0,52.0,
+48173,Glasscock County,TX,0,0.0,32.0,no venue count published
+48175,Goliad County,TX,0,0.0,32.0,no venue count published
+48177,Gonzales County,TX,0,0.0,32.0,no venue count published
+48179,Gray County,TX,1,3.0,33.0,
+48181,Grayson County,TX,4,30.0,54.0,
+48183,Gregg County,TX,7,45.0,63.0,
+48185,Grimes County,TX,0,0.0,32.0,no venue count published
+48187,Guadalupe County,TX,4,58.0,82.0,
+48189,Hale County,TX,2,6.0,34.0,
+48191,Hall County,TX,0,0.0,32.0,no venue count published
+48193,Hamilton County,TX,0,0.0,32.0,no venue count published
+48195,Hansford County,TX,0,0.0,32.0,no venue count published
+48197,Hardeman County,TX,0,0.0,32.0,no venue count published
+48199,Hardin County,TX,1,3.0,33.0,
+48201,Harris County,TX,13,1482.0,1488.0,
+48203,Harrison County,TX,3,14.0,40.0,
+48205,Hartley County,TX,0,0.0,32.0,no venue count published
+48207,Haskell County,TX,0,0.0,32.0,no venue count published
+48209,Hays County,TX,6,102.0,122.0,
+48211,Hemphill County,TX,0,0.0,32.0,no venue count published
+48213,Henderson County,TX,4,22.0,46.0,
+48215,Hidalgo County,TX,9,147.0,161.0,
+48217,Hill County,TX,2,6.0,34.0,
+48219,Hockley County,TX,0,0.0,32.0,no venue count published
+48221,Hood County,TX,4,27.0,51.0,
+48223,Hopkins County,TX,0,0.0,32.0,no venue count published
+48225,Houston County,TX,0,0.0,32.0,no venue count published
+48227,Howard County,TX,1,3.0,33.0,
+48229,Hudspeth County,TX,0,0.0,32.0,no venue count published
+48231,Hunt County,TX,5,26.0,48.0,
+48233,Hutchinson County,TX,0,0.0,32.0,no venue count published
+48235,Irion County,TX,0,0.0,32.0,no venue count published
+48237,Jack County,TX,0,0.0,32.0,no venue count published
+48239,Jackson County,TX,0,0.0,32.0,no venue count published
+48241,Jasper County,TX,0,0.0,32.0,no venue count published
+48243,Jeff Davis County,TX,0,0.0,32.0,no venue count published
+48245,Jefferson County,TX,7,80.0,98.0,
+48247,Jim Hogg County,TX,0,0.0,32.0,no venue count published
+48249,Jim Wells County,TX,2,9.0,37.0,
+48251,Johnson County,TX,3,29.0,55.0,
+48253,Jones County,TX,1,3.0,33.0,
+48255,Karnes County,TX,0,0.0,32.0,no venue count published
+48257,Kaufman County,TX,3,21.0,47.0,
+48259,Kendall County,TX,3,19.0,45.0,
+48261,Kenedy County,TX,0,0.0,32.0,no venue count published
+48263,Kent County,TX,0,0.0,32.0,no venue count published
+48265,Kerr County,TX,5,29.0,51.0,
+48267,Kimble County,TX,0,0.0,32.0,no venue count published
+48269,King County,TX,0,0.0,32.0,no venue count published
+48271,Kinney County,TX,0,0.0,32.0,no venue count published
+48273,Kleberg County,TX,2,9.0,37.0,
+48275,Knox County,TX,0,0.0,32.0,no venue count published
+48277,Lamar County,TX,2,11.0,39.0,
+48279,Lamb County,TX,0,0.0,32.0,no venue count published
+48281,Lampasas County,TX,1,3.0,33.0,
+48283,La Salle County,TX,0,0.0,32.0,no venue count published
+48285,Lavaca County,TX,1,4.0,34.0,
+48287,Lee County,TX,1,3.0,33.0,
+48289,Leon County,TX,1,3.0,33.0,
+48291,Liberty County,TX,1,3.0,33.0,
+48293,Limestone County,TX,0,0.0,32.0,no venue count published
+48295,Lipscomb County,TX,0,0.0,32.0,no venue count published
+48297,Live Oak County,TX,0,0.0,32.0,no venue count published
+48299,Llano County,TX,1,6.0,36.0,
+48301,Loving County,TX,0,0.0,32.0,no venue count published
+48303,Lubbock County,TX,8,137.0,153.0,
+48305,Lynn County,TX,0,0.0,32.0,no venue count published
+48307,McCulloch County,TX,0,0.0,32.0,no venue count published
+48309,McLennan County,TX,7,109.0,127.0,
+48311,McMullen County,TX,0,0.0,32.0,no venue count published
+48313,Madison County,TX,0,0.0,32.0,no venue count published
+48315,Marion County,TX,0,0.0,32.0,no venue count published
+48317,Martin County,TX,0,0.0,32.0,no venue count published
+48319,Mason County,TX,0,0.0,32.0,no venue count published
+48321,Matagorda County,TX,4,20.0,44.0,
+48323,Maverick County,TX,0,0.0,32.0,no venue count published
+48325,Medina County,TX,3,11.0,37.0,
+48327,Menard County,TX,0,0.0,32.0,no venue count published
+48329,Midland County,TX,5,71.0,93.0,
+48331,Milam County,TX,1,3.0,33.0,
+48333,Mills County,TX,0,0.0,32.0,no venue count published
+48335,Mitchell County,TX,0,0.0,32.0,no venue count published
+48337,Montague County,TX,0,0.0,32.0,no venue count published
+48339,Montgomery County,TX,9,193.0,207.0,
+48341,Moore County,TX,0,0.0,32.0,no venue count published
+48343,Morris County,TX,0,0.0,32.0,no venue count published
+48345,Motley County,TX,0,0.0,32.0,no venue count published
+48347,Nacogdoches County,TX,2,10.0,38.0,
+48349,Navarro County,TX,2,9.0,37.0,
+48351,Newton County,TX,0,0.0,32.0,no venue count published
+48353,Nolan County,TX,0,0.0,32.0,no venue count published
+48355,Nueces County,TX,7,153.0,171.0,
+48357,Ochiltree County,TX,0,0.0,32.0,no venue count published
+48359,Oldham County,TX,0,0.0,32.0,no venue count published
+48361,Orange County,TX,2,12.0,40.0,
+48363,Palo Pinto County,TX,2,8.0,36.0,
+48365,Panola County,TX,0,0.0,32.0,no venue count published
+48367,Parker County,TX,4,34.0,58.0,
+48369,Parmer County,TX,0,0.0,32.0,no venue count published
+48371,Pecos County,TX,1,5.0,35.0,
+48373,Polk County,TX,2,6.0,34.0,
+48375,Potter County,TX,3,55.0,81.0,
+48377,Presidio County,TX,2,6.0,34.0,
+48379,Rains County,TX,0,0.0,32.0,no venue count published
+48381,Randall County,TX,3,25.0,51.0,
+48383,Reagan County,TX,0,0.0,32.0,no venue count published
+48385,Real County,TX,0,0.0,32.0,no venue count published
+48387,Red River County,TX,0,0.0,32.0,no venue count published
+48389,Reeves County,TX,1,3.0,33.0,
+48391,Refugio County,TX,0,0.0,32.0,no venue count published
+48393,Roberts County,TX,0,0.0,32.0,no venue count published
+48395,Robertson County,TX,0,0.0,32.0,no venue count published
+48397,Rockwall County,TX,4,35.0,59.0,
+48399,Runnels County,TX,0,0.0,32.0,no venue count published
+48401,Rusk County,TX,2,7.0,35.0,
+48403,Sabine County,TX,0,0.0,32.0,no venue count published
+48405,San Augustine County,TX,0,0.0,32.0,no venue count published
+48407,San Jacinto County,TX,0,0.0,32.0,no venue count published
+48409,San Patricio County,TX,2,8.0,36.0,
+48411,San Saba County,TX,0,0.0,32.0,no venue count published
+48413,Schleicher County,TX,0,0.0,32.0,no venue count published
+48415,Scurry County,TX,0,0.0,32.0,no venue count published
+48417,Shackelford County,TX,0,0.0,32.0,no venue count published
+48419,Shelby County,TX,0,0.0,32.0,no venue count published
+48421,Sherman County,TX,0,0.0,32.0,no venue count published
+48423,Smith County,TX,6,72.0,92.0,
+48425,Somervell County,TX,0,0.0,32.0,no venue count published
+48427,Starr County,TX,0,0.0,32.0,no venue count published
+48429,Stephens County,TX,0,0.0,32.0,no venue count published
+48431,Sterling County,TX,0,0.0,32.0,no venue count published
+48433,Stonewall County,TX,0,0.0,32.0,no venue count published
+48435,Sutton County,TX,0,0.0,32.0,no venue count published
+48437,Swisher County,TX,0,0.0,32.0,no venue count published
+48439,Tarrant County,TX,12,712.0,720.0,
+48441,Taylor County,TX,6,67.0,87.0,
+48443,Terrell County,TX,0,0.0,32.0,no venue count published
+48445,Terry County,TX,0,0.0,32.0,no venue count published
+48447,Throckmorton County,TX,0,0.0,32.0,no venue count published
+48449,Titus County,TX,0,0.0,32.0,no venue count published
+48451,Tom Green County,TX,5,62.0,84.0,
+48453,Travis County,TX,13,866.0,872.0,
+48455,Trinity County,TX,0,0.0,32.0,no venue count published
+48457,Tyler County,TX,0,0.0,32.0,no venue count published
+48459,Upshur County,TX,0,0.0,32.0,no venue count published
+48461,Upton County,TX,0,0.0,32.0,no venue count published
+48463,Uvalde County,TX,0,0.0,32.0,no venue count published
+48465,Val Verde County,TX,2,15.0,43.0,
+48467,Van Zandt County,TX,0,0.0,32.0,no venue count published
+48469,Victoria County,TX,3,25.0,51.0,
+48471,Walker County,TX,2,9.0,37.0,
+48473,Waller County,TX,3,9.0,35.0,
+48475,Ward County,TX,0,0.0,32.0,no venue count published
+48477,Washington County,TX,4,14.0,38.0,
+48479,Webb County,TX,5,56.0,78.0,
+48481,Wharton County,TX,3,12.0,38.0,
+48483,Wheeler County,TX,0,0.0,32.0,no venue count published
+48485,Wichita County,TX,4,61.0,85.0,
+48487,Wilbarger County,TX,1,3.0,33.0,
+48489,Willacy County,TX,0,0.0,32.0,no venue count published
+48491,Williamson County,TX,8,209.0,225.0,
+48493,Wilson County,TX,2,7.0,35.0,
+48495,Winkler County,TX,0,0.0,32.0,no venue count published
+48497,Wise County,TX,1,6.0,36.0,
+48499,Wood County,TX,2,8.0,36.0,
+48501,Yoakum County,TX,0,0.0,32.0,no venue count published
+48503,Young County,TX,0,0.0,32.0,no venue count published
+48505,Zapata County,TX,0,0.0,32.0,no venue count published
+48507,Zavala County,TX,0,0.0,32.0,no venue count published
+49001,Beaver County,UT,0,0.0,32.0,no venue count published
+49003,Box Elder County,UT,2,9.0,37.0,
+49005,Cache County,UT,4,20.0,44.0,
+49007,Carbon County,UT,0,0.0,32.0,no venue count published
+49009,Daggett County,UT,0,0.0,32.0,no venue count published
+49011,Davis County,UT,10,88.0,100.0,
+49013,Duchesne County,UT,0,0.0,32.0,no venue count published
+49015,Emery County,UT,0,0.0,32.0,no venue count published
+49017,Garfield County,UT,0,0.0,32.0,no venue count published
+49019,Grand County,UT,0,0.0,32.0,no venue count published
+49021,Iron County,UT,2,9.0,37.0,
+49023,Juab County,UT,0,0.0,32.0,no venue count published
+49025,Kane County,UT,0,0.0,32.0,no venue count published
+49027,Millard County,UT,0,0.0,32.0,no venue count published
+49029,Morgan County,UT,0,0.0,32.0,no venue count published
+49031,Piute County,UT,0,0.0,32.0,no venue count published
+49033,Rich County,UT,0,0.0,32.0,no venue count published
+49035,Salt Lake County,UT,13,407.0,413.0,
+49037,San Juan County,UT,0,0.0,32.0,no venue count published
+49039,Sanpete County,UT,1,3.0,33.0,
+49041,Sevier County,UT,1,3.0,33.0,
+49043,Summit County,UT,5,31.0,53.0,
+49045,Tooele County,UT,4,13.0,37.0,
+49047,Uintah County,UT,2,8.0,36.0,
+49049,Utah County,UT,12,141.0,149.0,
+49051,Wasatch County,UT,1,5.0,35.0,
+49053,Washington County,UT,8,70.0,86.0,
+49055,Wayne County,UT,0,0.0,32.0,no venue count published
+49057,Weber County,UT,6,61.0,81.0,
+50001,Addison County,VT,3,14.0,40.0,
+50003,Bennington County,VT,4,27.0,51.0,
+50005,Caledonia County,VT,3,22.0,48.0,
+50007,Chittenden County,VT,9,129.0,143.0,
+50009,Essex County,VT,1,3.0,33.0,
+50011,Franklin County,VT,4,18.0,42.0,
+50013,Grand Isle County,VT,0,0.0,32.0,no venue count published
+50015,Lamoille County,VT,5,22.0,44.0,
+50017,Orange County,VT,2,6.0,34.0,
+50019,Orleans County,VT,3,14.0,40.0,
+50021,Rutland County,VT,4,45.0,69.0,
+50023,Washington County,VT,7,63.0,81.0,
+50025,Windham County,VT,6,44.0,64.0,
+50027,Windsor County,VT,7,48.0,66.0,
+51001,Accomack County,VA,1,6.0,36.0,
+51003,Albemarle County,VA,4,35.0,59.0,
+51005,Alleghany County,VA,1,3.0,33.0,
+51007,Amelia County,VA,0,0.0,32.0,no venue count published
+51009,Amherst County,VA,0,0.0,32.0,no venue count published
+51011,Appomattox County,VA,2,6.0,34.0,
+51013,Arlington County,VA,6,122.0,142.0,
+51015,Augusta County,VA,2,7.0,35.0,
+51017,Bath County,VA,0,0.0,32.0,no venue count published
+51019,Bedford County,VA,4,21.0,45.0,
+51021,Bland County,VA,0,0.0,32.0,no venue count published
+51023,Botetourt County,VA,2,8.0,36.0,
+51025,Brunswick County,VA,0,0.0,32.0,no venue count published
+51027,Buchanan County,VA,0,0.0,32.0,no venue count published
+51029,Buckingham County,VA,0,0.0,32.0,no venue count published
+51031,Campbell County,VA,2,11.0,39.0,
+51033,Caroline County,VA,1,3.0,33.0,
+51035,Carroll County,VA,1,3.0,33.0,
+51036,Charles City County,VA,1,4.0,34.0,
+51037,Charlotte County,VA,0,0.0,32.0,no venue count published
+51041,Chesterfield County,VA,5,85.0,107.0,
+51043,Clarke County,VA,1,6.0,36.0,
+51045,Craig County,VA,0,0.0,32.0,no venue count published
+51047,Culpeper County,VA,1,9.0,39.0,
+51049,Cumberland County,VA,0,0.0,32.0,no venue count published
+51051,Dickenson County,VA,0,0.0,32.0,no venue count published
+51053,Dinwiddie County,VA,0,0.0,32.0,no venue count published
+51057,Essex County,VA,0,0.0,32.0,no venue count published
+51059,Fairfax County,VA,12,351.0,359.0,
+51061,Fauquier County,VA,2,15.0,43.0,
+51063,Floyd County,VA,0,0.0,32.0,no venue count published
+51065,Fluvanna County,VA,0,0.0,32.0,no venue count published
+51067,Franklin County,VA,3,12.0,38.0,
+51069,Frederick County,VA,2,13.0,41.0,
+51071,Giles County,VA,0,0.0,32.0,no venue count published
+51073,Gloucester County,VA,1,9.0,39.0,
+51075,Goochland County,VA,2,8.0,36.0,
+51077,Grayson County,VA,0,0.0,32.0,no venue count published
+51079,Greene County,VA,0,0.0,32.0,no venue count published
+51081,Greensville County,VA,0,0.0,32.0,no venue count published
+51083,Halifax County,VA,0,0.0,32.0,no venue count published
+51085,Hanover County,VA,3,28.0,54.0,
+51087,Henrico County,VA,8,120.0,136.0,
+51089,Henry County,VA,1,4.0,34.0,
+51091,Highland County,VA,0,0.0,32.0,no venue count published
+51093,Isle of Wight County,VA,2,8.0,36.0,
+51095,James City County,VA,2,23.0,51.0,
+51097,King and Queen County,VA,0,0.0,32.0,no venue count published
+51099,King George County,VA,0,0.0,32.0,no venue count published
+51101,King William County,VA,0,0.0,32.0,no venue count published
+51103,Lancaster County,VA,1,4.0,34.0,
+51105,Lee County,VA,0,0.0,32.0,no venue count published
+51107,Loudoun County,VA,8,136.0,152.0,
+51109,Louisa County,VA,1,4.0,34.0,
+51111,Lunenburg County,VA,0,0.0,32.0,no venue count published
+51113,Madison County,VA,0,0.0,32.0,no venue count published
+51115,Mathews County,VA,0,0.0,32.0,no venue count published
+51117,Mecklenburg County,VA,2,7.0,35.0,
+51119,Middlesex County,VA,1,3.0,33.0,
+51121,Montgomery County,VA,5,33.0,55.0,
+51125,Nelson County,VA,0,0.0,32.0,no venue count published
+51127,New Kent County,VA,1,3.0,33.0,
+51131,Northampton County,VA,1,3.0,33.0,
+51133,Northumberland County,VA,1,3.0,33.0,
+51135,Nottoway County,VA,0,0.0,32.0,no venue count published
+51137,Orange County,VA,1,3.0,33.0,
+51139,Page County,VA,1,4.0,34.0,
+51141,Patrick County,VA,0,0.0,32.0,no venue count published
+51143,Pittsylvania County,VA,1,3.0,33.0,
+51145,Powhatan County,VA,0,0.0,32.0,no venue count published
+51147,Prince Edward County,VA,0,0.0,32.0,no venue count published
+51149,Prince George County,VA,0,0.0,32.0,no venue count published
+51153,Prince William County,VA,8,113.0,129.0,
+51155,Pulaski County,VA,2,7.0,35.0,
+51157,Rappahannock County,VA,0,0.0,32.0,no venue count published
+51159,Richmond County,VA,0,0.0,32.0,no venue count published
+51161,Roanoke County,VA,3,27.0,53.0,
+51163,Rockbridge County,VA,2,7.0,35.0,
+51165,Rockingham County,VA,2,8.0,36.0,
+51167,Russell County,VA,0,0.0,32.0,no venue count published
+51169,Scott County,VA,0,0.0,32.0,no venue count published
+51171,Shenandoah County,VA,1,9.0,39.0,
+51173,Smyth County,VA,0,0.0,32.0,no venue count published
+51175,Southampton County,VA,0,0.0,32.0,no venue count published
+51177,Spotsylvania County,VA,5,26.0,48.0,
+51179,Stafford County,VA,2,21.0,49.0,
+51181,Surry County,VA,0,0.0,32.0,no venue count published
+51183,Sussex County,VA,0,0.0,32.0,no venue count published
+51185,Tazewell County,VA,1,3.0,33.0,
+51187,Warren County,VA,2,11.0,39.0,
+51191,Washington County,VA,1,4.0,34.0,
+51193,Westmoreland County,VA,1,7.0,37.0,
+51195,Wise County,VA,1,3.0,33.0,
+51197,Wythe County,VA,0,0.0,32.0,no venue count published
+51199,York County,VA,2,14.0,42.0,
+51510,Alexandria city,VA,4,72.0,96.0,
+51520,Bristol city,VA,1,4.0,34.0,
+51530,Buena Vista city,VA,0,0.0,32.0,no venue count published
+51540,Charlottesville city,VA,5,44.0,66.0,
+51550,Chesapeake city,VA,6,62.0,82.0,
+51570,Colonial Heights city,VA,0,0.0,32.0,no venue count published
+51580,Covington city,VA,0,0.0,32.0,no venue count published
+51590,Danville city,VA,3,13.0,39.0,
+51595,Emporia city,VA,0,0.0,32.0,no venue count published
+51600,Fairfax city,VA,2,20.0,48.0,
+51610,Falls Church city,VA,1,8.0,38.0,
+51620,Franklin city,VA,1,3.0,33.0,
+51630,Fredericksburg city,VA,3,14.0,40.0,
+51640,Galax city,VA,0,0.0,32.0,no venue count published
+51650,Hampton city,VA,3,30.0,56.0,
+51660,Harrisonburg city,VA,2,19.0,47.0,
+51670,Hopewell city,VA,1,3.0,33.0,
+51678,Lexington city,VA,1,7.0,37.0,
+51680,Lynchburg city,VA,2,28.0,56.0,
+51683,Manassas city,VA,3,16.0,42.0,
+51685,Manassas Park city,VA,1,3.0,33.0,
+51690,Martinsville city,VA,1,4.0,34.0,
+51700,Newport News city,VA,3,46.0,72.0,
+51710,Norfolk city,VA,6,73.0,93.0,
+51720,Norton city,VA,0,0.0,32.0,no venue count published
+51730,Petersburg city,VA,1,4.0,34.0,
+51735,Poquoson city,VA,0,0.0,32.0,no venue count published
+51740,Portsmouth city,VA,3,15.0,41.0,
+51750,Radford city,VA,0,0.0,32.0,no venue count published
+51760,Richmond city,VA,9,120.0,134.0,
+51770,Roanoke city,VA,6,45.0,65.0,
+51775,Salem city,VA,2,6.0,34.0,
+51790,Staunton city,VA,2,17.0,45.0,
+51800,Suffolk city,VA,3,19.0,45.0,
+51810,Virginia Beach city,VA,9,162.0,176.0,
+51820,Waynesboro city,VA,2,10.0,38.0,
+51830,Williamsburg city,VA,1,5.0,35.0,
+51840,Winchester city,VA,3,17.0,43.0,
+53001,Adams County,WA,1,3.0,33.0,
+53003,Asotin County,WA,0,0.0,32.0,no venue count published
+53005,Benton County,WA,7,93.0,111.0,
+53007,Chelan County,WA,6,58.0,78.0,
+53009,Clallam County,WA,5,30.0,52.0,
+53011,Clark County,WA,8,159.0,175.0,
+53013,Columbia County,WA,0,0.0,32.0,no venue count published
+53015,Cowlitz County,WA,5,41.0,63.0,
+53017,Douglas County,WA,1,5.0,35.0,
+53019,Ferry County,WA,1,3.0,33.0,
+53021,Franklin County,WA,3,19.0,45.0,
+53023,Garfield County,WA,0,0.0,32.0,no venue count published
+53025,Grant County,WA,4,31.0,55.0,
+53027,Grays Harbor County,WA,7,47.0,65.0,
+53029,Island County,WA,6,37.0,57.0,
+53031,Jefferson County,WA,4,23.0,47.0,
+53033,King County,WA,14,1187.0,1191.0,
+53035,Kitsap County,WA,7,114.0,132.0,
+53037,Kittitas County,WA,4,26.0,50.0,
+53039,Klickitat County,WA,1,5.0,35.0,
+53041,Lewis County,WA,4,21.0,45.0,
+53043,Lincoln County,WA,1,3.0,33.0,
+53045,Mason County,WA,3,21.0,47.0,
+53047,Okanogan County,WA,4,33.0,57.0,
+53049,Pacific County,WA,4,17.0,41.0,
+53051,Pend Oreille County,WA,0,0.0,32.0,no venue count published
+53053,Pierce County,WA,10,309.0,321.0,
+53055,San Juan County,WA,4,19.0,43.0,
+53057,Skagit County,WA,5,58.0,80.0,
+53059,Skamania County,WA,0,0.0,32.0,no venue count published
+53061,Snohomish County,WA,9,247.0,261.0,
+53063,Spokane County,WA,10,236.0,248.0,
+53065,Stevens County,WA,2,12.0,40.0,
+53067,Thurston County,WA,8,99.0,115.0,
+53069,Wahkiakum County,WA,0,0.0,32.0,no venue count published
+53071,Walla Walla County,WA,5,27.0,49.0,
+53073,Whatcom County,WA,8,139.0,155.0,
+53075,Whitman County,WA,4,17.0,41.0,
+53077,Yakima County,WA,6,78.0,98.0,
+54001,Barbour County,WV,1,4.0,34.0,
+54003,Berkeley County,WV,4,41.0,65.0,
+54005,Boone County,WV,0,0.0,32.0,no venue count published
+54007,Braxton County,WV,0,0.0,32.0,no venue count published
+54009,Brooke County,WV,2,14.0,42.0,
+54011,Cabell County,WV,6,58.0,78.0,
+54013,Calhoun County,WV,0,0.0,32.0,no venue count published
+54015,Clay County,WV,0,0.0,32.0,no venue count published
+54017,Doddridge County,WV,0,0.0,32.0,no venue count published
+54019,Fayette County,WV,1,3.0,33.0,
+54021,Gilmer County,WV,0,0.0,32.0,no venue count published
+54023,Grant County,WV,0,0.0,32.0,no venue count published
+54025,Greenbrier County,WV,1,3.0,33.0,
+54027,Hampshire County,WV,1,4.0,34.0,
+54029,Hancock County,WV,2,14.0,42.0,
+54031,Hardy County,WV,0,0.0,32.0,no venue count published
+54033,Harrison County,WV,4,32.0,56.0,
+54035,Jackson County,WV,1,4.0,34.0,
+54037,Jefferson County,WV,2,16.0,44.0,
+54039,Kanawha County,WV,6,74.0,94.0,
+54041,Lewis County,WV,0,0.0,32.0,no venue count published
+54043,Lincoln County,WV,0,0.0,32.0,no venue count published
+54045,Logan County,WV,0,0.0,32.0,no venue count published
+54047,McDowell County,WV,0,0.0,32.0,no venue count published
+54049,Marion County,WV,4,28.0,52.0,
+54051,Marshall County,WV,2,16.0,44.0,
+54053,Mason County,WV,1,5.0,35.0,
+54055,Mercer County,WV,3,22.0,48.0,
+54057,Mineral County,WV,2,14.0,42.0,
+54059,Mingo County,WV,0,0.0,32.0,no venue count published
+54061,Monongalia County,WV,4,59.0,83.0,
+54063,Monroe County,WV,0,0.0,32.0,no venue count published
+54065,Morgan County,WV,2,7.0,35.0,
+54067,Nicholas County,WV,1,4.0,34.0,
+54069,Ohio County,WV,3,38.0,64.0,
+54071,Pendleton County,WV,0,0.0,32.0,no venue count published
+54073,Pleasants County,WV,1,3.0,33.0,
+54075,Pocahontas County,WV,0,0.0,32.0,no venue count published
+54077,Preston County,WV,2,6.0,34.0,
+54079,Putnam County,WV,2,9.0,37.0,
+54081,Raleigh County,WV,4,18.0,42.0,
+54083,Randolph County,WV,2,6.0,34.0,
+54085,Ritchie County,WV,0,0.0,32.0,no venue count published
+54087,Roane County,WV,0,0.0,32.0,no venue count published
+54089,Summers County,WV,1,4.0,34.0,
+54091,Taylor County,WV,0,0.0,32.0,no venue count published
+54093,Tucker County,WV,0,0.0,32.0,no venue count published
+54095,Tyler County,WV,0,0.0,32.0,no venue count published
+54097,Upshur County,WV,2,7.0,35.0,
+54099,Wayne County,WV,1,8.0,38.0,
+54101,Webster County,WV,0,0.0,32.0,no venue count published
+54103,Wetzel County,WV,1,6.0,36.0,
+54105,Wirt County,WV,0,0.0,32.0,no venue count published
+54107,Wood County,WV,4,42.0,66.0,
+54109,Wyoming County,WV,0,0.0,32.0,no venue count published
+55001,Adams County,WI,2,23.0,51.0,
+55003,Ashland County,WI,2,18.0,46.0,
+55005,Barron County,WI,4,57.0,81.0,
+55007,Bayfield County,WI,3,32.0,58.0,
+55009,Brown County,WI,8,184.0,200.0,
+55011,Buffalo County,WI,1,16.0,46.0,
+55013,Burnett County,WI,2,27.0,55.0,
+55015,Calumet County,WI,3,30.0,56.0,
+55017,Chippewa County,WI,4,65.0,89.0,
+55019,Clark County,WI,2,24.0,52.0,
+55021,Columbia County,WI,5,44.0,66.0,
+55023,Crawford County,WI,2,14.0,42.0,
+55025,Dane County,WI,12,440.0,448.0,
+55027,Dodge County,WI,4,57.0,81.0,
+55029,Door County,WI,7,48.0,66.0,
+55031,Douglas County,WI,4,72.0,96.0,
+55033,Dunn County,WI,4,33.0,57.0,
+55035,Eau Claire County,WI,8,100.0,116.0,
+55037,Florence County,WI,1,6.0,36.0,
+55039,Fond du Lac County,WI,6,75.0,95.0,
+55041,Forest County,WI,1,4.0,34.0,
+55043,Grant County,WI,4,48.0,72.0,
+55045,Green County,WI,4,35.0,59.0,
+55047,Green Lake County,WI,2,16.0,44.0,
+55049,Iowa County,WI,2,13.0,41.0,
+55051,Iron County,WI,1,15.0,45.0,
+55053,Jackson County,WI,1,18.0,48.0,
+55055,Jefferson County,WI,5,62.0,84.0,
+55057,Juneau County,WI,2,26.0,54.0,
+55059,Kenosha County,WI,5,111.0,133.0,
+55061,Kewaunee County,WI,2,13.0,41.0,
+55063,La Crosse County,WI,7,137.0,155.0,
+55065,Lafayette County,WI,1,11.0,41.0,
+55067,Langlade County,WI,3,15.0,41.0,
+55069,Lincoln County,WI,4,37.0,61.0,
+55071,Manitowoc County,WI,4,56.0,80.0,
+55073,Marathon County,WI,6,102.0,122.0,
+55075,Marinette County,WI,5,56.0,78.0,
+55077,Marquette County,WI,1,12.0,42.0,
+55078,Menominee County,WI,0,0.0,32.0,no venue count published
+55079,Milwaukee County,WI,12,584.0,592.0,
+55081,Monroe County,WI,2,40.0,68.0,
+55083,Oconto County,WI,3,40.0,66.0,
+55085,Oneida County,WI,4,67.0,91.0,
+55087,Outagamie County,WI,8,151.0,167.0,
+55089,Ozaukee County,WI,7,76.0,94.0,
+55091,Pepin County,WI,1,6.0,36.0,
+55093,Pierce County,WI,3,36.0,62.0,
+55095,Polk County,WI,2,50.0,78.0,
+55097,Portage County,WI,5,76.0,98.0,
+55099,Price County,WI,2,9.0,37.0,
+55101,Racine County,WI,7,119.0,137.0,
+55103,Richland County,WI,1,7.0,37.0,
+55105,Rock County,WI,5,115.0,137.0,
+55107,Rusk County,WI,1,8.0,38.0,
+55109,St. Croix County,WI,5,70.0,92.0,
+55111,Sauk County,WI,8,67.0,83.0,
+55113,Sawyer County,WI,2,22.0,50.0,
+55115,Shawano County,WI,2,24.0,52.0,
+55117,Sheboygan County,WI,6,98.0,118.0,
+55119,Taylor County,WI,1,9.0,39.0,
+55121,Trempealeau County,WI,2,33.0,61.0,
+55123,Vernon County,WI,2,23.0,51.0,
+55125,Vilas County,WI,5,43.0,65.0,
+55127,Walworth County,WI,5,74.0,96.0,
+55129,Washburn County,WI,1,19.0,49.0,
+55131,Washington County,WI,6,84.0,104.0,
+55133,Waukesha County,WI,9,265.0,279.0,
+55135,Waupaca County,WI,4,50.0,74.0,
+55137,Waushara County,WI,2,17.0,45.0,
+55139,Winnebago County,WI,7,157.0,175.0,
+55141,Wood County,WI,4,67.0,91.0,
+56001,Albany County,WY,3,24.0,50.0,
+56003,Big Horn County,WY,2,8.0,36.0,
+56005,Campbell County,WY,3,23.0,49.0,
+56007,Carbon County,WY,3,14.0,40.0,
+56009,Converse County,WY,2,7.0,35.0,
+56011,Crook County,WY,2,7.0,35.0,
+56013,Fremont County,WY,5,34.0,56.0,
+56015,Goshen County,WY,2,8.0,36.0,
+56017,Hot Springs County,WY,0,0.0,32.0,no venue count published
+56019,Johnson County,WY,0,0.0,32.0,no venue count published
+56021,Laramie County,WY,6,62.0,82.0,
+56023,Lincoln County,WY,3,12.0,38.0,
+56025,Natrona County,WY,4,38.0,62.0,
+56027,Niobrara County,WY,0,0.0,32.0,no venue count published
+56029,Park County,WY,4,23.0,47.0,
+56031,Platte County,WY,1,3.0,33.0,
+56033,Sheridan County,WY,4,32.0,56.0,
+56035,Sublette County,WY,1,5.0,35.0,
+56037,Sweetwater County,WY,3,26.0,52.0,
+56039,Teton County,WY,4,28.0,52.0,
+56041,Uinta County,WY,1,4.0,34.0,
+56043,Washakie County,WY,2,8.0,36.0,
+56045,Weston County,WY,0,0.0,32.0,no venue count published
+72001,Adjuntas Municipio,PR,0,0.0,32.0,no venue count published
+72003,Aguada Municipio,PR,1,5.0,35.0,
+72005,Aguadilla Municipio,PR,2,12.0,40.0,
+72007,Aguas Buenas Municipio,PR,0,0.0,32.0,no venue count published
+72009,Aibonito Municipio,PR,1,3.0,33.0,
+72011,Añasco Municipio,PR,1,4.0,34.0,
+72013,Arecibo Municipio,PR,1,12.0,42.0,
+72015,Arroyo Municipio,PR,0,0.0,32.0,no venue count published
+72017,Barceloneta Municipio,PR,0,0.0,32.0,no venue count published
+72019,Barranquitas Municipio,PR,1,6.0,36.0,
+72021,Bayamón Municipio,PR,3,18.0,44.0,
+72023,Cabo Rojo Municipio,PR,1,11.0,41.0,
+72025,Caguas Municipio,PR,4,25.0,49.0,
+72027,Camuy Municipio,PR,0,0.0,32.0,no venue count published
+72029,Canóvanas Municipio,PR,1,3.0,33.0,
+72031,Carolina Municipio,PR,4,25.0,49.0,
+72033,Cataño Municipio,PR,0,0.0,32.0,no venue count published
+72035,Cayey Municipio,PR,2,8.0,36.0,
+72037,Ceiba Municipio,PR,0,0.0,32.0,no venue count published
+72039,Ciales Municipio,PR,0,0.0,32.0,no venue count published
+72041,Cidra Municipio,PR,0,0.0,32.0,no venue count published
+72043,Coamo Municipio,PR,0,0.0,32.0,no venue count published
+72045,Comerío Municipio,PR,0,0.0,32.0,no venue count published
+72047,Corozal Municipio,PR,1,4.0,34.0,
+72049,Culebra Municipio,PR,0,0.0,32.0,no venue count published
+72051,Dorado Municipio,PR,1,4.0,34.0,
+72053,Fajardo Municipio,PR,1,3.0,33.0,
+72054,Florida Municipio,PR,0,0.0,32.0,no venue count published
+72055,Guánica Municipio,PR,0,0.0,32.0,no venue count published
+72057,Guayama Municipio,PR,0,0.0,32.0,no venue count published
+72059,Guayanilla Municipio,PR,0,0.0,32.0,no venue count published
+72061,Guaynabo Municipio,PR,3,21.0,47.0,
+72063,Gurabo Municipio,PR,1,5.0,35.0,
+72065,Hatillo Municipio,PR,2,10.0,38.0,
+72067,Hormigueros Municipio,PR,0,0.0,32.0,no venue count published
+72069,Humacao Municipio,PR,2,7.0,35.0,
+72071,Isabela Municipio,PR,1,4.0,34.0,
+72073,Jayuya Municipio,PR,1,3.0,33.0,
+72075,Juana Díaz Municipio,PR,0,0.0,32.0,no venue count published
+72077,Juncos Municipio,PR,0,0.0,32.0,no venue count published
+72079,Lajas Municipio,PR,1,6.0,36.0,
+72081,Lares Municipio,PR,0,0.0,32.0,no venue count published
+72083,Las Marías Municipio,PR,0,0.0,32.0,no venue count published
+72085,Las Piedras Municipio,PR,1,3.0,33.0,
+72087,Loíza Municipio,PR,0,0.0,32.0,no venue count published
+72089,Luquillo Municipio,PR,0,0.0,32.0,no venue count published
+72091,Manatí Municipio,PR,0,0.0,32.0,no venue count published
+72093,Maricao Municipio,PR,0,0.0,32.0,no venue count published
+72095,Maunabo Municipio,PR,0,0.0,32.0,no venue count published
+72097,Mayagüez Municipio,PR,3,16.0,42.0,
+72099,Moca Municipio,PR,1,4.0,34.0,
+72101,Morovis Municipio,PR,0,0.0,32.0,no venue count published
+72103,Naguabo Municipio,PR,0,0.0,32.0,no venue count published
+72105,Naranjito Municipio,PR,0,0.0,32.0,no venue count published
+72107,Orocovis Municipio,PR,1,5.0,35.0,
+72109,Patillas Municipio,PR,0,0.0,32.0,no venue count published
+72111,Peñuelas Municipio,PR,0,0.0,32.0,no venue count published
+72113,Ponce Municipio,PR,3,19.0,45.0,
+72115,Quebradillas Municipio,PR,1,3.0,33.0,
+72117,Rincón Municipio,PR,0,0.0,32.0,no venue count published
+72119,Río Grande Municipio,PR,1,3.0,33.0,
+72121,Sabana Grande Municipio,PR,0,0.0,32.0,no venue count published
+72123,Salinas Municipio,PR,0,0.0,32.0,no venue count published
+72125,San Germán Municipio,PR,0,0.0,32.0,no venue count published
+72127,San Juan Municipio,PR,9,137.0,151.0,
+72129,San Lorenzo Municipio,PR,1,3.0,33.0,
+72131,San Sebastián Municipio,PR,1,3.0,33.0,
+72133,Santa Isabel Municipio,PR,0,0.0,32.0,no venue count published
+72135,Toa Alta Municipio,PR,1,4.0,34.0,
+72137,Toa Baja Municipio,PR,1,4.0,34.0,
+72139,Trujillo Alto Municipio,PR,0,0.0,32.0,no venue count published
+72141,Utuado Municipio,PR,0,0.0,32.0,no venue count published
+72143,Vega Alta Municipio,PR,0,0.0,32.0,no venue count published
+72145,Vega Baja Municipio,PR,0,0.0,32.0,no venue count published
+72147,Vieques Municipio,PR,1,6.0,36.0,
+72149,Villalba Municipio,PR,0,0.0,32.0,no venue count published
+72151,Yabucoa Municipio,PR,0,0.0,32.0,no venue count published
+72153,Yauco Municipio,PR,2,6.0,34.0,

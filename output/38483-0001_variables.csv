@@ -1,0 +1,704 @@
+﻿name,description,type,example,blank_rows
+CITY_ID,Unique city identification code,text,1,0
+CIT_NAME,Name of city in which tract is located,text,Akron,0
+STUSAB,State/US Abbreviation (USPS),text,OH,0
+CITY,Name of city combined with state name,text,AkronOH,0
+T_SUMLV2,T_SUMLV2: Census summary level code,text,080,0
+REGION,Region,whole number,2,0
+DIVISION,Division,whole number,3,0
+STATE,State Federal Information Processing Standards (FIPS) code,text,39,0
+T_COUNTY,County (FIPS),text,153,0
+PLACE,Place (FIPS Code),text,01000,0
+TRACT2,Census Tract,text,501100,0
+T_AREMT2,"Tract area in square meters, SF1 2010",whole number,2176221,0
+T_AREMI2,"Tract area in square miles, SF1 2010",decimal,.84024363756,0
+T_PRTFL2,Partial tract of whole tract flag,whole number,0,0
+TN_MD3C1,"Number of murders 1999-2001 (NNCS1), normalized to 2010 boundaries",decimal,1,367
+TN_RP3C1,"Number of rapes 1999-2001 (NNCS1), normalized to 2010 boundaries",decimal,5.000075792224,2866
+TN_RB3C1,"Number of robberies 1999-2001 (NNCS1), normalized to 2010 boundaries",decimal,20.00037896113,0
+TN_AS3C1,"Number of aggravated assaults 1999-2001 (NNCS1), normalized to 2010",decimal,12.99484539032,803
+TN_BG3C1,"Number of burglaries 1999-2001 (NNCS1), normalized to 2010 boundaries",decimal,118.0011065666,0
+TN_LC3C1,"Number of larcenies 1999 (NNCS1), normalized to 2010 boundaries",decimal,205.0057147341,0
+TN_MV3C1,"Number of motor vehicle thefts 1999 (NNCS1), normalized to 2010 boundaries",decimal,44.0007579223,82
+TN_VL3C1,"Number of violent crimes 1999-2001, NNCS2",decimal,14.994052887,3591
+TN_PR3C1,"Number of property crimes 1999-2001, NNCS2",decimal,367.0075683594,82
+TN_CR3C1,"Number of all crimes 1999-2001, NNCS2",decimal,239.9048461915,3591
+TN_MD3R1,"Three year average rate of murders 1999-2001, NNCS2",decimal,.2107017487288,367
+TN_RP3R1,"Three year average rate of rapes 1999-2001, NNCS2",decimal,1.05352473259,2866
+TN_RB3R1,"Three year average rate of robberies 1999-2001, NNCS2",decimal,4.21411466599,0
+TN_AS3R1,"Three year average rate of aggravated assaults 1999-2001, NNCS2",decimal,1.56381571293,803
+TN_BG3R1,"Three year average rate of burglaries 1999-2001, NNCS2",decimal,24.86303901673,0
+TN_LC3R1,"Three year average rate of larcenies 1999-2001, NNCS2",decimal,43.19506073,0
+TN_MV3R1,"Three year average rate of motor vehicle thefts 1999-2001, NNCS2",decimal,9.27103614808,82
+TN_VL3R1,"Three year average rate of violent crimes 1999-2001, NNCS2",decimal,1.80440270901,3591
+TN_PR3R1,"Three year average rate of property crimes 1999-2001, NNCS2",decimal,77.3291320801,82
+TN_CR3R1,"Three year average rate of all crimes 1999-2001, NNCS2",decimal,28.8704433441,3591
+T_MD4C2,"Number of murders 2010-2013, NNCS2",decimal,0,216
+T_RP4C2,"Number of rapes 2010-2013, NNCS2",decimal,21.327999115,1912
+T_RB4C2,"Number of robberies 2010-2013, NNCS2",decimal,18,370
+T_AS4C2,"Number of aggravated assaults 2010-2013, NNCS2",decimal,31,1419
+T_BG4C2,"Number of burglaries 2010-2013, NNCS2",decimal,84,72
+T_LC4C2,"Number of larcenies 2010-2013, NNCS2",decimal,180,597
+T_MV4C2,"Number of motor vehicle thefts 2010-2013, NNCS2",decimal,30,373
+T_VL4C2,"Number of violent crimes 2010-2013, NNCS2",decimal,70.3280029297,3022
+T_PR4C2,"Number of property crimes 2010-2013, NNCS2",decimal,294,978
+T_CR4C2,"Number of all crimes 2010-2013, NNCS2",decimal,364.3280029297,3248
+T_MD4R2,"Four year average rate of murders 2010-2013, NNCS2",decimal,0,216
+T_RP4R2,"Four year average rate of rapes 2010-2013, NNCS2",decimal,3.597840547562,1912
+T_RB4R2,"Four year average rate of robberies 2010-2013, NNCS2",decimal,3.036437273026,370
+T_AS4R2,"Four year average rate of aggravated assaults 2010-2013, NNCS2",decimal,5.229419708252,1419
+T_BG4R2,"Four year average rate of burglaries 2010-2013, NNCS2",decimal,14.17004013062,72
+T_LC4R2,"Four year average rate of larcenies 2010-2013, NNCS2",decimal,30.36437225342,597
+T_MV4R2,"Four year average rate of motor vehicle thefts 2010-2013, NNCS2",decimal,5.06072854996,373
+T_VL4R2,"Four year average rate of violent crimes 2010-2013, NNCS2",decimal,11.86369705201,3022
+T_PR4R2,"Four year average rate of property crimes 2010-2013, NNCS2",decimal,49.59514236451,978
+T_CR4R2,"Four year average rate of all crimes 2010-2013, NNCS2",decimal,61.45883941651,3248
+TN_MRD99,"Number murders 99, single series",decimal,0,1703
+TN_RPE99,"Number rapes 99, single series",decimal,1.000045418739,4284
+TN_ROB99,"Number robberies 99, single series",decimal,11.00019741059,1948
+TN_AGG99,"Number aggravated assaults 99, single series",decimal,3.99841403961,2862
+TN_BUR99,"Number burglaries 99, single series",decimal,30.00033378602,1939
+TN_LRC99,"Number larcenies 99, single series",decimal,67.0019073487,1830
+TN_MVT99,"Number motor vehicle thefts 99, single series",decimal,9.00010585785,2183
+TN_MRD00,"Number murders 00, single series",decimal,1,788
+TN_RPE00,"Number rapes 00, single series",decimal,2.000015258789,3572
+TN_ROB00,"Number robberies 00, single series",decimal,8.00012111665,788
+TN_AGG00,"Number aggravated assaults 00, single series",decimal,.9996035099,1805
+TN_BUR00,"Number burglaries 00, single series",decimal,44.00036239625,828
+TN_LRC00,"Number larcenies 00, single series",decimal,75.0020599366,365
+TN_MVT00,"Number motor vehicle thefts 00, single series",decimal,7.00022745133,757
+TN_MRD01,"Number murders 01, single series",decimal,0,644
+TN_RPE01,"Number rapes 01, single series",decimal,2.000015258789,3315
+TN_ROB01,"Number robberies 01, single series",decimal,1.00006067753,230
+TN_AGG01,"Number aggravated assaults 01, single series",decimal,7.99682807923,896
+TN_BUR01,"Number burglaries 01, single series",decimal,44.00040817261,140
+TN_LRC01,"Number larcenies 01, single series",decimal,63.0017433167,245
+TN_MVT01,"Number motor vehicle thefts 01, single series",decimal,28.00042533875,793
+T_MRD02,"Number murders 02, single series",decimal,0,6445
+T_RPE02,"Number rapes 02, single series",decimal,0,7394
+T_ROB02,"Number robberies 02, single series",decimal,1,6078
+T_AGG02,"Number aggravated assaults 02, single series",decimal,0,6389
+T_BUR02,"Number burglaries 02, single series",decimal,17,6078
+T_LRC02,"Number larcenies 02, single series",decimal,86,6445
+T_MVT02,"Number motor vehicle thefts 02, single series",decimal,5,6646
+T_MRD03,"Number murders 03, single series",decimal,0,6184
+T_RPE03,"Number rapes 03, single series",decimal,1,7339
+T_ROB03,"Number robberies 03, single series",decimal,3,6231
+T_AGG03,"Number aggravated assaults 03, single series",decimal,8,6309
+T_BUR03,"Number burglaries 03, single series",decimal,27,6164
+T_LRC03,"Number larcenies 03, single series",decimal,82,6126
+T_MVT03,"Number motor vehicle thefts 03, single series",decimal,24,6373
+T_MRD04,"Number murders 04, single series",decimal,1,6071
+T_RPE04,"Number rapes 04, single series",decimal,0,7410
+T_ROB04,"Number robberies 04, single series",decimal,0,5922
+T_AGG04,"Number aggravated assaults 04, single series",decimal,0,6464
+T_BUR04,"Number burglaries 04, single series",decimal,46,5893
+T_LRC04,"Number larcenies 04, single series",decimal,65,6071
+T_MVT04,"Number motor vehicle thefts 04, single series",decimal,27,6318
+T_MRD05,"Number murders 05, single series",decimal,0,5670
+T_RPE05,"Number rapes 05, single series",decimal,0,7124
+T_ROB05,"Number robberies 05, single series",decimal,3,5351
+T_AGG05,"Number aggravated assaults 05, single series",decimal,5,6376
+T_BUR05,"Number burglaries 05, single series",decimal,26,5389
+T_LRC05,"Number larcenies 05, single series",decimal,62,5567
+T_MVT05,"Number motor vehicle thefts 05, single series",decimal,14,5477
+T_MRD06,"Number murders 06, single series",decimal,0,5116
+T_RPE06,"Number rapes 06, single series",decimal,1,6698
+T_ROB06,"Number robberies 06, single series",decimal,6,4803
+T_AGG06,"Number aggravated assaults 06, single series",decimal,4,5682
+T_BUR06,"Number burglaries 06, single series",decimal,6,4728
+T_LRC06,"Number larcenies 06, single series",decimal,45,5144
+T_MVT06,"Number motor vehicle thefts 06, single series",decimal,7,4854
+T_MRD07,"Number murders 07, single series",decimal,0,4861
+T_RPE07,"Number rapes 07, single series",decimal,2,6102
+T_ROB07,"Number robberies 07, single series",decimal,2,4488
+T_AGG07,"Number aggravated assaults 07, single series",decimal,7,5680
+T_BUR07,"Number burglaries 07, single series",decimal,6,4488
+T_LRC07,"Number larcenies 07, single series",decimal,55,4904
+T_MVT07,"Number motor vehicle thefts 07, single series",decimal,10,4664
+T_MRD08,"Number murders 08, single series",decimal,0,4463
+T_RPE08,"Number rapes 08, single series",decimal,1,6295
+T_ROB08,"Number robberies 08, single series",decimal,6,4189
+T_AGG08,"Number aggravated assaults 08, single series",decimal,6,5383
+T_BUR08,"Number burglaries 08, single series",decimal,7,4189
+T_LRC08,"Number larcenies 08, single series",decimal,67,4605
+T_MVT08,"Number motor vehicle thefts 08, single series",decimal,14,4365
+T_MRD09,"Number murders 09, single series",decimal,0,4650
+T_RPE09,"Number rapes 09, single series",decimal,0,6272
+T_ROB09,"Number robberies 09, single series",decimal,3,4203
+T_AGG09,"Number aggravated assaults 09, single series",decimal,0,5191
+T_BUR09,"Number burglaries 09, single series",decimal,11,4093
+T_LRC09,"Number larcenies 09, single series",decimal,46,4509
+T_MVT09,"Number motor vehicle thefts 09, single series",decimal,8,4264
+T_MRD10,"Number murders 10, single series",decimal,0,1934
+T_RPE10,"Number rapes 10, single series",decimal,5,3847
+T_ROB10,"Number robberies 10, single series",decimal,5,1697
+T_AGG10,"Number aggravated assaults 10, single series",decimal,7,3114
+T_BUR10,"Number burglaries 10, single series",decimal,26,1615
+T_LRC10,"Number larcenies 10, single series",decimal,42,2371
+T_MVT10,"Number motor vehicle thefts 10, single series",decimal,11,1830
+T_MRD11,"Number murders 11, single series",decimal,0,1929
+T_RPE11,"Number rapes 11, single series",decimal,4,3880
+T_ROB11,"Number robberies 11, single series",decimal,7,1393
+T_AGG11,"Number aggravated assaults 11, single series",decimal,4,3054
+T_BUR11,"Number burglaries 11, single series",decimal,30,1220
+T_LRC11,"Number larcenies 11, single series",decimal,54,2056
+T_MVT11,"Number motor vehicle thefts 11, single series",decimal,10,1682
+T_MRD12,"Number murders 12, single series",decimal,0,1431
+T_RPE12,"Number rapes 12, single series",decimal,7,3725
+T_ROB12,"Number robberies 12, single series",decimal,5,1681
+T_AGG12,"Number aggravated assaults 12, single series",decimal,12,2851
+T_BUR12,"Number burglaries 12, single series",decimal,16,1094
+T_LRC12,"Number larcenies 12, single series",decimal,52,1747
+T_MVT12,"Number motor vehicle thefts 12, single series",decimal,6,1581
+T_MRD13,"Number murders 13, single series",decimal,0,358
+T_RPE13,"Number rapes 13, single series",decimal,0,5593
+T_ROB13,"Number robberies 13, single series",decimal,1,687
+T_AGG13,"Number aggravated assaults 13, single series",decimal,8,2774
+T_BUR13,"Number burglaries 13, single series",decimal,12,335
+T_LRC13,"Number larcenies 13, single series",decimal,32,905
+T_MVT13,"Number motor vehicle thefts 13, single series",decimal,3,1275
+T_MRD14,"Number murders 14, single series",whole number,0,6959
+T_RPE14,"Number rapes 14, single series",whole number,2,7556
+T_ROB14,"Number robberies 14, single series",whole number,0,7141
+T_AGG14,"Number aggravated assaults 14, single series",whole number,6,7171
+T_BUR14,"Number burglaries 14, single series",whole number,13,6987
+T_LRC14,"Number larcenies 14, single series",whole number,38,7081
+T_MVT14,"Number motor vehicle thefts 14, single series",whole number,6,7201
+T_MRD15,"Number murders 15, single series",whole number,0,8287
+T_RPE15,"Number rapes 15, single series",whole number,0,8579
+T_ROB15,"Number robberies 15, single series",whole number,6,8412
+T_AGG15,"Number aggravated assaults 15, single series",whole number,7,8388
+T_BUR15,"Number burglaries 15, single series",whole number,15,8258
+T_LRC15,"Number larcenies 15, single series",whole number,51,8258
+T_MVT15,"Number motor vehicle thefts 15, single series",whole number,8,8322
+T_MRD16,"Number murders 16, single series",whole number,0,8710
+T_RPE16,"Number rapes 16, single series",text,,8856
+T_ROB16,"Number robberies 16, single series",whole number,1,8739
+T_AGG16,"Number aggravated assaults 16, single series",whole number,3,8824
+T_BUR16,"Number burglaries 16, single series",whole number,5,8710
+T_LRC16,"Number larcenies 16, single series",whole number,51,8710
+T_MVT16,"Number motor vehicle thefts 16, single series",whole number,6,8774
+T_MRD17,"Number murders 17, single series",whole number,1,8821
+T_RPE17,"Number rapes 17, single series",text,,8856
+T_ROB17,"Number robberies 17, single series",whole number,0,8821
+T_AGG17,"Number aggravated assaults 17, single series",whole number,1,8821
+T_BUR17,"Number burglaries 17, single series",whole number,4,8821
+T_LRC17,"Number larcenies 17, single series",whole number,66,8821
+T_MVT17,"Number motor vehicle thefts 17, single series",text,,8856
+TN_POP01,"Tract population 2000 (NNCS1), normalized to 2010 boundaries",decimal,1582.015037179,0
+TN_LNPO1,"Natural log of tract population 2000 (NNCS1), normalized to 2010 boundaries",decimal,7.3664546012878,0
+TN_LNP21,"Natural log of tract pop in 1000s 2000 (NNCS1), normalized to 2010 boundaries",decimal,.458699375391,0
+TN_HU01,"Total number of housing units 2000 (NNCS1), normalized to 2010 boundaries",decimal,719.006866776,0
+TN_OCH01,"Total number occupied housing units 2000 (NNCS1), normalized to 2010",decimal,523.0058511599,0
+TN_OOH01,"Total number owner occupied housing units 2000 (NNCS1), normalized to 2010",decimal,155.0019402811,0
+TN_SSLW1,"Percent secondary sector low-wage jobs 2000 (NNCS1), normalized to 2010",decimal,34.410869598389,0
+TN_HIWG1,"Percent highest-wage jobs 2000 (NNCS1), normalized to 2010 boundaries",decimal,1.61678314209,0
+TN_UNEM1,"Unemployment rate 2000 (NNCS1), normalized to 2010 boundaries",decimal,7.872399330139,0
+TN_UNWA1,"Unemployment rate for working age pop 2000 (NNCS1), normalized to 2010",decimal,8.277462005615,0
+TN_JLWA1,"Jobless rate for working age pop 2000 (NNCS1), normalized to 2010 boundaries",decimal,63.162448883057,0
+TN_PCPF1,"Percent professionals and managers 2000 (NNCS1), normalized to 2010",decimal,10.161785125732,0
+TN_HI751,"Percent households, incomes >= $75,000 2000 (NNCS1), normalized to 2010",decimal,.739476025105,0
+TN_FMHD1,"Percent Female-Headed Households 2000 (NNCS1), normalized to 2010",decimal,27.726341247559,0
+TN_DRPT1,"Percent high school dropouts 2000 (NNCS1), normalized to 2010 boundaries",decimal,15.26716041565,13
+TN_HSGD1,"Percent high school graduates 2000 (NNCS1), normalized to 2010 boundaries",decimal,70.26428985596,0
+TN_CLGD1,"Percent college graduates 2000 (NNCS1), normalized to 2010 boundaries",decimal,7.378905296326,0
+TN_PVTY1,"Poverty rate 2000 (NNCS1), normalized to 2010 boundaries",decimal,35.059482574463,0
+TN_DSDH1,"Disadvantage index (with high school graduates), NNCS1 2000 normalized in 2010",decimal,1.390694379807,0
+TN_DSDC1,"Disadvantage index1 (with college graduates), NNCS1 2000 normalized in 2010",decimal,1.493540167809,0
+TN_CNDS1,"Concentrated disadvantage index, NNCS1 2000 normalized in 2010 tract",decimal,1.663730978966,0
+TN_CAFH1,"Concentrated affluence index (with high school graduates), NNCS1 2000",decimal,-.957285344601,0
+TN_CAFC1,"Concentrated affluence index2 (with college graduates), NNCS1 2000 in 2010 tract",decimal,-1.162976980209,0
+TN_PGQT1,"Percent living in group quarters 2000 (NNCS1), normalized to 2010 boundaries",decimal,25.53705406189,0
+TN_PRNT1,"Percent renters 2000 (NNCS1), normalized to 2010 boundaries",decimal,70.36325073243,0
+TN_PVAC1,"Percent vacant housing 2000 (NNCS1), normalized to 2010 boundaries",decimal,27.259963989258,0
+TN_PMV51,"Percent recent movers age 5 and over 2000 (NNCS1), normalized to 2010",decimal,55.45463180542,0
+TN_RSI21,"Residential instability index, NNCS1 2000 normalized in 2010 tract boundaries",decimal,.547527849674,0
+TN_PWHT1,"Percent White 2000 (NNCS1), normalized to 2010 boundaries",decimal,35.96739578248,0
+TN_PBLK1,"Percent Black 2000 (NNCS1), normalized to 2010 boundaries",decimal,60.4295539856,0
+TN_PASN1,"Percent Asian 2000 (NNCS1), normalized to 2010 boundaries",decimal,3.8326929E-05,0
+TN_POTH1,"Percent Total Other Race 2000 (includes AmIn) (NNCS1), normalized to 2010",decimal,2.338799953461,0
+TN_PHSP1,"Percent Hispanic 2000 (NNCS1), normalized to 2010 boundaries",decimal,1.26421046257,0
+TN_PMIN1,"Percent Minority 2000 (NNCS1), normalized to 2010 boundaries",decimal,61.69376373292,0
+TN_NWHT1,"Number Whites 2000 (NNCS1), normalized to 2010 boundaries",decimal,569.0096256129,0
+TN_NBLK1,"Number Blacks 2000 (NNCS1), normalized to 2010 boundaries",decimal,956.0046384843,0
+TN_NAIA1,"Number American Indians & Alaska natives 2000 (NNCS1), normalized to 2010",decimal,6.06338E-05,0
+TN_NASN1,"Number Asians 2000 (NNCS1), normalized to 2010 boundaries",decimal,.0006063378,0
+TN_NOTH1,"Number Total Other Races 2000 (NNCS1), normalized to 2010 boundaries",decimal,37.0001061091,0
+TN_NHSP1,"Number Hispanics 2000 (NNCS1), normalized to 2010 boundaries",decimal,20,0
+TN_RCHT1,"Tract racial heterogeneity, NNCS1 2000 normalized in 2010 tract boundaries",decimal,.5047547221184,0
+TN_FRBR1,"Percent foreign born 2000 (NNCS1), normalized to 2010 boundaries",decimal,.884998142719,0
+TN_NWIM1,"Percent New Immigrants 2000 (NNCS1), normalized to 2010 boundaries",decimal,.568933069706,0
+TN_ISLI1,"Percent linguistically isolated 2000 (NNCS1), normalized to 2010 boundaries",decimal,.924218952656,0
+TN_M5241,"Percent young males aged 15-24 2000 (NNCS1), normalized to 2010 boundaries",decimal,15.360240936279,0
+TN_M5341,"Percent young males aged 15-34 2000 (NNCS1), normalized to 2010 boundaries",decimal,24.020153045654,0
+TN_PRCP1,"Per capita income in previous year 2000 (NNCS1), normalized to 2010 boundaries",decimal,11882.9906137,0
+TN_HSVL1,"Median value of owner occupied housing 2000 (NNCS1), normalized to 2010",decimal,71399.5893261,35
+TN_WBHG1,"Ratio White to Black high school graduates 2000 (NNCS1), normalized to 2010",decimal,1.25268602371,460
+TN_WBJW1,"Ratio White to Black jobless rate (work age) 2000 (NNCS1), normalized to 2010",decimal,.43491146,1031
+TN_HNAP1,"Number loan applications 2000 (NNCS1), normalized to 2010 boundaries",decimal,124.0009398237,0
+TN_HAI1,"Number loan applications American Indians 2000 (NNCS1), normalized to 2010",decimal,1,0
+TN_HASN1,"Number loan applications Asians 2000 (NNCS1), normalized to 2010 boundaries",decimal,1.515845E-05,0
+TN_HBLK1,"Number loan applications Blacks 2000 (NNCS1), normalized to 2010 boundaries",decimal,39.00010610912,0
+TN_HHSP1,"Number loan applications Hispanics 2000 (NNCS1), normalized to 2010",decimal,1.00001515845,0
+TN_HWHT1,"Number loan applications Whites 2000 (NNCS1), normalized to 2010 boundaries",decimal,47.0003941196,0
+TN_HOTH1,"Number loan applications Other Races 2000 (NNCS1), normalized to 2010",decimal,2.000015158445,0
+TN_HRUK1,"Number loan applications Race unknown 2000 (NNCS1), normalized to 2010",decimal,33.00039411961,0
+TN_HMF1,"Number loan applications one male & one female 2000 (NNCS1), normalized to 2010",decimal,23.0001212676,0
+TN_HMM1,"Number loan applications two males 2000 (NNCS1), normalized to 2010 boundaries",decimal,1,0
+TN_HFF1,"Number loan applications two females 2000 (NNCS1), normalized to 2010",decimal,1,0
+TN_HMAL1,"Number loan applications one male only 2000 (NNCS1), normalized to 2010",decimal,32.00028801046,0
+TN_HFEM1,"Number loan applications one female only 2000 (NNCS1), normalized to 2010",decimal,37.00016674291,0
+TN_HSUK1,"Number loan applications sex unknown 2000 (NNCS1), normalized to 2010",decimal,30.00036380269,0
+TN_HCNV1,"Number conventional loan applications 2000 (NNCS1), normalized to 2010",decimal,121.0009246652,0
+TN_HFHA1,"Number FHA loan applications 2000 (NNCS1), normalized to 2010 boundaries",decimal,3.0000151584,0
+TN_HVA1,"Number VA loan applications 2000 (NNCS1), normalized to 2010 boundaries",decimal,0,0
+TN_HFSA1,"Number FSA/RHA loan applications 2000 (NNCS1), normalized to 2010 boundaries",decimal,0,0
+TN_HPCH1,"Number loan applications for purchase 2000 (NNCS1), normalized to 2010",decimal,40.0001667429,0
+TN_HIMP1,"Number loan applications for home improvements 2000 (NNCS1), normalized to",decimal,18.00007579223,0
+TN_HRFN1,"Number loan applications for refinancing 2000 (NNCS1), normalized to 2010",decimal,66.00069728849,0
+TN_HMLT1,"Number loan applications for multifamily dwellings 2000 (NNCS1), normalized to",decimal,0,0
+TN_HOOC1,"Number loan applications for owner occupancy 2000 (NNCS1), normalized to",decimal,115.0006669717,0
+TN_HNOC1,"Number loan applications for non-owner occupancy 2000 (NNCS1), normalized to",decimal,8.00027285202,0
+TN_HOCN1,"Number loan applications for owner occupancy NA 2000 (NNCS1), normalized to",decimal,0,0
+TN_HOR1,"Number loan applications originated 2000 (NNCS1), normalized to 2010 boundaries",decimal,46.0003334858,0
+TN_HNO1,"Number loan applications not accepted 2000 (NNCS1), normalized to 2010",decimal,14.00015158445,0
+TN_HDEN1,"Number loan applications denied 2000 (NNCS1), normalized to 2010 boundaries",decimal,65.00045475338,0
+TN_HCOR1,"Number conventional loans originated 2000 (NNCS1), normalized to 2010",decimal,43.0003183274,0
+TN_HCNO1,"Number conventional loans not accepted 2000 (NNCS1), normalized to 2010",decimal,14.00015158445,0
+TN_HCDN1,"Number conventional loans denied 2000 (NNCS1), normalized to 2010 boundaries",decimal,64.00045475338,0
+TN_HFHO1,"Number FHA or VA loans originated 2000 (NNCS1), normalized to 2010 boundaries",decimal,3.00001515845,0
+TN_HFHN1,"Number FHA or VA loans not accepted 2000 (NNCS1), normalized to 2010",decimal,0,0
+TN_HFHD1,"Number FHA or VA loans denied 2000 (NNCS1), normalized to 2010 boundaries",decimal,0,0
+TN_HFSO1,"Number FSA/RHA loans originated 2000 (NNCS1), normalized to 2010 boundaries",decimal,0,0
+TN_HFSN1,"Number FSA/RHA loans not accepted 2000 (NNCS1), normalized to 2010",decimal,0,0
+TN_HFSD1,"Number FSA/RHA loans denied 2000 (NNCS1), normalized to 2010 boundaries",decimal,0,0
+TN_HBOR1,"Number loan applications originated by Blacks 2000 (NNCS1), normalized to 2010",decimal,17,0
+TN_HBNO1,"Number loan applications not accepted by Blacks 2000(NNCS1), normalized to",decimal,7.000015158445,0
+TN_HBDN1,"Number loan applications denied 2000 by Blacks (NNCS1), normalized to 2010",decimal,16.00009095068,0
+TN_HWOR1,"Number loan applications originated by Whites 2000(NNCS1), normalized to 2010",decimal,19.0002273767,0
+TN_HWNO1,"Number loan applications not accepted by Whites 2000 (NNCS1), normalized to",decimal,3.00007579223,0
+TN_HWDN1,"Number loan applications denied 2000 by Whites (NNCS1), normalized to 2010",decimal,25.00009095068,0
+TN_HHOR1,"Number loan applications originated by Hispanics 2000 (NNCS1), normalized to",decimal,1,0
+TN_HHNO1,"Number loan applications not accepted by Hispanics 2000 (NNCS1), normalized",decimal,0,0
+TN_HHDN1,"Number loan applications denied by Hispanics 2000 (NNCS1), normalized to 2010",decimal,1.515845E-05,0
+TN_HTAM1,"Total dollar amount of all loan applications 2000 (NNCS1), normalized to 2010",decimal,6469.97079711,0
+TN_HOAM1,"Total dollar amount of all loans originated 2000 (NNCS1), normalized to 2010",decimal,2767.98651438,0
+TN_HNAM1,"Total dollar amount of all loans not accepted 2000 (NNCS1), normalized to 2010",decimal,725.996012716,0
+TN_HDAM1,"Total dollar amount of all loans denied 2000 (NNCS1), normalized to 2010",decimal,2975.98863127,0
+TN_HBOA1,"Total dollar amount of loans originated by Blacks 2000 (NNCS1), normalized to",decimal,843.999984132,0
+TN_HBNA1,"Total dollar amount of loans not accept by Blacks 2000 (NNCS1), normalized to",decimal,310.999459278,0
+TN_HBDA1,"Total dollar amount of loans denied by Blacks 2000 (NNCS1), normalized to 2010",decimal,888.996976247,0
+TN_HWOA1,"Total dollar amount of loans originated by Whites 2000 (NNCS1), normalized to",decimal,1242.99240149,0
+TN_HWNA1,"Total dollar amount of loans not accept by Whites 2000 (NNCS1), normalized to",decimal,273.996963237,0
+TN_HWDA1,"Total dollar amount of loans denied by Whites 2000 (NNCS1), normalized to 2010",decimal,1248.99619662,0
+T_POP082,"Tract population, ACS 2008-2012",whole number,1767,0
+T_LNPO2,"Natural log of tract population, ACS 2008-2012",decimal,7.477038383484,0
+T_LNPO22,"Natural log of tract population in 1000s, ACS 2008-2012",decimal,.569283187389,0
+T_POP102,"Tract population, SF1 2010",whole number,1482,0
+T_HU082,"Total number of housing units, ACS 2008-2012",whole number,687,0
+T_OCH082,"Total number of occupied housing units, ACS 2008-2012",whole number,543,0
+T_OOH082,"Total number of owner occupied housing units, ACS 2008-2012",whole number,157,0
+T_HU102,"Total number of housing units, SF1 2010",whole number,619,0
+T_OCH102,"Total number of occupied housing units, SF1 2010",whole number,533,0
+T_OOH102,"Total number of owner occupied housing units, SF1 2010",whole number,123,0
+T_SSLW2,"T_SSLW2: Percent secondary sector low-wage jobs, ACS 2008-2012",decimal,32.009346008301,0
+T_HIWG2,"T_HIWG2: Percent highest-wage jobs, ACS 2008-2012",decimal,15.186916351318,0
+T_UNEM2,"T_UNEM2: Unemployment rate, ACS 2008-2012",decimal,21.178636550903,0
+T_UNWA2,"T_UNWA2: Unemployment rate for the working age population, ACS 2008-2012",decimal,21.575984954834,0
+T_JLWA2,"T_JLWA2: Jobless rate for working age population, ACS 2008-2012",decimal,64.932884216309,0
+T_PCPF2,"T_PCPF2: Percent professionals and managers, ACS 2008-2012",decimal,17.523365020752,0
+T_HI752,"Percent of households with incomes of at least $75,000, ACS 2008-2012",decimal,14.180479049683,0
+T_HI1002,"Percent of households with incomes of at least $100,000, ACS 2008-2012",decimal,5.709023952484,0
+T_MEDIN2,"T_MEDIN2: Median household income, ACS 2008-2012",decimal,23565,0
+T_FMHD2,"T_FMHD2: Percent Female-Headed Households, ACS 2008-2012",decimal,32.228359222412,0
+T_DRPT2,"Percent high school dropouts, ACS 2008-2012",decimal,6.5789475441,103
+T_HSGD2,"T_HSGD2: Percent high school graduates, ACS 2008-2012",decimal,67.25571441651,0
+T_CLGD2,"T_CLGD2: Percent college graduates, ACS 2008-2012",decimal,9.875259399414,0
+T_PVTY2,"T_PVTY2: Poverty rate, ACS 2008-2012",decimal,29.2015209198,0
+T_DSDH2,"T_DSDH2: Disadvantage index (with high school graduates), ACS 2008-2012",decimal,1.223737478256,0
+T_DSDC2,"T_DSDC2: Disadvantage index2 (with college graduates), ACS 2008-2012",decimal,1.219321131706,0
+T_CNDS2,"Concentrated disadvantage index, ACS 2008-2012",decimal,1.351978540421,0
+T_CAFH2,"Concentrated affluence index (with high school graduates), ACS 2008-2012",decimal,-.901351034641,0
+T_CAFC2,"Concentrated affluence index2 (with college graduates), ACS 2008-2012",decimal,-.892518460751,0
+T_PGQT2,"Percent living in group quarters, ACS 2008-2012",decimal,26.032823562622,0
+T_PRNT2,"T_PRNT2: Percent renters, ACS 2008-2012",decimal,71.08655548096,0
+T_PVAC2,"T_PVAC2: Percent vacant housing, ACS 2008-2012",decimal,20.960699081421,0
+T_PMV52,"T_PMV52: Percent recent movers age 5 and over, ACS 2008-2012",decimal,31.304893493652,0
+T_PMV12,"T_PMV12: Percent recent movers age 1 and over, ACS 2008-2012",decimal,28.320091247559,0
+T_RSI22,"Residential instability index, ACS 2008-2012",decimal,1.055572271347,0
+T_PWHT2,"T_PWHT2: Percent White, ACS 2008-2012",decimal,37.06847763062,0
+T_PBLK2,"T_PBLK2: Percent Black, ACS 2008-2012",decimal,54.21618652344,0
+T_PASN2,"T_PASN2: Percent Asian, ACS 2008-2012",decimal,2.376909971237,0
+T_POTH2,"Percent Total Other Race, ACS 2008-2012",decimal,3.282399654388,0
+T_PHSP2,"T_PHSP2: Percent Hispanic, ACS 2008-2012",decimal,3.056027173996,0
+T_PMIN2,"T_PMIN2: Percent Minority, ACS 2008-2012",decimal,57.27221298218,0
+T_NWHT2,"Number non-Hispanic Whites, ACS 2008-2012",whole number,655,0
+T_NBLK2,"Number non-Hispanic Blacks, ACS 2008-2012",whole number,958,0
+T_NAIA2,"Number non-Hispanic American Indian and Alaska natives, ACS 2008-2012",whole number,17,0
+T_NASN2,"Number non-Hispanic Asians, ACS 2008-2012",whole number,42,0
+T_NOTH2,"Number Total Other Races, ACS 2008-2012",whole number,41,0
+T_NHSP2,"Number Hispanics, ACS 2008-2012",whole number,54,0
+T_RCHT2,"Tract racial heterogeneity, ACS 2008-2012",decimal,.5665234327316,0
+T_FRBR2,"T_FRBR2: Percent foreign born, ACS 2008-2012",decimal,2.716468572617,0
+T_NWIM2,"T_NWIM2: Percent New Immigrants, ACS 2008-2012",decimal,1.358234286308,0
+T_ISLI2,"T_ISLI2: Percent linguistically isolated, ACS 2008-2012",decimal,1.104972362518,0
+T_M5242,"T_M5242: Percent young males aged 15-24, ACS 2008-2012",decimal,13.073004722595,0
+T_M5342,"T_M5342: Percent young males aged 15-34, ACS 2008-2012",decimal,19.694396972656,0
+T_PRCP2,"T_PRCP2: Per capita income in previous year, ACS 2008-2012",decimal,15912,0
+T_GSRNT2,"T_GSRNT2: Median gross monthly rent, ACS 2008-2012",decimal,756,0
+T_HSVL2,"T_HSVL2: Median value of owner-occupied housing units, ACS 2008-2012",decimal,69900,2
+T_WBHG2,"T_WBHG2: Ratio of White high school graduates to Black high school graduates,",decimal,1.178650259972,536
+T_WBJW2,T_WBJW2: Ratio of White jobless rate for working age population to Black jobless,decimal,1.05188393593,1478
+T_WBINC2,T_WBINC2: Ratio of White median household income to Black median household,decimal,2.081854343414,1349
+T_HNAP2,"Number loan applications, HMDA 2012",whole number,15,3
+T_HAI2,"Number loan applications American Indians, HMDA 2012",whole number,0,3
+T_HASN2,"Number loan applications Asians, HMDA 2012",whole number,0,3
+T_HBLK2,"Number loan applications Blacks, HMDA 2012",whole number,0,3
+T_HHSP2,"Number loan applications Hispanics, HMDA 2012",whole number,0,3
+T_HWHT2,"Number loan applications Whites, HMDA 2012",whole number,12,3
+T_HRUK2,"Number loan applications Race unknown, HMDA 2012",whole number,3,3
+T_HMF2,"Number loan applications one male & one female, HMDA 2012",whole number,3,3
+T_HMM2,"Number loan applications two males, HMDA 2012",whole number,2,3
+T_HFF2,"Number loan applications two females, HMDA 2012",whole number,0,3
+T_HMAL2,"Number loan applications one male only, HMDA 2012",whole number,4,3
+T_HFEM2,"Number loan applications one female only, HMDA 2012",whole number,3,3
+T_HSUK2,"Number loan applications sex unknown, HMDA 2012",whole number,3,3
+T_HCNV2,"Number conventional loan applications, HMDA 2012",whole number,14,3
+T_HFHA2,"Number FHA loan applications, HMDA 2012",whole number,1,3
+T_HVA2,"Number VA loan applications, HMDA 2012",whole number,0,3
+T_HFSA2,"Number FSA/RHA loan applications, HMDA 2012",whole number,0,3
+T_HPCH2,"Number loan applications for purchase, HMDA 2012",whole number,6,3
+T_HIMP2,"Number loan applications for home improvements, HMDA 2012",whole number,4,3
+T_HRFN2,"Number loan applications for refinancing, HMDA 2012",whole number,4,3
+T_HMLT2,"Number loan applications for multifamily dwellings, HMDA 2012",whole number,1,3
+T_HOOC2,"Number loan applications for owner occupancy, HMDA 2012",whole number,12,3
+T_HNOC2,"Number loan applications for non-owner occupancy, HMDA 2012",whole number,2,3
+T_HOCN2,"Number loan applications for owner occupancy NA, HMDA 2012",whole number,1,3
+T_HOR2,"Number loan applications originated, HMDA 2012",whole number,11,3
+T_HNO2,"Number loan applications not accepted, HMDA 2012",whole number,2,3
+T_HDEN2,"Number loan applications denied, HMDA 2012",whole number,2,3
+T_HCOR2,"Number conventional loans originated, HMDA 2012",whole number,10,3
+T_HCNO2,"Number conventional loans not accepted, HMDA 2012",whole number,2,3
+T_HCDN2,"Number conventional loans denied, HMDA 2012",whole number,2,3
+T_HFHO2,"Number FHA or VA loans originated, HMDA 2012",whole number,1,3
+T_HFHN2,"Number FHA or VA loans not accepted, HMDA 2012",whole number,0,3
+T_HFHD2,"Number FHA or VA loans denied, HMDA 2012",whole number,0,3
+T_HFSO2,"Number FSA/RHA loans originated, HMDA 2012",whole number,0,3
+T_HFSN2,"Number FSA/RHA loans not accepted, HMDA 2012",whole number,0,3
+T_HFSD2,"Number FSA/RHA loans denied, HMDA 2012",whole number,0,3
+T_HBOR2,"Number loan applications originated by Blacks, HMDA 2012",whole number,0,3
+T_HBNO2,"Number loan applications not accepted by Blacks, HMDA 2012",whole number,0,3
+T_HBDN2,"Number loan applications denied by Blacks, HMDA 2012",whole number,0,3
+T_HWOR2,"Number loan applications originated by Whites, HMDA 2012",whole number,11,3
+T_HWNO2,"Number loan applications not accepted by Whites, HMDA 2012",whole number,0,3
+T_HWDN2,"Number loan applications denied by Whites, HMDA 2012",whole number,1,3
+T_HHOR2,"Number loan applications originated by Hispanics, HMDA 2012",whole number,0,3
+T_HHNO2,"Number loan applications not accepted by Hispanics, HMDA 2012",whole number,0,3
+T_HHDN2,"Number loan applications denied by Hispanics, HMDA 2012",whole number,0,3
+T_HTAM2,"Total dollar amount of all loan applications, HMDA 2012",whole number,4006,3
+T_HOAM2,"Total dollar amount of all loans originated, HMDA 2012",whole number,3706,3
+T_HNAM2,"Total dollar amount of all loans not accepted, HMDA 2012",whole number,240,3
+T_HDAM2,"Total dollar amount of all loans denied, HMDA 2012",whole number,60,3
+T_HBOA2,"Total dollar amount of all loans originated by Blacks, HMDA 2012",whole number,0,3
+T_HBNA2,"Total dollar amount of all loans not accepted by Blacks, HMDA 2012",whole number,0,3
+T_HBDA2,"Total dollar amount of all loans denied by Blacks, HMDA 2012",whole number,0,3
+T_HWOA2,"Total dollar amount of all loans originated by Whites, HMDA 2012",whole number,3706,3
+T_HWNA2,"Total dollar amount of all loans not accepted by Whites, HMDA 2012",whole number,0,3
+T_HWDA2,"Total dollar amount of all loans denied by Whites, HMDA 2012",whole number,10,3
+T_HHOA2,"Total dollar amount of all loans originated by Hispanics, HMDA 2012",whole number,0,3
+T_HHNA2,"Total dollar amount of all loans not accepted by Hispanics, HMDA 2012",whole number,0,3
+T_HHDA2,"Total dollar amount of all loans denied by Hispanics, HMDA 2012",whole number,0,3
+T_FCL98,Total foreclosures (1998),whole number,0,0
+T_FCL99,Total foreclosures (1999),whole number,3,0
+T_FCL00,Total foreclosures (2000),whole number,1,0
+T_FCL01,Total foreclosures (2001),whole number,4,0
+T_FCL02,Total foreclosures (2002),whole number,3,0
+T_FCL03,Total foreclosures (2003),whole number,7,0
+T_FCL04,Total foreclosures (2004),whole number,11,0
+T_FCL05,Total foreclosures (2005),whole number,13,0
+T_FCL06,Total foreclosures (2006),whole number,11,0
+T_FCL07,Total foreclosures (2007),whole number,12,0
+T_FCL08,Total foreclosures (2008),whole number,14,0
+T_FCL09,Total foreclosures (2009),whole number,3,0
+T_FCL10,Total foreclosures (2010),whole number,9,0
+T_FCL11,Total foreclosures (2011),whole number,6,0
+T_FCL12,Total foreclosures (2012),whole number,1,0
+T_FCL13,Total foreclosures (2013),whole number,2,0
+T_FCL14,Total foreclosures (2014),whole number,4,0
+T_FCL15,Total foreclosures (2015),whole number,8,0
+T_FRT98,"Foreclosure rate per 1,000 total housing units (1998)",decimal,0,0
+T_FRT99,"Foreclosure rate per 1,000 total housing units (1999)",decimal,4.1151838303,0
+T_FRT00,"Foreclosure rate per 1,000 total housing units (2000)",decimal,1.390807271,0
+T_FRT01,"Foreclosure rate per 1,000 total housing units (2001)",decimal,5.641699791,0
+T_FRT02,"Foreclosure rate per 1,000 total housing units (2002)",decimal,4.29181194306,0
+T_FRT03,"Foreclosure rate per 1,000 total housing units (2003)",decimal,10.15958023072,0
+T_FRT04,"Foreclosure rate per 1,000 total housing units (2004)",decimal,16.2001953125,0
+T_FRT05,"Foreclosure rate per 1,000 total housing units (2005)",decimal,19.43188858033,0
+T_FRT06,"Foreclosure rate per 1,000 total housing units (2006)",decimal,16.69188880921,0
+T_FRT07,"Foreclosure rate per 1,000 total housing units (2007)",decimal,18.48992538453,0
+T_FRT08,"Foreclosure rate per 1,000 total housing units (2008)",decimal,21.9091854096,0
+T_FRT09,"Foreclosure rate per 1,000 total housing units (2009)",decimal,4.76947021485,0
+T_FRT10,"Foreclosure rate per 1,000 total housing units (2010)",decimal,14.5395803452,0
+T_FRT11,"Foreclosure rate per 1,000 total housing units (2011)",decimal,9.85222721101,0
+T_FRT12,"Foreclosure rate per 1,000 total housing units (2012)",decimal,1.66945278645,0
+T_FRT13,"Foreclosure rate per 1,000 total housing units (2013)",decimal,3.39559769631,0
+T_FRT14,"Foreclosure rate per 1,000 total housing units (2014)",decimal,6.90849542618,0
+T_FRT15,"Foreclosure rate per 1,000 total housing units (2015)",decimal,14.05983829499,0
+T_FRO98,"Foreclosure rate per 1,000 total owner occupied housing units (1998)",decimal,0,37
+T_FRO99,"Foreclosure rate per 1,000 total owner occupied housing units (1999)",decimal,18.9630813599,35
+T_FRO00,"Foreclosure rate per 1,000 total owner occupied housing units (2000)",decimal,6.4515323639,35
+T_FRO01,"Foreclosure rate per 1,000 total owner occupied housing units (2001)",decimal,26.350158691,2
+T_FRO02,"Foreclosure rate per 1,000 total owner occupied housing units (2002)",decimal,20.188215256,2
+T_FRO03,"Foreclosure rate per 1,000 total owner occupied housing units (2003)",decimal,48.142604828,2
+T_FRO04,"Foreclosure rate per 1,000 total owner occupied housing units (2004)",decimal,77.355209351,2
+T_FRO05,"Foreclosure rate per 1,000 total owner occupied housing units (2005)",decimal,93.524520874,2
+T_FRO06,"Foreclosure rate per 1,000 total owner occupied housing units (2006)",decimal,81.00100708,2
+T_FRO07,"Foreclosure rate per 1,000 total owner occupied housing units (2007)",decimal,90.497337341,2
+T_FRO08,"Foreclosure rate per 1,000 total owner occupied housing units (2008)",decimal,108.191329956,2
+T_FRO09,"Foreclosure rate per 1,000 total owner occupied housing units (2009)",decimal,23.7717533112,2
+T_FRO10,"Foreclosure rate per 1,000 total owner occupied housing units (2010)",decimal,73.170730591,7
+T_FRO11,"Foreclosure rate per 1,000 total owner occupied housing units (2011)",decimal,50.083553314,8
+T_FRO12,"Foreclosure rate per 1,000 total owner occupied housing units (2012)",decimal,8.576357841,8
+T_FRO13,"Foreclosure rate per 1,000 total owner occupied housing units (2013)",decimal,17.6367759705,8
+T_FRO14,"Foreclosure rate per 1,000 total owner occupied housing units (2014)",decimal,36.2978973389,9
+T_FRO15,"Foreclosure rate per 1,000 total owner occupied housing units (2015)",decimal,74.767028809,8
+T_F3CT00,Total foreclosures 1999-2001,whole number,8,0
+T_F3RT00,"Three year average foreclosure rate per 1000 total housing units (1999-2001),",decimal,3.70881938935,0
+T_F3RO00,"Three year average foreclosure rate per 1000 owner occupied units (1999-2001),",decimal,17.2040863037,35
+T_F4CT10,Total foreclosures 2010-2013,whole number,18,0
+T_F4RT10,"Four year average foreclosure rate per 1000 total housing units (2010-2013),",decimal,7.26979017258,0
+T_F4RO10,"Four year average foreclosure rate per 1000 owner occupied units (2010-2013),",decimal,36.585365295,8
+C_SUMLV1,"Census summary level code, NNCS1",whole number,160,0
+C_AREMT1,"City area in square meters, NNCS1",whole number,160758135,0
+C_AREMI1,"City area in square miles, NNCS1",decimal,62.069065094,0
+C_MRDRT1,"City murder rate, NNCS1",decimal,7.370283,46
+C_RPERT1,"City rape rate, NNCS1",decimal,76.466686,957
+C_ROBRT1,"City robbery rate, NNCS1",decimal,313.697671,46
+C_AGGRT1,"City aggravated assault rate, NNCS1",decimal,581.331073,46
+C_BURRT1,"City burglary rate, NNCS1",decimal,1320.66259,46
+C_LRCRT1,"City larceny rate, NNCS1",decimal,4330.04127,46
+C_MVTRT1,"City motor vehicle theft rate, NNCS1",decimal,661.943544,46
+C_VIORT1,"City violent crime rate, NNCS1",decimal,978.865713,957
+C_PRPRT1,"City property crime rate, NNCS1",decimal,6312.64741,46
+C_CRMRT1,"City total crime rate, NNCS1",decimal,7291.51312,957
+C_POP901,"City population 1990, NNCS1",whole number,223019,0
+C_POP001,"City population 2000, NNCS1",whole number,217088,0
+C_POP021,"City population in 2000 in 1000s, NNCS1",decimal,217.09,0
+C_LNPO1,"Natural log of city population in 2000, NNCS1",decimal,12.288058,0
+C_MALE1,"Male population, NNCS1",whole number,103565,0
+C_FEMAL1,"Female population, NNCS1",whole number,113523,0
+C_POPCH1,"Population change 1990-2000, NNCS1",decimal,-.026594,0
+C_SSLOW1,"Percent secondary sector low-wage jobs, NNCS1",decimal,19.535797,0
+C_HIWGE1,"Percent highest-wage jobs, NNCS1",decimal,11.7239,0
+C_UNEMP1,"Unemployment rate, NNCS1",decimal,7.354889,0
+C_UNMWA1,"Unemployment rate for the working age population, NNCS1",decimal,7.468755,0
+C_JBLWA1,"Jobless rate for working age population, NNCS1",decimal,30.409378,0
+C_JBLSM1,"Jobless rate for male working age population, NNCS1",decimal,25.952406,0
+C_60MAN1,"Percent manufacturing 1960, NNCS1",decimal,44,433
+C_70MAN1,"Percent manufacturing 1970, NNCS1",decimal,38.400001525879,99
+C_90MAN1,"Percent manufacturing 1990, NNCS1",decimal,20.737915,0
+C_00MAN1,"Percent manufacturing 2000, NNCS1",decimal,18.610412,0
+C_DIS901,"Index of Dissimilarity of industrial diversity 1990, NNCS1",decimal,8.87198,0
+C_DIS001,"Index of Dissimilarity of industrial diversity 2000, NNCS1",decimal,9.253002,0
+C_PCPRF1,"Percent professionals and managers, NNCS1",decimal,26.040681,0
+C_FEMHD1,"Percent Female-Headed Households, NNCS1",decimal,17.255916,0
+C_HSGRD1,"Percent high school graduates, NNCS1",decimal,79.979925,0
+C_CLGRD1,"Percent college graduates, NNCS1",decimal,18.002581,0
+C_PVRTY1,"Poverty rate, NNCS1",decimal,17.45001,0
+C_DSDH1,"Disadvantage index (with high school graduates), NNCS1",decimal,.530855000019,0
+C_DSDC1,"Disadvantage index1 (with college graduates), NNCS1",decimal,.678060352802,0
+C_HGINI1,"Gini index of household income inequality, NNCS1",decimal,.446897,0
+C_PRENT1,"Percent renters, NNCS1",decimal,40.681748,0
+C_PVAC1,"Percent vacant housing, NNCS1",decimal,7.374698,0
+C_PMOV51,"Percent recent movers, NNCS1",decimal,44.913388,0
+C_WHTE1,"Number of non-Hispanic whites, NNCS1",whole number,144939,0
+C_BLK1,"Number of non-Hispanic blacks, NNCS1",whole number,61052,0
+C_HISP1,"Number of Hispanics, NNCS1",whole number,2367,0
+C_PWHTE1,"Percent White, NNCS1",decimal,66.765091,0
+C_PBLK1,"Percent Black, NNCS1",decimal,28.123157,0
+C_PASAN1,"Percent Asian, NNCS1",decimal,1.488337,0
+C_PHISP1,"Percent Hispanic, NNCS1",decimal,1.090341,0
+C_PMIN1,"Percent Minority, NNCS1",decimal,29.213499,0
+C_FORBR1,"Percent foreign born, NNCS1",decimal,3.183502,0
+C_NEWIM1,"Percent New Immigrants, NNCS1",decimal,1.526109,0
+C_ISOLI1,"Percent linguistically isolated, NNCS1",decimal,1.292390942574,0
+C_M15241,"Percent young males aged 15-24, NNCS1",decimal,6.970906,0
+C_M15341,"Percent young males aged 15-34, NNCS1",decimal,14.520379,0
+C_SOUTH1,"Southern location=1, NNCS1",whole number,0,0
+C_WEST1,"Western location=1, NNCS1",whole number,0,0
+C_PCOFR1,Rate of sworn police officers,decimal,22.433299,0
+C_BLKOF1,Percent Black police officers,decimal,24.845996,0
+C_HISOF1,Percent Hispanic police officers,decimal,0,0
+C_MINOF1,Percent minority police officers,decimal,24.845996,0
+C_DSWB91,"White-Black Index of Dissimilarity, 1990",decimal,62.546035,0
+C_DSWH91,"White-Hispanic Index of Dissimilarity, 1990",decimal,26.742178,0
+C_DSWA91,"White-Asian Index of Dissimilarity, 1990",decimal,42.704658,0
+C_DSBH91,"Black-Hispanic Index of Dissimilarity, 1990",decimal,47.827676,0
+C_ISWW91,"White Isolation Index, 1990",decimal,84.02583,0
+C_ISBB91,"Black Isolation Index, 1990",decimal,56.702123,0
+C_ISHH91,"Hispanic Isolation Index, 1990",decimal,.946589,0
+C_ISAA91,"Asian Isolation Index, 1990",decimal,4.044857,0
+C_EXWB91,"White-Black Exposure, 1990",decimal,13.684244,0
+C_EXBW91,"Black-White Exposure, 1990",decimal,41.171553,0
+C_EXWH91,"White-Hispanic Exposure, 1990",decimal,.712398,0
+C_EXHW91,"Hispanic-White Exposure, 1990",decimal,72.774477,0
+C_EXWA91,"White-Asian Exposure, 1990",decimal,1.249913,0
+C_EXAW91,"Asian-White Exposure, 1990",decimal,75.683855,0
+C_EXBH91,"Black-Hispanic Exposure, 1990",decimal,.719687,0
+C_EXHB91,"Hispanic-Black Exposure, 1990",decimal,24.43563,0
+C_DSWB01,"White-Black Index of Dissimilarity, 2000",decimal,55.447489,0
+C_DSWH01,"White-Hispanic Index of Dissimilarity, 2000",decimal,29.29847,0
+C_DSWA01,"White-Asian Index of Dissimilarity, 2000",decimal,37.078809,0
+C_DSBH01,"Black-Hispanic Index of Dissimilarity, 2000",decimal,37.381084,0
+C_ISWW01,"White Isolation Index, 2000",decimal,78.15776,0
+C_ISBB01,"Black Isolation Index, 2000",decimal,55.565647,0
+C_ISHH01,"Hispanic Isolation Index, 2000",decimal,1.415808,0
+C_ISAA01,"Asian Isolation Index, 2000",decimal,3.700095,0
+C_EXWB01,"White-Black Exposure, 2000",decimal,18.050132,0
+C_EXBW01,"Black-White Exposure, 2000",decimal,40.769077,0
+C_EXWH01,"White-Hispanic Exposure, 2000",decimal,1.118091,0
+C_EXHW01,"Hispanic-White Exposure, 2000",decimal,64.388795,0
+C_EXWA01,"White-Asian Exposure, 2000",decimal,1.734611,0
+C_EXAW01,"Asian-White Exposure, 2000",decimal,67.354773,0
+C_EXBH01,"Black-Hispanic Exposure, 2000",decimal,1.213132,0
+C_EXHB01,"Hispanic-Black Exposure, 2000",decimal,30.930765,0
+C_MEDIN1,"Median household income, NNCS1",whole number,31835,0
+C_PRCAP1,"Per capita income in previous year, NNCS1",whole number,17596,0
+C_GSRNT1,"Median gross monthly rent, NNCS1",whole number,496,0
+C_HSVAL1,"Median value of owner-occupied housing units, NNCS1",whole number,76800,0
+C_WBINC1,"Ratio of White to Black median household income, NNCS1",decimal,1.466922,0
+C_WBHGD1,"Ratio of White to Black high school graduates, NNCS1",decimal,1.113241,0
+C_WBJWA1,"Ratio of White to Black jobless rate for working age population, NNCS1",decimal,.655032,0
+C_SESIN1,"City socioeconomic inequality index, NNCS1",decimal,-.004871691111,0
+C_SBURB1,Suburban location NNCS1=1,whole number,0,0
+C_SUMLV2,C_SUMLV2: Census summary level code,whole number,160,0
+C_AREMT2,"City area in square meters, SF1 2010",whole number,160663630,0
+C_AREMI2,"City area in square miles, SF1 2010",decimal,62.0325775147,0
+C_MRDRT2,"City murder rate, 2010",decimal,11.049168586731,0
+C_RPERT2,"City rape rate, 2010",decimal,79.85535430909,785
+C_ROBRT2,"City robbery rate, 2010",decimal,302.3454284668,0
+C_AGGRT2,"City aggravated assault rate, 2010",decimal,442.9712219239,0
+C_BURRT2,"City burglary rate, 2010",decimal,2132.9916992188,0
+C_LRCRT2,"City larceny rate, 2010",decimal,2940.5856933594,226
+C_MVTRT2,"City motor vehicle theft rate, 2010",decimal,376.1739807129,0
+C_VIORT2,"City violent crime rate, 2010",decimal,836.2211914063,785
+C_PRPRT2,"City property crime rate, 2010",decimal,5449.7514648438,226
+C_CRMRT2,"City total crime rate, 2010",decimal,6285.97265625,1011
+C_POP082,"City population, ACS 2008-2012",whole number,199955,0
+C_POK082,"City population in 1000s, ACS 2008-2012",decimal,199.9550018311,0
+C_LNPO2,"Natural log of city population, ACS 2008-2012",decimal,12.205847740173,0
+C_MALE2,"Male population, ACS 2008-2012",whole number,95840,0
+C_FEMAL2,"Female population, ACS 2008-2012",whole number,104115,0
+C_POPCH2,"2000-ACS 2008-2012 population change, ACS 2008-2012 & NNCS1",decimal,-.078921914101,0
+C_SSLOW2,"C_SSLOW2: Percent secondary sector low-wage jobs, ACS 2008-2012",decimal,23.032493591309,0
+C_HIWGE2,"C_HIWGE2: Percent highest-wage jobs, ACS 2008-2012",decimal,16.945526123047,0
+C_UNEMP2,"C_UNEMP2: Unemployment rate, ACS 2008-2012",decimal,15.249316215515,0
+C_UNMWA2,"C_UNMWA2: Unemployment rate for the working age population, ACS 2008-2012",decimal,15.598948478699,0
+C_JBLWA2,"C_JBLWA2: Jobless rate for working age population, ACS 2008-2012",decimal,37.932464599609,0
+C_JBLSM2,"Jobless rate for male working age population, ACS 2008-2012",decimal,36.370552062988,0
+C_08MAN2,"Percent manufacturing, ACS 2008-2012",decimal,14.16277885437,0
+C_DIS082,"Index of Dissimilarity of industrial diversity, ACS 2008-2012",decimal,11.983354568481,0
+C_PCPRF2,"C_PCPRF2: Percent professionals and managers, ACS 2008-2012",decimal,28.269435882568,0
+C_FEMHD2,"C_FEMHD2: Percent Female-Headed Households, ACS 2008-2012",decimal,18.93021774292,0
+C_HSGRD2,"C_HSGRD2: Percent high school graduates, ACS 2008-2012",decimal,84.939636230469,0
+C_CLGRD2,"C_CLGRD2: Percent college graduates, ACS 2008-2012",decimal,19.96294593811,0
+C_PVRTY2,"C_PVRTY2: Poverty rate, ACS 2008-2012",decimal,26.798065185547,0
+C_DSDH2,"C_DSDH2: Disadvantage index (with high school graduates), ACS 2008-2012",decimal,.812866747379,0
+C_DSDC2,"C_DSDC2: Disadvantage index2 (with college graduates), ACS 2008-2012",decimal,.983892798424,0
+C_HGINI2,"Gini index of household income inequality, ACS 2008-2012",decimal,.474799990654,0
+C_PRENT2,"C_PRENT2: Percent renters, ACS 2008-2012",decimal,45.175468444824,0
+C_PVAC2,"C_PVAC2: Percent vacant housing, ACS 2008-2012",decimal,13.734581947327,0
+C_PMOV52,"C_PMOV52: Percent recent movers age 5 and over, ACS 2008-2012",decimal,15.72053527832,0
+C_PMOV12,"C_PMOV12: Percent recent movers age 1 and over, ACS 2008-2012",decimal,16.088850021362,0
+C_WHTE2,"Number of non-Hispanic whites, ACS 2008-2012",whole number,121694,0
+C_BLK2,"Number of non-Hispanic blacks, ACS 2008-2012",whole number,61829,0
+C_HISP2,"Number of Hispanics, ACS 2008-2012",whole number,4380,0
+C_PWHTE2,"C_PWHTE2: Percent White, ACS 2008-2012",decimal,60.860694885254,0
+C_PBLK2,"C_PBLK2: Percent Black, ACS 2008-2012",decimal,30.921457290649,0
+C_PASAN2,"C_PASAN2: Percent Asian, ACS 2008-2012",decimal,2.513065338135,0
+C_PHISP2,"C_PHISP2: Percent Hispanic, ACS 2008-2012",decimal,2.190492868423,0
+C_PMIN2,"C_PMIN2: Percent Minority, ACS 2008-2012",decimal,33.111949920654,0
+C_FORBR2,"C_FORBR2: Percent foreign born, ACS 2008-2012",decimal,4.565527439117,0
+C_NEWIM2,"C_NEWIM2: Percent New Immigrants, ACS 2008-2012",decimal,2.434047698975,0
+C_ISOLI2,"C_ISOLI2: Percent linguistically isolated, ACS 2008-2012",decimal,1.446522831917,0
+C_M15242,"C_M15242: Percent young males aged 15-24, ACS 2008-2012",decimal,8.022305488586,0
+C_M15342,"C_M15342: Percent young males aged 15-34, ACS 2008-2012",decimal,14.648295402527,0
+C_SOUTH2,Southern location=1,whole number,0,0
+C_WEST2,Western location=1,whole number,0,0
+C_BUDG00,"Total police department operating budget for 12 months, 2000",whole number,8744720,0
+C_BUDG07,"Total police department operating budget for 12 months, 2007",whole number,44000000,77
+C_BUDG13,"Total police department operating budget for 12 months, 2013",whole number,47734700,115
+C_TOFN00,"Total number of full time sworn officers, 2000",whole number,487,0
+C_TOFN07,"Total number of full time sworn officers, 2007",whole number,474,77
+C_TOFN13,"Total number of full time sworn officers, 2013",whole number,412,115
+C_TOFR00,"Rate of sworn police officers, 2000",decimal,22.434745754904,0
+C_TOFR07,"Rate of sworn police officers, 2007",decimal,22.711918007101,77
+C_TOFR13,"Rate of sworn police officers, 2013",decimal,20.750545205466,115
+C_BOFN00,"Number of Black police officers, 2000",whole number,121,0
+C_BOFN07,"Number of Black police officers, 2007",whole number,95,77
+C_BOFN13,"Number of Black police officers, 2013",whole number,76,151
+C_BOFR00,"Percent Black police officers, 2000",decimal,24.845995893224,0
+C_BOFR07,"Percent Black police officers, 2007",decimal,20.042194092827,77
+C_BOFR13,"Percent Black police officers, 2013",decimal,18.446601941748,151
+C_WOFN00,"Number of White police officers, 2000",whole number,365,0
+C_WOFN07,"Number of White police officers, 2007",whole number,373,77
+C_WOFN13,"Number of White police officers, 2013",whole number,331,151
+C_WOFR00,"Percent White police officers, 2000",decimal,74.948665297741,0
+C_WOFR07,"Percent White police officers, 2007",decimal,78.691983122363,77
+C_WOFR13,"Percent White police officers, 2013",decimal,80.33980582525,151
+C_HOFN00,"Number of Latino police officers, 2000",whole number,0,0
+C_HOFN07,"Number of Latino police officers, 2007",whole number,2,77
+C_HOFN13,"Number of Latino police officers, 2013",whole number,1,151
+C_HOFR00,"Percent Latino police officers, 2000",decimal,0,0
+C_HOFR07,"Percent Latino police officers, 2007",decimal,.42194092827,77
+C_HOFR13,"Percent Latino police officers, 2013",decimal,.242718446602,151
+C_MOFR00,"Percent minority police officers, 2000",decimal,24.845995893224,0
+C_MOFR07,"Percent minority police officers, 2007",decimal,20.464135021097,77
+C_MOFR13,"Percent minority police officers, 2013",decimal,18.68932038835,151
+C_SURV00,"Police agency with public satisfaction survey, 2000",whole number,1,0
+C_SURV07,"Police agency with public satisfaction survey, 2007",whole number,0,77
+C_SURV13,"Police agency with public satisfaction survey, 2013",whole number,0,115
+C_CPNW00,"Police agency with community policing training for new officers, 2000",whole number,1,0
+C_CPNW07,"Police agency with community policing training for new officers, 2007",whole number,1,77
+C_CPNW13,"Police agency with community policing training for new officers, 2013",whole number,0,115
+C_CPSW00,"Police agency with community policing training for sworn personnel, 2000",whole number,1,0
+C_CPSW07,"Police agency with community policing training for sworn personnel, 2007",whole number,1,77
+C_CPSW13,"Police agency with community policing training for sworn personnel, 2013",whole number,0,115
+C_PROB00,"Police agency encouraged problem solving, 2000",whole number,1,0
+C_PROB07,"Police agency encouraged problem solving, 2007",whole number,1,77
+C_PROB13,"Police agency encouraged problem solving, 2013",whole number,1,278
+C_GRPS00,"Police agency formed problem solving groups with partners, 2000",whole number,1,0
+C_GRPS07,"Police agency formed problem solving groups with partners, 2007",whole number,1,77
+C_GRPS13,"Police agency formed problem solving groups with partners, 2013",whole number,1,115
+C_BTS00,"Police agency assigned specific areas or beats, 2000",whole number,1,0
+C_BTS07,"Police agency assigned specific areas or beats, 2007",whole number,1,77
+C_BTS13,"Police agency assigned specific areas or beats, 2013",whole number,1,115
+C_EVAL00,"Police agency formed problem solving in evaluation criteria, 2000",whole number,0,0
+C_EVAL07,"Police agency formed problem solving in evaluation criteria, 2007",whole number,1,77
+C_EVAL13,"Police agency formed problem solving in evaluation criteria, 2013",whole number,1,493
+C_DSWB12,"White-Black Index of Dissimilarity, 2010",decimal,48.639263153076,0
+C_DSWH12,"White-Hispanic Index of Dissimilarity, 2010",decimal,31.098724365234,0
+C_DSWA12,"White-Asian Index of Dissimilarity, 2010",decimal,34.948696136475,0
+C_DSBH12,"Black-Hispanic Index of Dissimilarity, 2010",decimal,34.501739501953,0
+C_ISWW12,"White Isolation Index, 2010",decimal,71.749969482422,0
+C_ISBB12,"Black Isolation Index, 2010",decimal,53.0280418396,0
+C_ISHH12,"Hispanic Isolation Index, 2010",decimal,2.82594370842,0
+C_ISAA12,"Asian Isolation Index, 2010",decimal,4.359961032867,0
+C_EXWB12,"White-Black Exposure, 2010",decimal,22.80800819397,0
+C_EXBW12,"Black-White Exposure, 2010",decimal,41.897197723389,0
+C_EXWH12,"White-Hispanic Exposure, 2010",decimal,2.04066157341,0
+C_EXHW12,"Hispanic-White Exposure, 2010",decimal,58.484260559082,0
+C_EXWA12,"White-Asian Exposure, 2010",decimal,2.582302570343,0
+C_EXAW12,"Asian-White Exposure, 2010",decimal,64.017379760742,0
+C_EXBH12,"Black-Hispanic Exposure, 2010",decimal,2.223331451416,0
+C_EXHB12,"Hispanic-Black Exposure, 2010",decimal,34.68762588501,0
+C_MEDIN2,"C_MEDIN2: Median household income, ACS 2008-2012",whole number,33598,0
+C_PRCAP2,"C_PRCAP2: Per capita income in previous year, ACS 2008-2012",whole number,19896,0
+C_GSRNT2,"C_GSRNT2: Median gross monthly rent, ACS 2008-2012",whole number,673,0
+C_HSVAL2,"C_HSVAL2: Median value of owner-occupied housing units, ACS 2008-2012",whole number,87200,0
+C_WBINC2,C_WBINC2: Ratio of White median household income to Black median household,decimal,1.8029128313065,0
+C_WBHGD2,C_WBHGD2: Ratio of White high school graduates to Black high school,decimal,1.0687953233719,0
+C_WBJWA2,C_WBJWA2: Ratio of White jobless rate for working age population to Black,decimal,.6272521018982,0
+C_SESIN2,"City socioeconomic inequality index, ACS 2008-2012",decimal,.038378287107,0
+C_SBURB2,Suburban location=1,whole number,0,0

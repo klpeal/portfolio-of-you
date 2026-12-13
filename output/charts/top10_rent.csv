@@ -1,0 +1,11 @@
+rank,USPS,median_of_county_med_rent_clean,counties_in_table,counties_with_value
+1,DC,1954.0,1,1
+2,HI,1870.0,5,5
+3,CA,1624.0,58,56
+4,NJ,1623.0,21,21
+5,MA,1552.0,14,14
+6,CT,1411.0,9,9
+7,MD,1402.0,24,24
+8,DE,1354.0,3,3
+9,RI,1327.0,5,5
+10,FL,1302.0,67,67

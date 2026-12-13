@@ -1,0 +1,147 @@
+Inspection of 2025_annual_by_area_2026-12-08.zip, run 2026-12-08
+
+1. Rows and columns: 3,089,813 rows, 43 columns, in 4,451 area files (one header each; every file has the same columns).
+
+4. Columns (name | type | example | blank count):
+   area_fips | text | '01000' | 0
+   own_code | whole number | '0' | 0
+   industry_code | text | '10' | 0
+   agglvl_code | whole number | '50' | 0
+   size_code | whole number | '0' | 0
+   year | whole number | '2025' | 0
+   qtr | text | 'A' | 0
+   disclosure_code | text | '' | 1,229,454
+   area_title | text | 'Alabama -- Statewide' | 0
+   own_title | text | 'Total Covered' | 0
+   industry_title | text | '10 Total, all industries' | 0
+   agglvl_title | text | 'State, Total Covered' | 0
+   size_title | text | 'All establishment sizes' | 0
+   annual_avg_estabs_count | whole number | '164183' | 0
+   annual_avg_emplvl | whole number | '2118878' | 0
+   total_annual_wages | whole number | '136622236995' | 0
+   taxable_annual_wages | whole number | '17592792057' | 0
+   annual_contributions | whole number | '76768668' | 0
+   annual_avg_wkly_wage | whole number | '1240' | 0
+   avg_annual_pay | whole number | '64479' | 0
+   lq_disclosure_code | text | '' | 1,217,641
+   lq_annual_avg_estabs_count | decimal | '1.00' | 0
+   lq_annual_avg_emplvl | decimal | '1.00' | 0
+   lq_total_annual_wages | decimal | '1.00' | 0
+   lq_taxable_annual_wages | decimal | '1.00' | 0
+   lq_annual_contributions | decimal | '1.00' | 0
+   lq_annual_avg_wkly_wage | decimal | '1.00' | 0
+   lq_avg_annual_pay | decimal | '1.00' | 0
+   oty_disclosure_code | text | '' | 1,152,022
+   oty_annual_avg_estabs_count_chg | whole number | '3296' | 0
+   oty_annual_avg_estabs_count_pct_chg | decimal | '2.0' | 0
+   oty_annual_avg_emplvl_chg | whole number | '13204' | 0
+   oty_annual_avg_emplvl_pct_chg | decimal | '0.6' | 0
+   oty_total_annual_wages_chg | whole number | '5977419925' | 0
+   oty_total_annual_wages_pct_chg | decimal | '4.6' | 0
+   oty_taxable_annual_wages_chg | whole number | '38718930' | 0
+   oty_taxable_annual_wages_pct_chg | decimal | '0.2' | 0
+   oty_annual_contributions_chg | whole number | '-12580563' | 0
+   oty_annual_contributions_pct_chg | decimal | '-14.1' | 0
+   oty_annual_avg_wkly_wage_chg | whole number | '47' | 0
+   oty_annual_avg_wkly_wage_pct_chg | decimal | '3.9' | 0
+   oty_avg_annual_pay_chg | whole number | '2435' | 0
+   oty_avg_annual_pay_pct_chg | decimal | '3.9' | 0
+
+6. Missing values by column (only columns with any):
+   disclosure_code: 1,229,454 (39.8%)
+   lq_disclosure_code: 1,217,641 (39.4%)
+   oty_disclosure_code: 1,152,022 (37.3%)
+
+8. Numeric columns (n, min, median, mean, max):
+   own_code | n 3,089,813 | min 0.00 | median 5.00 | mean 4.55 | max 9.00
+   agglvl_code | n 3,089,813 | min 10.00 | median 77.00 | mean 75.75 | max 96.00
+   size_code | n 3,089,813 | min 0.00 | median 0.00 | mean 0.00 | max 0.00
+   year | n 3,089,813 | min 2,025.00 | median 2,025.00 | mean 2,025.00 | max 2,025.00
+   annual_avg_estabs_count | n 3,089,813 | min 0.00 | median 3.00 | mean 123.25 | max 12,112,924.00
+   annual_avg_emplvl | n 3,089,813 | min 0.00 | median 0.00 | mean 1,560.10 | max 155,732,363.00
+   total_annual_wages | n 3,089,813 | min 0.00 | median 0.00 | mean 122,754,991.52 | max 12,259,226,899,972.00
+   taxable_annual_wages | n 3,089,813 | min 0.00 | median 0.00 | mean 21,557,073.11 | max 2,169,142,391,282.00
+   annual_contributions | n 3,089,813 | min 0.00 | median 0.00 | mean 362,944.78 | max 36,312,176,875.00
+   annual_avg_wkly_wage | n 3,089,813 | min 0.00 | median 0.00 | mean 505.93 | max 163,368.00
+   avg_annual_pay | n 3,089,813 | min 0.00 | median 0.00 | mean 26,308.35 | max 8,495,148.00
+   lq_annual_avg_estabs_count | n 3,089,813 | min 0.00 | median 1.39 | mean 10.00 | max 115,361.18
+   lq_annual_avg_emplvl | n 3,089,813 | min 0.00 | median 0.00 | mean 3.26 | max 124,188.49
+   lq_total_annual_wages | n 3,089,813 | min 0.00 | median 0.00 | mean 4.43 | max 231,819.57
+   lq_taxable_annual_wages | n 3,089,813 | min 0.00 | median 0.00 | mean 2.58 | max 100,158.06
+   lq_annual_contributions | n 3,089,813 | min 0.00 | median 0.00 | mean 4.57 | max 1,310,577.72
+   lq_annual_avg_wkly_wage | n 3,089,813 | min 0.00 | median 0.00 | mean 0.41 | max 40.30
+   lq_avg_annual_pay | n 3,089,813 | min 0.00 | median 0.00 | mean 0.41 | max 40.30
+   oty_annual_avg_estabs_count_chg | n 3,089,813 | min -32,255.00 | median 0.00 | mean 0.61 | max 58,406.00
+   oty_annual_avg_estabs_count_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 4.10 | max 16,800.00
+   oty_annual_avg_emplvl_chg | n 3,089,813 | min -153,444.00 | median 0.00 | mean 7.27 | max 829,615.00
+   oty_annual_avg_emplvl_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 0.87 | max 45,600.00
+   oty_total_annual_wages_chg | n 3,089,813 | min -3,748,984,175.00 | median 0.00 | mean 5,384,380.35 | max 544,286,358,863.00
+   oty_total_annual_wages_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 3.26 | max 93,485.70
+   oty_taxable_annual_wages_chg | n 3,089,813 | min -1,730,713,446.00 | median 0.00 | mean 475,977.00 | max 48,430,625,068.00
+   oty_taxable_annual_wages_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 1.74 | max 89,116.50
+   oty_annual_contributions_chg | n 3,089,813 | min -175,278,077.00 | median 0.00 | mean 11,815.87 | max 1,185,572,777.00
+   oty_annual_contributions_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 4.46 | max 207,566.70
+   oty_annual_avg_wkly_wage_chg | n 3,089,813 | min -76,712.00 | median 0.00 | mean 19.65 | max 163,368.00
+   oty_annual_avg_wkly_wage_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 1.81 | max 7,914.50
+   oty_avg_annual_pay_chg | n 3,089,813 | min -3,989,006.00 | median 0.00 | mean 1,021.69 | max 8,495,148.00
+   oty_avg_annual_pay_pct_chg | n 3,089,813 | min -100.00 | median 0.00 | mean 1.81 | max 7,921.00
+
+9. Counts of each value, text columns with fewer than 60 distinct values:
+   disclosure_code:
+      'N': 1,860,359
+      '': 1,229,454
+   qtr:
+      'A': 3,089,813
+   own_title:
+      'Private': 2,588,584
+      'Local Government': 227,825
+      'State Government': 149,942
+      'Federal Government': 118,956
+      'Total Covered': 4,451
+      'Total Government': 54
+      'Total U.I. Covered (Excludes Federal Government)': 1
+   size_title:
+      'All establishment sizes': 3,089,813
+   agglvl_title:
+      'County, NAICS 6-digit -- by ownership sector': 1,037,692
+      'County, NAICS 5-digit -- by ownership sector': 875,220
+      'County, NAICS 4-digit -- by ownership sector': 555,364
+      'County, NAICS 3-digit -- by ownership sector': 271,176
+      'County, NAICS Sector -- by ownership sector': 102,645
+      'County, by Supersector -- by ownership sector': 69,868
+      'State, NAICS 6-digit -- by ownership sector': 57,649
+      'State, NAICS 5-digit -- by ownership sector': 42,526
+      'State, NAICS 4-digit -- by ownership sector': 21,978
+      'County, by Domain -- by ownership sector': 19,175
+      'County, Total -- by ownership sector': 13,010
+      'State, NAICS 3-digit -- by ownership sector': 8,954
+      'County, Total Covered': 3,275
+      'State, NAICS Sector -- by ownership sector': 3,016
+      'State, by Supersector -- by ownership sector': 1,944
+      'National, NAICS 6-digit -- by ownership sector': 1,896
+      'National, NAICS 5-digit -- by ownership sector': 1,409
+      'National, NAICS 4-digit -- by ownership sector': 758
+      'MicroSA, Total Covered': 542
+      'MSA, Total Covered': 393
+      'State, by Domain -- by ownership sector': 388
+      'National, NAICS 3-digit -- by ownership sector': 293
+      'State, Total -- by ownership sector': 211
+      'CMSA or CSA, Total Covered': 184
+      'National, NAICS Sector -- by ownership sector': 76
+      'State, Total Covered': 53
+      'Total Government, by State': 53
+      'National, by Supersector -- by ownership sector': 47
+      'National, by Domain -- by ownership sector': 8
+      'National, Total -- by ownership sector': 4
+      'National, Total Covered': 1
+      'Total Government (U.S.)': 1
+      'Total U.I. Covered (U.S.)': 1
+      'Total, all U.S. CMSAs or all U.S. CSAs': 1
+      'Total, all U.S. MSAs': 1
+      'Total, all U.S. non-MSA counties': 1
+   lq_disclosure_code:
+      'N': 1,872,172
+      '': 1,217,641
+   oty_disclosure_code:
+      'N': 1,937,791
+      '': 1,152,022

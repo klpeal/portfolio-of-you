@@ -1,0 +1,21 @@
+# never in the repository
+data_raw/
+data_quarantine/
+notes/
+.venv/
+__pycache__/
+*.pyc
+.env
+secrets.toml
+.streamlit/secrets.toml
+
+# only the one cleaned file the site reads goes into the repository
+data_clean/*
+!data_clean/app_counties.csv
+
+# local tool settings
+.claude/
+
+# assignment and instruction files stay local
+capstone_project.md
+CLAUDE.md

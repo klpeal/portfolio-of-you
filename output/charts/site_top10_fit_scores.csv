@@ -1,0 +1,11 @@
+rank,ticker,county,state,fit_score_0_100
+1,CLAY.NE,Clay County,NE,82.47
+2,GOSP.NE,Gosper County,NE,82.27
+3,CHER.IA,Cherokee County,IA,82.19
+4,DIXO.NE,Dixon County,NE,81.79
+5,FILL.NE,Fillmore County,NE,81.47
+6,BILL.ND,Billings County,ND,80.58
+7,SCOT.KS,Scott County,KS,80.47
+8,GREE.AZ,Greenlee County,AZ,79.6
+9,DEUE.SD,Deuel County,SD,79.29
+10,TRAI.ND,Traill County,ND,79.23
