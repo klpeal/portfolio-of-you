@@ -21,8 +21,8 @@ st.markdown(
 st.title("Build Your Portfolio")
 st.markdown('<p class="tagline">Pick a county the way you would pick a stock.</p>', unsafe_allow_html=True)
 
-st.header("What matters to you?")
-_, middle, _ = st.columns([1, 2.2, 1])
+st.header("Rank what matters to you.")
+_, middle, note = st.columns([0.9, 2.5, 1.2], gap="small")
 with middle:
     sortable_css = f"""
     .sortable-component {{ background: {PANEL}; border-radius: 16px; padding: 16px; }}
@@ -36,6 +36,19 @@ with middle:
     order = sort_items(st.session_state["initial_items"], direction="vertical", custom_style=sortable_css,
                        key="factor_order")
     st.session_state["saved_order"] = order
+
+with note:
+    st.markdown(
+        f"""
+        <style>
+        .rank-note {{ border-left: 4px solid {GOLD}; background: {PANEL}; border-radius: 10px; padding: .9rem 1rem;
+                     margin-top: 16px; font-size: .9rem; line-height: 1.4; text-align: left; }}
+        .rank-note b {{ color: {GOLD}; }}
+        </style>
+        <div class="rank-note"><b>How to rank:</b> drag each card up or down. The card at the top matters most to you; the card at the bottom matters least.</div>
+        """,
+        unsafe_allow_html=True,
+    )
 
 # ---------- the population question: two large buttons, each with a hint ----------------
 # The choice is kept in session_state["saved_pref"] under the values "Bigger place" / "Smaller place".
