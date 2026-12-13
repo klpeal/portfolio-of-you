@@ -6,6 +6,18 @@ from streamlit_sortables import sort_items
 from common import GOLD, GREEN, LABELS, PANEL, TEXT, center_page, how_it_works_link
 
 center_page()
+st.markdown(
+    f"""
+    <style>
+    .site-title {{ text-align: center; color: {GOLD}; font-size: clamp(2.2rem, 6.5vw, 4rem); font-weight: 700;
+                  line-height: 1.15; margin: 1.6rem 0 .2rem 0; }}
+    .stApp h1 {{ font-size: clamp(1.5rem, 4vw, 2.1rem); }}
+    .stApp h2 {{ font-size: clamp(1.2rem, 3vw, 1.6rem); }}
+    </style>
+    <div class="site-title">Where Should I Live Now?</div>
+    """,
+    unsafe_allow_html=True,
+)
 st.title("Build Your Portfolio")
 st.markdown('<p class="tagline">Pick a county the way you would pick a stock.</p>', unsafe_allow_html=True)
 
