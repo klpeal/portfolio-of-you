@@ -26,8 +26,12 @@ _, middle, note = st.columns([0.9, 2.5, 1.2], gap="small")
 with middle:
     sortable_css = f"""
     .sortable-component {{ background: {PANEL}; border-radius: 16px; padding: 16px; }}
-    .sortable-item {{ background: {GREEN}; color: {TEXT}; font-weight: 700; font-size: 1.4rem; border-left: 12px solid {GOLD};
-                      border-radius: 12px; padding: 20px 18px; margin: 8px 0; cursor: grab; text-align: center; }}
+    /* The component's own stylesheet has a separate :hover rule that shrinks the padding and margin, which made the
+       cards jump when the cursor touched them. The same rules are repeated for :hover so the size never changes. */
+    .sortable-item, .sortable-item:hover {{ background: {GREEN}; background-color: {GREEN}; color: {TEXT}; font-weight: 700;
+                      font-size: 1.4rem; border-left: 12px solid {GOLD}; border-radius: 12px; padding: 20px 18px;
+                      margin: 8px 0; height: auto; cursor: grab; text-align: center; transition: none; }}
+    .sortable-item:hover {{ filter: brightness(1.08); }}
     """
     # Streamlit forgets a widget when its page is left, so the order is kept in session_state and
     # used as the starting order when the widget is created again.
