@@ -14,6 +14,7 @@ n = len(ranked)
 by_ticker = ranked.set_index("ticker", drop=False)
 
 st.title("Side-by-Side Analysis")
+st.markdown('<div style="height: 3.5rem;"></div>', unsafe_allow_html=True)
 
 tickers = ranked["ticker"].tolist()
 
