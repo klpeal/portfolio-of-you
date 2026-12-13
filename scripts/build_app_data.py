@@ -1,6 +1,6 @@
 """Build data_clean/app_counties.csv, the one file the website reads.
 
-Step 1: venues_per_1000 = venues_total / population_clean * 1000, for every row first.
+Step 1: venues_per_10000 = venues_total / population_clean * 10000, for every row first.
         A blank venue count stays blank; a real zero stays zero.
 Step 2: ticker = letters of the county name (without the generic word County, Parish,
         Borough ...) plus the state code, e.g. BENT.AR. Starts at 4 letters and grows only
@@ -37,7 +37,7 @@ FACTORS = {
     "med_income_clean": "salary",
     "Round_Rate": "unemployment_rate",
     "Cost Per Meal": "cost_per_meal",
-    "venues_per_1000": "venues_per_1000",
+    "venues_per_10000": "venues_per_10000",
     "population_clean": "population",
 }
 GENERIC = [" City and Borough", " Census Area", " Municipality", " Municipio", " Borough", " County", " Parish"]
@@ -91,9 +91,9 @@ def main():
     # step 1: the rate is computed for every row first
     population = pd.to_numeric(table["population_clean"])
     venues = pd.to_numeric(table["venues_total"], errors="coerce")
-    table["venues_per_1000"] = venues / population * 1000
-    rate = table["venues_per_1000"]
-    print(f"step 1: venues_per_1000 computed in {int(rate.notna().sum()):,} rows | blank (no venue count) {int(rate.isna().sum()):,}"
+    table["venues_per_10000"] = venues / population * 10000
+    rate = table["venues_per_10000"]
+    print(f"step 1: venues_per_10000 computed in {int(rate.notna().sum()):,} rows | blank (no venue count) {int(rate.isna().sum()):,}"
           f" | zeros {int((rate == 0).sum())} | population blank {int(population.isna().sum())}")
     report("after step 1", table)
 
@@ -127,7 +127,7 @@ def main():
     kept["score_salary"] = score_below(kept["med_income_clean"])
     kept["score_unemployment"] = score_above(kept["Round_Rate"])
     kept["score_groceries"] = score_above(kept["Cost Per Meal"])
-    kept["score_entertainment"] = score_below(kept["venues_per_1000"])
+    kept["score_entertainment"] = score_below(kept["venues_per_10000"])
     kept["score_population_bigger"] = score_below(kept["population_clean"])
     kept["score_population_smaller"] = score_above(kept["population_clean"])
     scores = [c for c in kept.columns if c.startswith("score_")]
@@ -157,7 +157,7 @@ def main():
     out["population"] = out["population"].astype(int)
     out["venues_total"] = out["venues_total"].astype(int)
     out[scores] = out[scores].round(4)
-    out["venues_per_1000"] = out["venues_per_1000"].round(6)
+    out["venues_per_10000"] = out["venues_per_10000"].round(6)
     OUT.parent.mkdir(exist_ok=True)
     out.to_csv(OUT, index=False, encoding="utf-8")
 
@@ -168,20 +168,20 @@ def main():
           "| begin with 0", int(saved["GEOID"].str.startswith("0").sum()), "| ticker unique", saved["ticker"].is_unique,
           "| blanks in file", int(saved.isna().sum().sum()))
     print("states and DC in file:", saved["USPS"].nunique())
-    cols = ["rent", "salary", "unemployment_rate", "cost_per_meal", "venues_per_1000", "population"]
+    cols = ["rent", "salary", "unemployment_rate", "cost_per_meal", "venues_per_10000", "population"]
     print(saved[cols].agg(["count", "min", "median", "mean", "max"]).T.round(3).to_string())
-    for col, weight in (("venues_per_1000", "population"),):
+    for col, weight in (("venues_per_10000", "population"),):
         print(f"{col}: unweighted mean {saved[col].mean():.4f} | mean weighted by {weight} "
               f"{np.average(saved[col], weights=saved[weight]):.4f} | n {len(saved):,} | blank left out 0")
     rate_pairs = table.loc[complete]
     labor = pd.to_numeric(rate_pairs["Labor Force"], errors="coerce")
     print(f"unemployment_rate: unweighted mean {saved['unemployment_rate'].mean():.4f} | mean weighted by Labor Force "
           f"{np.average(rate_pairs['Round_Rate'], weights=labor):.4f} | n {len(saved):,}")
-    print("top 5 venues_per_1000:", [f"{r.ticker} {r.NAME} pop {r.population:,} venues {r.venues_total} rate {r.venues_per_1000:.2f}"
-                                   for r in saved.nlargest(5, "venues_per_1000").itertuples()])
+    print("top 5 venues_per_10000:", [f"{r.ticker} {r.NAME} pop {r.population:,} venues {r.venues_total} rate {r.venues_per_10000:.1f}"
+                                   for r in saved.nlargest(5, "venues_per_10000").itertuples()])
     print("counties under 1,000 residents:", int((saved["population"] < 1000).sum()),
           "| under 5,000:", int((saved["population"] < 5000).sum()),
-          "| of the top 50 by venues_per_1000, under 5,000 residents:", int((saved.nlargest(50, "venues_per_1000")["population"] < 5000).sum()))
+          "| of the top 50 by venues_per_10000, under 5,000 residents:", int((saved.nlargest(50, "venues_per_10000")["population"] < 5000).sum()))
     print("benton:", saved[saved["GEOID"] == "05007"].T.to_string(header=False))
 
 

@@ -124,8 +124,8 @@ sources = pd.DataFrame([
      "U.S. Bureau of Labor Statistics, Local Area Unemployment Statistics (LAUS)", "2025 annual average", "2026-12-08"],
     ["Cost of Groceries", "Cost per meal", "dollars per meal", "Lower",
      "Feeding America, Map the Meal Gap 2026", "2024", "2026-12-08"],
-    ["Access to Entertainment", "Entertainment and recreation venues per 1,000 residents (16 kinds: museums, theaters, "
-     "bars, fitness centers, golf clubs, casinos and others)", "venues per 1,000 residents", "Higher",
+    ["Access to Entertainment", "Entertainment and recreation venues per 10,000 residents (16 kinds: museums, theaters, "
+     "bars, fitness centers, golf clubs, casinos and others)", "venues per 10,000 residents", "Higher",
      "U.S. Bureau of Labor Statistics, Quarterly Census of Employment and Wages (venue counts), divided by ACS population",
      "2025 (venues); 2020-2024 (population)", "2026-12-08 (venues); 2026-12-12 (population)"],
     ["Population", "Total population", "people", "Your choice: bigger or smaller",
@@ -148,7 +148,7 @@ st.markdown(f"""
   A missing value is never treated as zero.
 - **Counties with no venue count.** The 154 counties with no venue count may have no venues or may have had the
   count withheld; the data cannot tell which.
-- **Small counties.** Venues per 1,000 residents moves a lot in a small county, where one venue changes the rate
+- **Small counties.** Venues per 10,000 residents moves a lot in a small county, where one venue changes the rate
   noticeably. Of the 50 highest rates, 41 are in counties with fewer than 5,000 residents, and 249 of the {n:,}
   counties are that small. All counties are kept, so a small county can rank high on entertainment.
 - **Salary is a household income.** It is the median income of all households in the county, not a finance salary.

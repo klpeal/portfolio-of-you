@@ -33,8 +33,8 @@
 | acsdt5y2024-b01003 | 2 | population_clean (new) | copy of B01003_E001 with any negative code left blank; original kept | 0 (the estimate has no codes) |
 | acsdt5y2024-b01003 | 3 | moe_clean (new) | copy of B01003_M001 with code -555555555 left blank; original kept | 3,090 |
 | county_table | 15 (join) | GEOID | left join of population_clean from the cleaned ACS B01003 county file onto the gazetteer spine (3,222 rows); key built from the last 5 characters of GEO_ID | 3,222 of 3,222 rows matched, 0 unmatched |
-| app_counties | 1 | venues_per_1000 (new) | venues_total / population_clean x 1,000 for every county row; blank venue count stays blank, real zero stays zero; computed in the build script, county_table not changed | 2,990 computed, 232 blank, 13 zeros |
+| app_counties | 1 | venues_per_10000 (new) | venues_total / population_clean x 10,000 for every county row; blank venue count stays blank, real zero stays zero; computed in the build script, county_table not changed | 2,990 computed, 232 blank, 13 zeros |
 | app_counties | 2 | ticker (new) | county name letters (generic word removed) plus state code, 4 letters or more as needed to be unique in the state, e.g. BENT.AR | 3,222 |
-| app_counties | 3 (filter) | rent, salary, unemployment_rate, cost_per_meal, venues_per_1000, population | kept counties with a value for all six factors | 3,222 rows before, 2,986 after (236 removed: 78 Puerto Rico, 158 other) |
+| app_counties | 3 (filter) | rent, salary, unemployment_rate, cost_per_meal, venues_per_10000, population | kept counties with a value for all six factors | 3,222 rows before, 2,986 after (236 removed: 78 Puerto Rico, 158 other) |
 | app_counties | 4 | 7 score columns (new) | percent of the 2,986 counties with a worse value, 0 to 100; lower-is-better factors count higher values; population in both directions | 2,986 |
 | app_counties | 5 (join) | latitude, longitude (new) | left join of county center points (INTPTLAT, INTPTLONG) from the 2025 Gazetteer onto the 2,986 kept counties by GEOID (text), for the map; no row removed | 2,986 of 2,986 rows matched, 236 gazetteer rows unmatched (the counties left out in step 3) |

@@ -16,7 +16,7 @@ LAUS 2025 (unemployment rate), Feeding America Map the Meal Gap 2024 data
 is `GEOID`, 5-character text: unique, all 5 characters long, 301 begin with a
 zero, kept as text. `ticker` is also unique. The file has 0 blank cells.
 Columns: `GEOID`, `ticker`, `NAME`, `USPS`, `Census Region`, six factor values
-(`rent`, `salary`, `unemployment_rate`, `cost_per_meal`, `venues_per_1000`,
+(`rent`, `salary`, `unemployment_rate`, `cost_per_meal`, `venues_per_10000`,
 `population`), `venues_total`, seven score columns, and the county center point (`latitude`, `longitude`). The name map from the
 county table is: `med_rent_clean` to `rent`, `med_income_clean` to `salary`,
 `Round_Rate` to `unemployment_rate`, `Cost Per Meal` to `cost_per_meal`,
@@ -38,7 +38,7 @@ None in this file: 0 blank cells, no duplicate rows, no duplicate `GEOID` or
 Steps are in `output/cleaning_log.md`. Control total: `population`, in the
 county table 338,156,808 before and after steps 1 and 2.
 
-- Step 1: `venues_per_1000` = `venues_total` / `population_clean` x 1,000,
+- Step 1: `venues_per_10000` = `venues_total` / `population_clean` x 10,000,
   computed for every row first. 2,990 rows have a value, 232 are blank because
   the county has no venue count (78 Puerto Rico and 154 others), and 13 are real
   zeros. A blank is not made zero. Rows removed: 0. After the step: 3,222 rows,
@@ -61,7 +61,7 @@ county table 338,156,808 before and after steps 1 and 2.
   (the best county has (2,986 - 1) / 2,986 of the counties below it, so it
   does not reach 100). A score is the percent of the 2,986 counties with a
   worse value: for rent, unemployment rate and cost per meal (lower is better)
-  the percent with a higher value; for salary, venues per 1,000 and population
+  the percent with a higher value; for salary, venues per 10,000 and population
   (bigger) the percent with a lower value; `score_population_smaller` is the
   percent with a higher population. Ties share a score. Rows removed: 0.
 
@@ -92,16 +92,16 @@ out: 0 (the 236 counties with a blank were removed in step 3).
 | salary (dollars per year) | 34,802 | 67,277 | 70,071.98 | 177,457 |
 | unemployment_rate (percent) | 1.40 | 4.00 | 4.18 | 18.90 |
 | cost_per_meal (dollars) | 2.56 | 3.64 | 3.71 | 6.28 |
-| venues_per_1000 (venues per 1,000 residents) | 0.00 | 0.47 | 0.60 | 6.84 |
+| venues_per_10000 (venues per 10,000 residents) | 0.00 | 4.71 | 6.04 | 68.36 |
 | population (people) | 447 | 28,141 | 111,817.40 | 9,808,667 |
 
-- `venues_per_1000`: unweighted mean 0.6039, mean weighted by population
-  0.4657. The gap shows that small counties have the higher rates.
+- `venues_per_10000`: unweighted mean 6.0390, mean weighted by population
+  4.6569. The gap shows that small counties have the higher rates.
 - `unemployment_rate`: unweighted mean 4.1782, mean weighted by labor force
   4.2821.
 - Benton County, AR (05007), BENT.AR: rent 1,277, salary 92,077, unemployment
-  3.2, cost per meal 3.75, 150 venues, population 303,632, 0.494 venues per
-  1,000. Scores: rent 14.84, salary 90.32, unemployment 79.47, groceries
+  3.2, cost per meal 3.75, 150 venues, population 303,632, 4.94 venues per
+  10,000. Scores: rent 14.84, salary 90.32, unemployment 79.47, groceries
   35.20, entertainment 52.55, population (bigger) 92.06, (smaller) 7.90.
 
 All seven score columns were recomputed with a different method (a count for
@@ -110,10 +110,10 @@ difference 0.0).
 
 ## Caveats
 
-- Small counties dominate the top rates. The five highest `venues_per_1000`
-  are Billings County ND (7 venues, 1,024 residents, 6.84), Daniels County MT
-  (6.02), Petroleum County MT (4.47, 2 venues), Bristol Bay Borough AK (4.36)
-  and Divide County ND (4.15). Of the 50 highest rates, 41 are counties with
+- Small counties dominate the top rates. The five highest `venues_per_10000`
+  are Billings County ND (7 venues, 1,024 residents, 68.4), Daniels County MT
+  (60.2), Petroleum County MT (44.7, 2 venues), Bristol Bay Borough AK (43.6)
+  and Divide County ND (41.5). Of the 50 highest rates, 41 are counties with
   fewer than 5,000 residents; 249 of the 2,986 counties are that small and 12
   have fewer than 1,000 residents. A venue or two changes a small county's
   rate a lot.

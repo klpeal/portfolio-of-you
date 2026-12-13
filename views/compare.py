@@ -57,7 +57,7 @@ formats = {
     "Salary": lambda r: f"${r['salary']:,.0f}",
     "Job Outlook": lambda r: f"{r['unemployment_rate']:.1f}%",
     "Cost of Groceries": lambda r: f"${r['cost_per_meal']:.2f}",
-    "Access to Entertainment": lambda r: f"{r['venues_per_1000']:.2f} ({int(r['venues_total']):,} venues)",
+    "Access to Entertainment": lambda r: f"{r['venues_per_10000']:.1f} ({int(r['venues_total']):,} venues)",
     "Population": lambda r: f"{int(r['population']):,}",
 }
 rows, wins_a, wins_b, ties = [], 0, 0, 0

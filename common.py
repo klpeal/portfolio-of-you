@@ -21,7 +21,7 @@ FACTORS = [
     {"key": "salary", "label": "Salary", "col": "salary", "score": "score_salary", "unit": "dollars per year", "better": "higher"},
     {"key": "jobs", "label": "Job Outlook", "col": "unemployment_rate", "score": "score_unemployment", "unit": "unemployment rate, percent", "better": "lower"},
     {"key": "groceries", "label": "Cost of Groceries", "col": "cost_per_meal", "score": "score_groceries", "unit": "dollars per meal", "better": "lower"},
-    {"key": "entertainment", "label": "Access to Entertainment", "col": "venues_per_1000", "score": "score_entertainment", "unit": "venues per 1,000 residents", "better": "higher"},
+    {"key": "entertainment", "label": "Access to Entertainment", "col": "venues_per_10000", "score": "score_entertainment", "unit": "venues per 10,000 residents", "better": "higher"},
     {"key": "population", "label": "Population", "col": "population", "score": "score_population_bigger", "unit": "people", "better": "visitor's choice"},
 ]
 LABELS = [f["label"] for f in FACTORS]

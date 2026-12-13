@@ -22,7 +22,7 @@ Every county has one value per factor, joined by the 5-digit county code (FIPS, 
 | Salary | U.S. Census Bureau, SAIPE (median household income, 2024) |
 | Job Outlook | U.S. Bureau of Labor Statistics, LAUS (unemployment rate, 2025) |
 | Cost of Groceries | Feeding America, Map the Meal Gap 2026 |
-| Access to Entertainment | BLS Quarterly Census of Employment and Wages (venues), per 1,000 residents |
+| Access to Entertainment | BLS Quarterly Census of Employment and Wages (venues), per 10,000 residents |
 | Population | U.S. Census Bureau, American Community Survey 5-year, table B01003 (new source) |
 
 The site reads one file, `data_clean/app_counties.csv` (2,986 counties with a value on all six factors). Raw downloads are not in this repository. The scripts in `scripts/` rebuild every cleaned file from the raw files, and `output/` holds the data memos, the cleaning log and the chart files.
