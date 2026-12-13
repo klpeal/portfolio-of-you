@@ -14,7 +14,6 @@ n = len(ranked)
 by_ticker = ranked.set_index("ticker", drop=False)
 
 st.title("Side-by-Side Analysis")
-st.markdown('<p class="tagline">Two tickers, side by side.</p>', unsafe_allow_html=True)
 
 tickers = ranked["ticker"].tolist()
 
